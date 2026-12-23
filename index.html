@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Atomic Quilt</title>
-<meta name="description" content="Atomic Quilt: Paducah's atomic history and present, stitched together from the record. A feed and field notes from the Scientifiction Institute family.">
+<meta name="description" content="Atomic Quilt: Paducah's atomic history and present, stitched together from the record.">
 <meta name="theme-color" content="#0f0d1a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-34 -50 68 100%22%3E%3Crect x=%22-34%22 y=%22-50%22 width=%2268%22 height=%22100%22 fill=%22%230f0d1a%22/%3E%3Cpolygon points=%220%2C-47 30%2C0 0%2C47 -30%2C0%22 fill=%22none%22 stroke=%22%2314d3cb%22 stroke-width=%221.6%22 opacity=%22.75%22/%3E%3Cpath d=%22M3.6%2C0.0L0.0%2C-44.0L-3.6%2C-0.0ZM-0.0%2C3.6L40.0%2C0.0L0.0%2C-3.6ZM-3.6%2C0.0L0.0%2C40.0L3.6%2C-0.0ZM-0.0%2C-3.6L-44.0%2C0.0L0.0%2C3.6ZM1.8%2C1.8L17.7%2C-17.7L-1.8%2C-1.8ZM-1.8%2C1.8L17.7%2C17.7L1.8%2C-1.8ZM-1.8%2C-1.8L-17.7%2C17.7L1.8%2C1.8ZM1.8%2C-1.8L-17.7%2C-17.7L-1.8%2C1.8Z%22 fill=%22%23ff4fa3%22/%3E%3Ccircle r=%2215%22 fill=%22none%22 stroke=%22%23fbf4ff%22 stroke-width=%221.3%22 opacity=%22.85%22/%3E%3Ccircle cx=%2210.6%22 cy=%22-10.6%22 r=%223%22 fill=%22%23ffe14a%22/%3E%3Ccircle cx=%2210.6%22 cy=%2210.6%22 r=%223%22 fill=%22%2314d3cb%22/%3E%3Ccircle cx=%22-10.6%22 cy=%2210.6%22 r=%223%22 fill=%22%23ffe14a%22/%3E%3Ccircle cx=%22-10.6%22 cy=%22-10.6%22 r=%223%22 fill=%22%2314d3cb%22/%3E%3Ccircle r=%224.6%22 fill=%22%23fbf4ff%22/%3E%3Ccircle r=%222.2%22 fill=%22%23d81e8a%22/%3E%3Ccircle cx=%220%22 cy=%22-47%22 r=%222.2%22 fill=%22%23ffe14a%22/%3E%3Ccircle cx=%220%22 cy=%2247%22 r=%222.2%22 fill=%22%23ffe14a%22/%3E%3Ccircle cx=%22-30%22 r=%222.2%22 fill=%22%237df0d8%22/%3E%3Ccircle cx=%2230%22 r=%222.2%22 fill=%22%237df0d8%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,9 +18,9 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.7 "Space Mono",ui-monospace,Menlo,Consolas,monospace}
 a{color:inherit}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(img/quilt.svg) 0 0/240px 400px;opacity:.22}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(img/quilt.svg) 0 0/560px 560px;opacity:.34}
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,rgba(15,13,26,.0),rgba(15,13,26,.6) 82%)}
-@media (min-width:900px){body::before{background-size:300px 500px}}
+@media (min-width:900px){body::before{background-size:720px 720px}}
 .skip{position:absolute;left:-999px;top:0;background:var(--star);color:var(--ink);padding:.6rem 1rem;z-index:50}.skip:focus{left:0}
 header{text-align:center;padding:34px 16px 6px}
 .brand{display:inline-flex;align-items:center;gap:16px;text-decoration:none;color:var(--fg)}
@@ -76,7 +76,7 @@ footer a{margin:0 2px}
  <div class="stitch" aria-hidden="true"></div>
 </header>
 <main id="view" tabindex="-1"></main>
-<footer>An outpost of the <a href="https://scientifiction.institute/">Scientifiction Institute</a> family. Headlines link to their original sources.<div style="margin-top:10px">&copy; <span id="yr"></span> Atomic Quilt</div></footer>
+<footer>Headlines link to their original sources.<div style="margin-top:10px">&copy; <span id="yr"></span> Atomic Quilt</div></footer>
 <script src="feed.js"></script>
 <script>
 (function(){
@@ -87,13 +87,7 @@ document.getElementById("logo").innerHTML=star(52);
 document.getElementById("yr").textContent=new Date().getFullYear();
 
 var CATS={now:"Now",cleanup:"Cleanup",history:"History",workers:"Workers"};
-var TABS=[["feed","Feed"],["about","About"],["mishpacha","Mishpacha"],["shop","Shop"]];
-var FAM=[
- {n:"The Scientifiction Institute",u:"https://scientifiction.institute/",i:"img/family/si.png",b:"The academic and investigative organ of the family: scientifiction, gnostic texts, the library."},
- {n:"Radio Free Sloth",u:"https://radiofreesloth.com/",i:"img/family/rfs.png",b:"The podcast, YouTube channel and reference site covering a few strange things, broadcast slowly by sloth."},
- {n:"The Mimeograph",u:"https://themimeograph.com/",i:"img/family/mimeograph.svg",b:"A house for subverted voices. Many imprints, one stencil."},
- {n:"Aramchek Records",u:"https://aramchek.com/",i:"img/family/aramchek.png",b:"The label, named for the underground broadcaster in Philip K. Dick's Radio Free Albemuth."}
-];
+var TABS=[["feed","Feed"],["about","About"]];
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function pretty(d){if(!d)return"";var m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],p=d.split("-");
  if(p.length===3)return m[+p[1]-1]+" "+(+p[2])+", "+p[0];if(p.length===2)return m[+p[1]-1]+" "+p[0];return d}
@@ -111,11 +105,7 @@ var pages={
     +'<span class="m"><span>'+esc(it.src)+'</span><span>'+esc(pretty(it.date))+'</span></span></a>';});
   h+='</div><p class="note">Patches are headlines and short summaries in our own words; the full stories stay with their publishers. New patches are stitched in by hand for now, and an automatic feed is coming.</p>';
   return h;},
- about:function(){return '<h1>About</h1><div class="panel"><p>Paducah, Kentucky is Quilt City, and it is also home to the Paducah Gaseous Diffusion Plant, which enriched uranium from 1952 to 2013. Atomic Quilt pieces those two facts together: a patchwork of reporting, records, and research about the plant, the people who worked there, and what comes next.</p><p>It is a project of the Scientifiction Institute family. The eight-rayed star is the chaos star, and also a cousin of the classic quilt block.</p></div><div class="panel"><h2 style="margin-top:0">Research notes</h2><p>Longer pieces from our own research will land here, with sources.</p></div>';},
- mishpacha:function(){var h='<h1>Mishpacha</h1><p class="lede">The rest of the family. Atomic Quilt is one patch of it.</p><div class="fam">';
-  FAM.forEach(function(f){h+='<a class="fc" href="'+esc(f.u)+'"><div class="pic"><img src="'+esc(f.i)+'" alt=""></div><b>'+esc(f.n)+'</b><span>'+esc(f.b)+'</span></a>';});
-  return h+'</div>';},
- shop:function(){return '<h1>Shop</h1><p class="soon">Quilts, patches and pamphlets are being stitched. Check back soon.</p>';}
+ about:function(){return '<h1>About</h1><div class="panel"><p>Paducah, Kentucky is Quilt City, and it is also home to the Paducah Gaseous Diffusion Plant, which enriched uranium from 1952 to 2013. Atomic Quilt pieces those two facts together: a patchwork of reporting, records, and research about the plant, the people who worked there, and what comes next.</p><p>The eight-rayed star is a nod to the classic quilt block.</p></div><div class="panel"><h2 style="margin-top:0">Research notes</h2><p>Longer pieces from our own research will land here, with sources.</p></div>';}
 };
 var view=document.getElementById("view"),nav=document.getElementById("nav");
 function route(){var id=(location.hash||"#feed").slice(1);if(!pages[id])id="feed";
