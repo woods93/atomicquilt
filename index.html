@@ -13,7 +13,7 @@
 @font-face{font-family:"Space Mono";font-weight:700;font-display:swap;src:url(fonts/space-mono-700.woff2) format("woff2")}
 @font-face{font-family:"Atomic Age";font-weight:400;font-display:swap;src:url(fonts/atomic-age.woff2) format("woff2")}
 :root{color-scheme:dark;--bg:#0f0d1a;--fg:#fbf4ff;--muted:#c3b4d6;--line:#fbf4ff;
- --now:#d81e8a;--cleanup:#14d3cb;--history:#ffe14a;--workers:#7b52ff;--ink:#120a1f;--star:#ff4fa3}
+ --now:#d81e8a;--cleanup:#14d3cb;--history:#ffe14a;--workers:#7b52ff;--research:#a6e22e;--ink:#120a1f;--star:#ff4fa3}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.7 "Space Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -98,14 +98,14 @@ function star(s){return '<svg viewBox="-34 -50 68 100" width="'+(s||80)+'" aria-
 document.getElementById("logo").innerHTML=star(52);
 document.getElementById("yr").textContent=new Date().getFullYear();
 
-var CATS={now:"Now",cleanup:"Cleanup",history:"History",workers:"Workers"};
-var DESC={now:"What is happening at the site and around it today.",cleanup:"Remediation, budgets, and the long road to a finished cleanup.",history:"How the plant came to be, and what the record shows.",workers:"The people who worked there, and what happened to their health."};
+var CATS={now:"Now",cleanup:"Cleanup",history:"History",workers:"Workers",research:"Research"};
+var DESC={now:"What is happening at the site and around it today.",cleanup:"Remediation, budgets, and the long road to a finished cleanup.",history:"How the plant came to be, and what the record shows.",workers:"The people who worked there, and what happened to their health.",research:"Studies, reports, hearings and other source documents."};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function pretty(d){if(!d)return"";var m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],p=d.split("-");
  if(p.length===3)return m[+p[1]-1]+" "+(+p[2])+", "+p[0];if(p.length===2)return m[+p[1]-1]+" "+p[0];return d}
 function hash(str){var h=2166136261;for(var i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
 function rnd(seed){var x=seed||1;return function(){x^=x<<13;x>>>=0;x^=x>>>17;x^=x<<5;x>>>=0;return x/4294967296}}
-var COL={now:"#d81e8a",cleanup:"#14d3cb",history:"#ffe14a",workers:"#7b52ff"};
+var COL={now:"#d81e8a",cleanup:"#14d3cb",history:"#ffe14a",workers:"#7b52ff",research:"#a6e22e"};
 function thumb(it){
  var r=rnd(hash(it.title)),c=COL[it.cat]||"#d81e8a",W=240,H=160,w=60,h=100,o='<svg viewBox="0 0 '+W+' '+H+'" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice"><rect width="'+W+'" height="'+H+'" fill="#120d22"/>';
  var cells=[];
