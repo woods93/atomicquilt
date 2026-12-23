@@ -18,9 +18,9 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.7 "Space Mono",ui-monospace,Menlo,Consolas,monospace}
 a{color:inherit}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(img/quilt.svg) 0 0/560px 560px;opacity:.34}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(img/quilt.svg?v=3) 0 0/400px 500px;opacity:.38}
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,rgba(15,13,26,.0),rgba(15,13,26,.6) 82%)}
-@media (min-width:900px){body::before{background-size:720px 720px}}
+@media (min-width:900px){body::before{background-size:480px 600px}}
 .skip{position:absolute;left:-999px;top:0;background:var(--star);color:var(--ink);padding:.6rem 1rem;z-index:50}.skip:focus{left:0}
 header{text-align:center;padding:34px 16px 6px}
 .brand{display:inline-flex;align-items:center;gap:16px;text-decoration:none;color:var(--fg)}
