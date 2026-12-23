@@ -50,6 +50,7 @@ h2{font-size:24px;margin:1.6em 0 .4em}
 .story .meta span{color:var(--muted);font-weight:400}
 .story h3{font:800 clamp(20px,2.4vw,25px)/1.25 "Playfair Display",serif;margin:12px 0 8px}
 .story p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+.story .src b{color:var(--star)}
 .story .src{display:inline-block;justify-self:start;margin-top:14px;font:400 12px/1 "Space Mono",monospace;letter-spacing:.06em;color:var(--fg);border:1px solid rgba(251,244,255,.28);border-radius:99px;padding:8px 13px}
 .story .th{grid-column:2;grid-row:1/span 3;width:240px;height:160px;border-radius:16px;overflow:hidden;background:#1b1630;box-shadow:0 0 0 1px rgba(251,244,255,.12)}
 .story .th svg{display:block;width:100%;height:100%}
@@ -131,7 +132,7 @@ var pages={
     +'<div class="th">'+thumb(it)+'</div>'
     +'<div class="meta"><i></i>'+CATS[it.cat]+(it.date?'<span>&middot; '+esc(pretty(it.date))+'</span>':'')+'</div>'
     +'<h3>'+esc(it.title)+'</h3><p>'+esc(it.blurb)+'</p>'
-    +'<span class="src">'+esc(it.src)+' &#8599;</span></a>';});
+    +'<span class="src">'+(it.own?'<b>Ours</b> &middot; ':'')+esc(it.src)+' &#8599;</span></a>';});
   if(!n)h+='<p class="empty">Nothing stitched in here yet.</p>';
   h+='</div><p class="note">New stories are added by hand for now; an automatic feed is coming.</p>';
   return h;},
@@ -147,7 +148,12 @@ function route(){var id=(location.hash||"#feed").slice(1);var cat=CATS[id]?id:nu
  view.innerHTML=id==="about"?pages.about():id==="tips"?pages.tips():pages.feed(cat);
  document.title=(id==="feed"?"":(cat?CATS[cat]:id==="tips"?"Send a tip":"About")+" | ")+"Atomic Quilt";}
 window.addEventListener("hashchange",function(){route();window.scrollTo(0,0)});
+function merge(own){var seen={};window.FEED.forEach(function(x){seen[x.url]=1});
+ own.slice().sort(function(a,b){return (b.date||"").localeCompare(a.date||"")}).forEach(function(o){if(seen[o.url])return;
+  var i=0;for(;i<window.FEED.length;i++){var d=window.FEED[i].date;if(d&&d<=(o.date||""))break}
+  window.FEED.splice(i,0,o)})}
 route();
+fetch("data/own.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){if(d.items&&d.items.length){merge(d.items);route()}}).catch(function(){});
 })();
 </script>
 </body></html>

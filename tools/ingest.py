@@ -24,6 +24,8 @@ ATOMIC = re.compile(r"paducah gaseous|gaseous diffusion|pgdp|uranium|enrichment|
                     r"cleanup advisory|citizens advisory", re.I)
 SKIP_TITLE = re.compile(r"sunshine act|instrument approach|takeoff minimums|airworthiness", re.I)
 PADUCAH_OR_KY = re.compile(r"paducah|mccracken|western kentucky|jackson purchase|kentucky", re.I)
+OWN_FEEDS = [("The Mimeograph", "https://themimeograph.com/dispatches/feed.xml", "themimeograph.com")]
+OWN_CATS = {"now", "cleanup", "history", "workers", "research"}
 UA = {"User-Agent": "AtomicQuiltBot/1.0 (+https://atomicquilt.com; headline review list only)"}
 
 def clean(s):
@@ -64,9 +66,38 @@ def known_urls():
     except (FileNotFoundError, ValueError): pass
     return seen
 
+def own_items(xml_bytes):
+    """Items tagged <category>quilt:CAT</category> in our own feeds publish without review."""
+    root = ET.fromstring(xml_bytes)
+    for it in root.iter("item"):
+        cat = next((c.text.split(":", 1)[1].strip() for c in it.findall("category")
+                    if (c.text or "").startswith("quilt:")), None)
+        if cat in OWN_CATS:
+            yield {"cat": cat, "title": clean(it.findtext("title")), "url": (it.findtext("link") or "").strip(),
+                   "date": parse_date(it.findtext("pubDate")), "blurb": clean(it.findtext("description")), "own": 1}
+
+def update_own(offline):
+    seen = set(re.findall(r'url:"([^"]+)"', open(os.path.join(ROOT, "feed.js"), encoding="utf-8").read()))
+    path = os.path.join(ROOT, "data", "own.json"); items_out = []; report = []
+    for name, url, label in OWN_FEEDS:
+        try:
+            data = open(os.path.join(offline, re.sub(r"\W+", "_", name) + "_own.xml"), "rb").read() if offline else fetch(url)
+            n = 0
+            for it in own_items(data):
+                if it["url"] in seen: continue
+                it["src"] = label; items_out.append(it); n += 1
+            report.append(f"{name} (ours): {n} item(s) tagged for the feed")
+        except Exception as e:
+            report.append(f"{name} (ours): FAILED ({type(e).__name__}: {e})")
+            try: items_out = json.load(open(path)).get("items", [])   # keep what we had
+            except Exception: pass
+    json.dump({"items": items_out}, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    return report
+
 def main():
     offline = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--offline" else None
     seen = known_urls(); out = []; report = []
+    report += update_own(offline)
     for name, url, only_atomic, label in FEEDS:
         try:
             if offline:
