@@ -121,7 +121,7 @@ def main():
     have = {i["url"] for i in out}
     cutoff = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
     for i in old:
-        if i["url"] not in have and i["url"] not in seen and (i.get("date") or "9999") >= cutoff:
+        if i["url"] not in have and i["url"] not in seen and (i.get("date") or "9999") >= cutoff and not SKIP_TITLE.search(i["title"]) and (i["feed"] == "Federal Register" or ATOMIC.search(i["title"] + " " + i.get("snippet", ""))):
             out.append(i)
     out.sort(key=lambda i: i.get("date") or "", reverse=True)
     os.makedirs(os.path.dirname(path), exist_ok=True)
