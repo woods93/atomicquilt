@@ -5,7 +5,7 @@
 <title>Atomic Quilt</title>
 <meta name="description" content="Atomic Quilt: Paducah's atomic history and present, stitched together from the record.">
 <meta name="theme-color" content="#0f0d1a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-34 -50 68 100%22%3E%3Crect x=%22-34%22 y=%22-50%22 width=%2268%22 height=%22100%22 fill=%22%230f0d1a%22/%3E%3Cpolygon points=%220%2C-47 30%2C0 0%2C47 -30%2C0%22 fill=%22none%22 stroke=%22%2314d3cb%22 stroke-width=%221.6%22 opacity=%22.75%22/%3E%3Cpath d=%22M3.6%2C0.0L0.0%2C-44.0L-3.6%2C-0.0ZM-0.0%2C3.6L40.0%2C0.0L0.0%2C-3.6ZM-3.6%2C0.0L0.0%2C40.0L3.6%2C-0.0ZM-0.0%2C-3.6L-44.0%2C0.0L0.0%2C3.6ZM1.8%2C1.8L17.7%2C-17.7L-1.8%2C-1.8ZM-1.8%2C1.8L17.7%2C17.7L1.8%2C-1.8ZM-1.8%2C-1.8L-17.7%2C17.7L1.8%2C1.8ZM1.8%2C-1.8L-17.7%2C-17.7L-1.8%2C1.8Z%22 fill=%22%23ff4fa3%22/%3E%3Ccircle r=%2215%22 fill=%22none%22 stroke=%22%23fbf4ff%22 stroke-width=%221.3%22 opacity=%22.85%22/%3E%3Ccircle cx=%2210.6%22 cy=%22-10.6%22 r=%223%22 fill=%22%23ffe14a%22/%3E%3Ccircle cx=%2210.6%22 cy=%2210.6%22 r=%223%22 fill=%22%2314d3cb%22/%3E%3Ccircle cx=%22-10.6%22 cy=%2210.6%22 r=%223%22 fill=%22%23ffe14a%22/%3E%3Ccircle cx=%22-10.6%22 cy=%22-10.6%22 r=%223%22 fill=%22%2314d3cb%22/%3E%3Ccircle r=%224.6%22 fill=%22%23fbf4ff%22/%3E%3Ccircle r=%222.2%22 fill=%22%23d81e8a%22/%3E%3Ccircle cx=%220%22 cy=%22-47%22 r=%222.2%22 fill=%22%23ffe14a%22/%3E%3Ccircle cx=%220%22 cy=%2247%22 r=%222.2%22 fill=%22%23ffe14a%22/%3E%3Ccircle cx=%22-30%22 r=%222.2%22 fill=%22%237df0d8%22/%3E%3Ccircle cx=%2230%22 r=%222.2%22 fill=%22%237df0d8%22/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet">
 <style>
@@ -25,7 +25,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .app{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
 .side{position:sticky;top:0;height:100vh;overflow:auto;padding:26px 16px 24px;background:rgba(11,9,22,.86);backdrop-filter:blur(6px);border-right:1px solid rgba(251,244,255,.14);display:flex;flex-direction:column}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);padding:0 8px}
-.brand svg{width:36px;height:auto;flex:none}
+.brand svg{width:46px;height:auto;flex:none}
 .brand b{white-space:nowrap;font:400 25px/1 "Atomic Age","Playfair Display",serif;letter-spacing:.03em;text-shadow:2px 2px 0 var(--now),4px 4px 0 var(--cleanup)}
 .tag{font:400 11px/1.5 "Space Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 8px 0}
 nav{display:flex;flex-direction:column;gap:4px;margin:26px 0 0}
@@ -62,7 +62,7 @@ footer{color:var(--muted);font-size:13px;padding:24px 28px 40px;border-top:1px s
 @media (max-width:860px){
  .app{display:block}
  .side{position:static;height:auto;padding:14px 12px 8px;flex-direction:column;border-right:0;border-bottom:1px solid rgba(251,244,255,.14);backdrop-filter:none}
- .brand svg{width:34px}.brand b{font-size:26px}
+ .brand svg{width:40px}.brand b{font-size:26px}
  .tag,.side .copy{display:none}
  nav{flex-direction:row;overflow-x:auto;gap:8px;margin:12px 0 4px;padding-bottom:6px;scrollbar-width:thin}
  nav a{flex:none;padding:10px 14px;font-size:13px;border:1px solid rgba(251,244,255,.22);border-radius:99px}
@@ -94,7 +94,7 @@ footer{color:var(--muted);font-size:13px;padding:24px 28px 40px;border-top:1px s
 (function(){
 "use strict";
 /* eight-rayed chaos star in a quilt diamond, with atomic orbit and particles */
-function star(s){return '<svg viewBox="-34 -50 68 100" width="'+(s||80)+'" aria-hidden="true" focusable="false"><polygon points="0,-47 30,0 0,47 -30,0" fill="none" stroke="#14d3cb" stroke-width="1.6" opacity=".75"/><path d="M3.6,0.0L0.0,-44.0L-3.6,-0.0ZM-0.0,3.6L40.0,0.0L0.0,-3.6ZM-3.6,0.0L0.0,40.0L3.6,-0.0ZM-0.0,-3.6L-44.0,0.0L0.0,3.6ZM1.8,1.8L17.7,-17.7L-1.8,-1.8ZM-1.8,1.8L17.7,17.7L1.8,-1.8ZM-1.8,-1.8L-17.7,17.7L1.8,1.8ZM1.8,-1.8L-17.7,-17.7L-1.8,1.8Z" fill="#ff4fa3"/><circle r="15" fill="none" stroke="#fbf4ff" stroke-width="1.3" opacity=".85"/><circle cx="10.6" cy="-10.6" r="3" fill="#ffe14a"/><circle cx="10.6" cy="10.6" r="3" fill="#14d3cb"/><circle cx="-10.6" cy="10.6" r="3" fill="#ffe14a"/><circle cx="-10.6" cy="-10.6" r="3" fill="#14d3cb"/><circle r="4.6" fill="#fbf4ff"/><circle r="2.2" fill="#d81e8a"/><circle cx="0" cy="-47" r="2.2" fill="#ffe14a"/><circle cx="0" cy="47" r="2.2" fill="#ffe14a"/><circle cx="-30" r="2.2" fill="#7df0d8"/><circle cx="30" r="2.2" fill="#7df0d8"/></svg>';}
+function star(s){return '<svg viewBox="-34 -34 68 68" width="'+(s||80)+'" aria-hidden="true" focusable="false"><path d="M3.04,0.00L0.00,-47.50L-3.04,-0.00ZM-0.00,2.66L24.70,0.00L0.00,-2.66ZM-2.66,0.00L0.00,24.70L2.66,-0.00ZM-0.00,-3.04L-47.50,0.00L0.00,3.04ZM1.41,1.41L10.75,-10.75L-1.41,-1.41ZM-1.41,1.41L10.75,10.75L1.41,-1.41ZM-1.41,-1.41L-10.75,10.75L1.41,1.41ZM1.41,-1.41L-10.75,-10.75L-1.41,1.41Z" fill="#fbf4ff"/><circle r="22" fill="none" stroke="#14d3cb" stroke-width="1.8"/><circle cx="15.6" cy="-15.6" r="3.6" fill="#ffe14a"/><circle r="3.4" fill="#e8208f"/></svg>'}
 document.getElementById("logo").innerHTML=star(52);
 document.getElementById("yr").textContent=new Date().getFullYear();
 
