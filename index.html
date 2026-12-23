@@ -22,61 +22,73 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,rgba(15,13,26,.0),rgba(15,13,26,.6) 82%)}
 @media (min-width:900px){body::before{background-size:480px 600px}}
 .skip{position:absolute;left:-999px;top:0;background:var(--star);color:var(--ink);padding:.6rem 1rem;z-index:50}.skip:focus{left:0}
-header{text-align:center;padding:34px 16px 6px}
-.brand{display:inline-flex;align-items:center;gap:16px;text-decoration:none;color:var(--fg)}
-.brand svg{width:clamp(40px,6.5vw,62px);height:auto;flex:none}
-.brand b{font:400 clamp(38px,7.4vw,74px)/1 "Atomic Age","Playfair Display",serif;letter-spacing:.03em;display:inline-block;text-shadow:3px 3px 0 var(--now),6px 6px 0 var(--cleanup)}
-.tag{font:400 13px/1.4 "Space Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:10px 0 0}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 30px;margin:22px auto 0;padding:0 16px}
-nav a{text-decoration:none;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:6px 0;border-bottom:2px solid transparent}
-nav a[aria-current=page]{border-color:var(--star)}
-nav a:hover{border-color:var(--muted)}
-.stitch{height:10px;margin:22px auto 0;max-width:1180px;background:repeating-linear-gradient(90deg,var(--star) 0 14px,transparent 14px 24px);opacity:.55}
-main{max-width:1180px;margin:0 auto;padding:30px 16px 80px}
+.app{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;overflow:auto;padding:26px 16px 24px;background:rgba(11,9,22,.86);backdrop-filter:blur(6px);border-right:1px solid rgba(251,244,255,.14);display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);padding:0 8px}
+.brand svg{width:36px;height:auto;flex:none}
+.brand b{white-space:nowrap;font:400 25px/1 "Atomic Age","Playfair Display",serif;letter-spacing:.03em;text-shadow:2px 2px 0 var(--now),4px 4px 0 var(--cleanup)}
+.tag{font:400 11px/1.5 "Space Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 8px 0}
+nav{display:flex;flex-direction:column;gap:4px;margin:26px 0 0}
+nav a{display:flex;align-items:center;gap:14px;text-decoration:none;font:700 15px/1 "Space Mono",monospace;padding:13px 14px;border-radius:14px;color:var(--fg)}
+nav a:hover{background:rgba(251,244,255,.07)}
+nav a[aria-current=page]{background:rgba(251,244,255,.13)}
+nav a:focus-visible{outline:3px solid var(--star);outline-offset:1px}
+nav .ic{width:14px;height:22px;flex:none;background:var(--c,var(--fg));clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+nav hr{border:0;border-top:1px solid rgba(251,244,255,.14);margin:10px 8px;width:calc(100% - 16px)}
+.side .copy{margin-top:auto;padding:24px 8px 0;font-size:12px;color:var(--muted)}
+.col{min-width:0;display:flex;flex-direction:column;background:rgba(13,11,24,.8)}
+main{width:100%;max-width:900px;margin:0 auto;padding:34px 28px 60px;flex:1}
 h1,h2{font-family:"Playfair Display",serif;font-weight:800;line-height:1.1}
-h1{font-size:clamp(28px,5vw,44px);margin:0 0 .4em}
+h1{font-size:clamp(28px,4vw,40px);margin:0 0 .35em}
 h2{font-size:24px;margin:1.6em 0 .4em}
-.lede{color:var(--muted);font-size:16px;max-width:46rem}
-.key{display:flex;flex-wrap:wrap;gap:8px 12px;margin:16px 0 22px}
-.key button{all:unset;cursor:pointer;font:400 12px/1 "Space Mono",monospace;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;border:2px solid var(--c,var(--fg));color:var(--fg)}
-.key button[aria-pressed=true]{background:var(--c,var(--fg));color:var(--ink);font-weight:700}
-.key button:focus-visible{outline:3px solid var(--star);outline-offset:2px}
-.quilt{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));grid-auto-flow:dense;gap:12px}
-.patch{position:relative;display:flex;flex-direction:column;padding:20px 20px 16px;min-height:230px;color:#fff;background:var(--c);text-decoration:none;isolation:isolate}
-.patch::before{content:"";position:absolute;inset:6px;border:2px dashed rgba(255,255,255,.38);pointer-events:none;z-index:-1}
-.patch.big{grid-column:span 2}
-.patch[data-cat=history],.patch[data-cat=cleanup]{color:var(--ink)}.patch[data-cat=history]::before,.patch[data-cat=cleanup]::before{border-color:rgba(18,10,31,.4)}
-.patch .k{font:700 11px/1 "Space Mono",monospace;letter-spacing:.16em;text-transform:uppercase;opacity:.9}
-.patch h3{font:800 20px/1.25 "Playfair Display",serif;margin:12px 0 8px}
-.patch.big h3{font-size:clamp(24px,3.4vw,32px)}
-.patch p{margin:0 0 auto;font-size:13.5px;line-height:1.55}
-.patch .m{margin-top:14px;font:400 12px/1.3 "Space Mono",monospace;letter-spacing:.06em;opacity:.92;display:flex;justify-content:space-between;gap:8px}
-.patch:hover,.patch:focus-visible{transform:translateY(-3px) rotate(-.4deg);box-shadow:0 12px 24px rgba(0,0,0,.5);outline:3px solid var(--star);outline-offset:2px}
-.patch{transition:transform .15s,box-shadow .15s}
-@media (prefers-reduced-motion:reduce){.patch{transition:none}.patch:hover{transform:none}}
-@media (max-width:560px){.patch.big{grid-column:span 1}}
+.lede{color:var(--muted);font-size:15px;max-width:46rem;margin:0 0 8px}
+.list{margin-top:18px}
+.story{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:10px 28px;align-items:start;padding:24px 0;border-top:1px solid rgba(251,244,255,.14);text-decoration:none;color:inherit}
+.story:first-child{border-top:0}
+.story .meta{display:flex;align-items:center;gap:9px;font:700 12px/1 "Space Mono",monospace;letter-spacing:.06em}
+.story .meta i{width:9px;height:15px;background:var(--c);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);flex:none}
+.story .meta span{color:var(--muted);font-weight:400}
+.story h3{font:800 clamp(20px,2.4vw,25px)/1.25 "Playfair Display",serif;margin:12px 0 8px}
+.story p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+.story .src{display:inline-block;justify-self:start;margin-top:14px;font:400 12px/1 "Space Mono",monospace;letter-spacing:.06em;color:var(--fg);border:1px solid rgba(251,244,255,.28);border-radius:99px;padding:8px 13px}
+.story .th{grid-column:2;grid-row:1/span 3;width:240px;height:160px;border-radius:16px;overflow:hidden;background:#1b1630;box-shadow:0 0 0 1px rgba(251,244,255,.12)}
+.story .th svg{display:block;width:100%;height:100%}
+.story:hover h3,.story:focus-visible h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--c)}
+.story:focus-visible{outline:3px solid var(--star);outline-offset:4px;border-radius:6px}
 .note{color:var(--muted);font-size:13px;margin-top:26px;max-width:50rem}
-.fam{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:24px 0 8px}
-.fc{display:block;background:#1b1630;border:1px solid rgba(251,244,255,.28);padding:18px;text-decoration:none}
-.fc:hover,.fc:focus-visible{border-color:var(--star);outline:none;transform:translateY(-2px)}
-.fc .pic{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#0a0814;margin:0 0 14px}
-.fc .pic img{max-width:78%;max-height:84%;width:auto;height:auto}
-.fc b{font:800 20px/1.2 "Playfair Display",serif;display:block}
-.fc span{color:var(--muted);font-size:13px;display:block;margin-top:6px}
-.panel{background:#1b1630;border:1px solid rgba(251,244,255,.24);padding:20px 22px;margin:18px 0;max-width:50rem}
-.soon{text-align:center;color:var(--muted);padding:60px 0;font-style:italic}
-footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 16px 50px;border-top:1px solid rgba(251,244,255,.22)}
-footer a{margin:0 2px}
+.panel{background:#1b1630;border:1px solid rgba(251,244,255,.24);padding:20px 22px;margin:18px 0;max-width:50rem;border-radius:14px}
+.empty{color:var(--muted);padding:40px 0}
+footer{color:var(--muted);font-size:13px;padding:24px 28px 40px;border-top:1px solid rgba(251,244,255,.14)}
+@media (max-width:860px){
+ .app{display:block}
+ .side{position:static;height:auto;padding:14px 12px 8px;flex-direction:column;border-right:0;border-bottom:1px solid rgba(251,244,255,.14);backdrop-filter:none}
+ .brand svg{width:34px}.brand b{font-size:26px}
+ .tag,.side .copy{display:none}
+ nav{flex-direction:row;overflow-x:auto;gap:8px;margin:12px 0 4px;padding-bottom:6px;scrollbar-width:thin}
+ nav a{flex:none;padding:10px 14px;font-size:13px;border:1px solid rgba(251,244,255,.22);border-radius:99px}
+ nav hr{display:none}
+ main{padding:22px 16px 40px}
+ .story{grid-template-columns:minmax(0,1fr) 104px;gap:8px 14px;padding:18px 0}
+ .story .th{width:104px;height:78px;border-radius:11px}
+ .story p{grid-column:1/-1}
+ .story .src{grid-column:1/-1;justify-self:start}
+ .story .th{grid-row:1/span 2}
+ footer{padding:20px 16px 36px}
+}
 </style></head><body>
 <a class="skip" href="#view">Skip to content</a>
-<header>
- <a class="brand" href="#feed" aria-label="Atomic Quilt home"><span id="logo"></span><b>Atomic Quilt</b></a>
- <p class="tag">Paducah's atomic history, stitched together</p>
- <nav id="nav" aria-label="Sections"></nav>
- <div class="stitch" aria-hidden="true"></div>
-</header>
-<main id="view" tabindex="-1"></main>
-<footer>Headlines link to their original sources.<div style="margin-top:10px">&copy; <span id="yr"></span> Atomic Quilt</div></footer>
+<div class="app">
+ <aside class="side">
+  <a class="brand" href="#feed" aria-label="Atomic Quilt home"><span id="logo"></span><b>Atomic Quilt</b></a>
+  <p class="tag">Paducah's atomic history, stitched together</p>
+  <nav id="nav" aria-label="Sections"></nav>
+  <div class="copy">&copy; <span id="yr"></span> Atomic Quilt</div>
+ </aside>
+ <div class="col">
+  <main id="view" tabindex="-1"></main>
+  <footer>Headlines link to their original sources. Summaries are in our own words; the full stories stay with their publishers.</footer>
+ </div>
+</div>
 <script src="feed.js"></script>
 <script>
 (function(){
@@ -87,32 +99,51 @@ document.getElementById("logo").innerHTML=star(52);
 document.getElementById("yr").textContent=new Date().getFullYear();
 
 var CATS={now:"Now",cleanup:"Cleanup",history:"History",workers:"Workers"};
-var TABS=[["feed","Feed"],["about","About"]];
+var DESC={now:"What is happening at the site and around it today.",cleanup:"Remediation, budgets, and the long road to a finished cleanup.",history:"How the plant came to be, and what the record shows.",workers:"The people who worked there, and what happened to their health."};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function pretty(d){if(!d)return"";var m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],p=d.split("-");
  if(p.length===3)return m[+p[1]-1]+" "+(+p[2])+", "+p[0];if(p.length===2)return m[+p[1]-1]+" "+p[0];return d}
-var filter="all";
+function hash(str){var h=2166136261;for(var i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function rnd(seed){var x=seed||1;return function(){x^=x<<13;x>>>=0;x^=x>>>17;x^=x<<5;x>>>=0;return x/4294967296}}
+var COL={now:"#d81e8a",cleanup:"#14d3cb",history:"#ffe14a",workers:"#7b52ff"};
+function thumb(it){
+ var r=rnd(hash(it.title)),c=COL[it.cat]||"#d81e8a",W=240,H=160,w=60,h=100,o='<svg viewBox="0 0 '+W+' '+H+'" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice"><rect width="'+W+'" height="'+H+'" fill="#120d22"/>';
+ var cells=[];
+ for(var j=-1;j<3;j++)for(var i=-1;i<5;i++){cells.push([i*w,j*h]);cells.push([i*w+w/2,j*h+h/2])}
+ var si=Math.floor(r()*cells.length);
+ cells.forEach(function(p,k){
+  var x=p[0],y=p[1],hw=w/2-3,hh=h/2-3,fill=r()<.34?(.18+r()*.5):0;
+  if(fill>0)o+='<polygon points="'+x+','+(y-hh)+' '+(x+hw)+','+y+' '+x+','+(y+hh)+' '+(x-hw)+','+y+'" fill="'+c+'" opacity="'+fill.toFixed(2)+'"/>';});
+ var cx=60+r()*120,cy=40+r()*80,sc=.55+r()*.3,d="";
+ [[0,50,3],[90,24,2.6],[180,24,2.6],[270,50,3],[45,15,2],[135,15,2],[225,15,2],[315,15,2]].forEach(function(q){
+  var a=(q[0]-90)*Math.PI/180,R=q[1]*sc*1.5,hw=q[2]*sc*1.5,tx=R*Math.cos(a),ty=R*Math.sin(a),bx=-Math.sin(a)*hw,by=Math.cos(a)*hw;
+  d+='M'+(cx+bx).toFixed(1)+','+(cy+by).toFixed(1)+'L'+(cx+tx).toFixed(1)+','+(cy+ty).toFixed(1)+'L'+(cx-bx).toFixed(1)+','+(cy-by).toFixed(1)+'Z';});
+ o+='<path d="'+d+'" fill="#fbf4ff"/><circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="3.5" fill="'+c+'"/></svg>';
+ return o;}
 var pages={
- feed:function(){
-  var h='<h1>The Feed</h1><p class="lede">One patch per story, linked out to where it came from. Colors sort the record: what is happening now, the cleanup, the history, and the workers.</p>';
-  h+='<div class="key" role="group" aria-label="Filter patches"><button type="button" data-f="all" aria-pressed="'+(filter==="all")+'">All</button>';
-  for(var k in CATS)h+='<button type="button" data-f="'+k+'" style="--c:var(--'+k+')" aria-pressed="'+(filter===k)+'">'+CATS[k]+'</button>';
-  h+='</div><div class="quilt">';
+ feed:function(cat){
+  var h='<h1>'+(cat?CATS[cat]:'Home')+'</h1><p class="lede">'+(cat?DESC[cat]:'Paducah\'s atomic history and present, one story at a time, linked out to where it came from.')+'</p><div class="list">';
+  var n=0;
   window.FEED.forEach(function(it){
-   if(filter!=="all"&&it.cat!==filter)return;
-   h+='<a class="patch'+(it.big?' big':'')+'" data-cat="'+it.cat+'" style="--c:var(--'+it.cat+')" href="'+esc(it.url)+'" target="_blank" rel="noopener">'
-    +'<span class="k">'+CATS[it.cat]+'</span><h3>'+esc(it.title)+'</h3><p>'+esc(it.blurb)+'</p>'
-    +'<span class="m"><span>'+esc(it.src)+'</span><span>'+esc(pretty(it.date))+'</span></span></a>';});
-  h+='</div><p class="note">Patches are headlines and short summaries in our own words; the full stories stay with their publishers. New patches are stitched in by hand for now, and an automatic feed is coming.</p>';
+   if(cat&&it.cat!==cat)return;n++;
+   h+='<a class="story" style="--c:'+COL[it.cat]+'" href="'+esc(it.url)+'" target="_blank" rel="noopener">'
+    +'<div class="th">'+thumb(it)+'</div>'
+    +'<div class="meta"><i></i>'+CATS[it.cat]+(it.date?'<span>&middot; '+esc(pretty(it.date))+'</span>':'')+'</div>'
+    +'<h3>'+esc(it.title)+'</h3><p>'+esc(it.blurb)+'</p>'
+    +'<span class="src">'+esc(it.src)+' &#8599;</span></a>';});
+  if(!n)h+='<p class="empty">Nothing stitched in here yet.</p>';
+  h+='</div><p class="note">New stories are added by hand for now; an automatic feed is coming.</p>';
   return h;},
  about:function(){return '<h1>About</h1><div class="panel"><p>Paducah, Kentucky is Quilt City, and it is also home to the Paducah Gaseous Diffusion Plant, which enriched uranium from 1952 to 2013. Atomic Quilt pieces those two facts together: a patchwork of reporting, records, and research about the plant, the people who worked there, and what comes next.</p><p>The eight-rayed star is a nod to the classic quilt block.</p></div><div class="panel"><h2 style="margin-top:0">Research notes</h2><p>Longer pieces from our own research will land here, with sources.</p></div>';}
 };
 var view=document.getElementById("view"),nav=document.getElementById("nav");
-function route(){var id=(location.hash||"#feed").slice(1);if(!pages[id])id="feed";
- nav.innerHTML=TABS.map(function(t){return '<a href="#'+t[0]+'"'+(t[0]===id?' aria-current="page"':'')+'>'+t[1]+'</a>'}).join("");
- view.innerHTML=pages[id]();
- document.title=(id==="feed"?"":TABS.filter(function(t){return t[0]===id})[0][1]+" | ")+"Atomic Quilt";}
-view.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-f]");if(!b)return;filter=b.getAttribute("data-f");route();});
+function route(){var id=(location.hash||"#feed").slice(1);var cat=CATS[id]?id:null;
+ if(!cat&&id!=="about")id="feed";
+ var items=[["feed","Home",null]];for(var k in CATS)items.push([k,CATS[k],k]);
+ nav.innerHTML=items.map(function(t){return '<a href="#'+t[0]+'"'+(t[0]===id?' aria-current="page"':'')+(t[2]?' style="--c:'+COL[t[2]]+'"':'')+'><span class="ic" style="--c:'+(t[2]?COL[t[2]]:"#fbf4ff")+'"></span>'+t[1]+'</a>'}).join("")
+  +'<hr><a href="#about"'+(id==="about"?' aria-current="page"':'')+'><span class="ic" style="--c:#ff4fa3"></span>About</a>';
+ view.innerHTML=id==="about"?pages.about():pages.feed(cat);
+ document.title=(id==="feed"?"":(cat?CATS[cat]:"About")+" | ")+"Atomic Quilt";}
 window.addEventListener("hashchange",function(){route();window.scrollTo(0,0)});
 route();
 })();
