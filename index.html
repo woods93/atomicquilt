@@ -57,6 +57,7 @@ h2{font-size:24px;margin:1.6em 0 .4em}
 .story:focus-visible{outline:3px solid var(--star);outline-offset:4px;border-radius:6px}
 .note{color:var(--muted);font-size:13px;margin-top:26px;max-width:50rem}
 .panel{background:#1b1630;border:1px solid rgba(251,244,255,.24);padding:20px 22px;margin:18px 0;max-width:50rem;border-radius:14px}
+.btn{display:inline-block;background:var(--star);color:var(--ink);font:700 14px/1 "Space Mono",monospace;padding:13px 18px;border-radius:99px;text-decoration:none}.btn:hover,.btn:focus-visible{background:var(--fg);outline:3px solid var(--star);outline-offset:2px}
 .empty{color:var(--muted);padding:40px 0}
 footer{color:var(--muted);font-size:13px;padding:24px 28px 40px;border-top:1px solid rgba(251,244,255,.14)}
 @media (max-width:860px){
@@ -134,16 +135,17 @@ var pages={
   if(!n)h+='<p class="empty">Nothing stitched in here yet.</p>';
   h+='</div><p class="note">New stories are added by hand for now; an automatic feed is coming.</p>';
   return h;},
+ tips:function(){var u=["csgwoods","gmail.com"].join("@");var href="mailto:"+u+"?subject="+encodeURIComponent("Atomic Quilt: tip or correction")+"&body="+encodeURIComponent("What did you see, or what needs fixing?\n\nLink to a source, if you have one:\n\nMay we use your name? (yes / no, and how you would like to be credited):\n");return '<h1>Send a tip or correction</h1><p class="lede">Saw a story we missed, or something we got wrong? Tell us.</p><div class="panel"><p>Useful things to include: what happened, roughly when, and a link to a document, article or public record if you have one. Corrections are welcome too, with the headline and what should change.</p><p>Say in your message whether we may use your name. Leave it out if you would rather stay anonymous.</p><p><a class="btn" href="'+href+'">Email a tip or correction</a></p></div>';},
  about:function(){return '<h1>About</h1><div class="panel"><p>Paducah, Kentucky is Quilt City, and it is also home to the Paducah Gaseous Diffusion Plant, which enriched uranium from 1952 to 2013. Atomic Quilt pieces those two facts together: a patchwork of reporting, records, and research about the plant, the people who worked there, and what comes next.</p><p>The eight-rayed star is a nod to the classic quilt block.</p></div><div class="panel"><h2 style="margin-top:0">Research notes</h2><p>Longer pieces from our own research will land here, with sources.</p></div>';}
 };
 var view=document.getElementById("view"),nav=document.getElementById("nav");
 function route(){var id=(location.hash||"#feed").slice(1);var cat=CATS[id]?id:null;
- if(!cat&&id!=="about")id="feed";
+ if(!cat&&id!=="about"&&id!=="tips")id="feed";
  var items=[["feed","Home",null]];for(var k in CATS)items.push([k,CATS[k],k]);
  nav.innerHTML=items.map(function(t){return '<a href="#'+t[0]+'"'+(t[0]===id?' aria-current="page"':'')+(t[2]?' style="--c:'+COL[t[2]]+'"':'')+'><span class="ic" style="--c:'+(t[2]?COL[t[2]]:"#fbf4ff")+'"></span>'+t[1]+'</a>'}).join("")
-  +'<hr><a href="#about"'+(id==="about"?' aria-current="page"':'')+'><span class="ic" style="--c:#ff4fa3"></span>About</a>';
- view.innerHTML=id==="about"?pages.about():pages.feed(cat);
- document.title=(id==="feed"?"":(cat?CATS[cat]:"About")+" | ")+"Atomic Quilt";}
+  +'<hr><a href="#about"'+(id==="about"?' aria-current="page"':'')+'><span class="ic" style="--c:#ff4fa3"></span>About</a><a href="#tips"'+(id==="tips"?' aria-current="page"':'')+'><span class="ic" style="--c:#fbf4ff"></span>Send a tip</a>';
+ view.innerHTML=id==="about"?pages.about():id==="tips"?pages.tips():pages.feed(cat);
+ document.title=(id==="feed"?"":(cat?CATS[cat]:id==="tips"?"Send a tip":"About")+" | ")+"Atomic Quilt";}
 window.addEventListener("hashchange",function(){route();window.scrollTo(0,0)});
 route();
 })();
