@@ -19,9 +19,10 @@ FEEDS = [
     ("WKMS", "https://www.wkms.org/rss.xml", True, "wkms.org"),
     ("Paducah Sun", "https://www.paducahsun.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc", True, "paducahsun.com"),
 ]
-ATOMIC = re.compile(r"paducah gaseous|gaseous diffusion|pgdp|uranium|enrichment|enrich|general matter|global laser|silex|"
-                    r"nuclear|radioactiv|radiation|depleted|portsmouth paducah|energy hub|mccracken|environmental management|"
+ATOMIC = re.compile(r"paducah gaseous|gaseous diffusion|pgdp|uranium|enrichment|general matter|global laser|silex|"
+                    r"nuclear|radioactiv|radiation|depleted|portsmouth paducah|energy hub|environmental management|"
                     r"cleanup advisory|citizens advisory", re.I)
+SKIP_TITLE = re.compile(r"sunshine act|instrument approach|takeoff minimums|airworthiness", re.I)
 PADUCAH_OR_KY = re.compile(r"paducah|mccracken|western kentucky|jackson purchase|kentucky", re.I)
 UA = {"User-Agent": "AtomicQuiltBot/1.0 (+https://atomicquilt.com; headline review list only)"}
 
@@ -74,7 +75,7 @@ def main():
                 data = fetch(url)
             n = 0
             for title, link, desc, date in items(data):
-                if not title or not link or link in seen: continue
+                if not title or not link or link in seen or SKIP_TITLE.search(title): continue
                 text = f"{title} {desc}"
                 if only_atomic and not (ATOMIC.search(text) and PADUCAH_OR_KY.search(text)): continue
                 out.append({"title": title, "url": link, "src": label, "date": date,
