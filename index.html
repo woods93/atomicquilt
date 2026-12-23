@@ -50,7 +50,11 @@ h2{font-size:24px;margin:1.6em 0 .4em}
 .story .meta span{color:var(--muted);font-weight:400}
 .story h3{font:800 clamp(20px,2.4vw,25px)/1.25 "Playfair Display",serif;margin:12px 0 8px}
 .story p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
-.story .src b{color:var(--star)}
+.story .src b{color:var(--star);letter-spacing:.04em}
+.story .src .beam{vertical-align:-1px;margin-right:6px;overflow:visible}
+.story .src .beam .ray{transform-origin:4.5px 6px;animation:beam 2.4s ease-in-out infinite}
+@keyframes beam{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.story .src .beam .ray{animation:none}}
 .story .src{display:inline-block;justify-self:start;margin-top:14px;font:400 12px/1 "Space Mono",monospace;letter-spacing:.06em;color:var(--fg);border:1px solid rgba(251,244,255,.28);border-radius:99px;padding:8px 13px}
 .story .th{grid-column:2;grid-row:1/span 3;width:240px;height:160px;border-radius:16px;overflow:hidden;background:#1b1630;box-shadow:0 0 0 1px rgba(251,244,255,.12)}
 .story .th svg{display:block;width:100%;height:100%}
@@ -132,7 +136,7 @@ var pages={
     +'<div class="th">'+thumb(it)+'</div>'
     +'<div class="meta"><i></i>'+CATS[it.cat]+(it.date?'<span>&middot; '+esc(pretty(it.date))+'</span>':'')+'</div>'
     +'<h3>'+esc(it.title)+'</h3><p>'+esc(it.blurb)+'</p>'
-    +'<span class="src">'+(it.own?'<b>Ours</b> &middot; ':'')+esc(it.src)+' &#8599;</span></a>';});
+    +'<span class="src">'+(it.own?'<svg class="beam" viewBox="0 0 26 12" width="26" height="12" aria-hidden="true" focusable="false"><circle cx="2.5" cy="6" r="2" fill="#ff4fa3"/><path class="ray" d="M4.5 5.3L19 1.6V10.4L4.5 6.7Z" fill="#ff4fa3" opacity=".85"/><path d="M22 6l-1.1-1.1L22 0.2 23.1 4.9 25.4 6 23.1 7.1 22 11.8 20.9 7.1z" fill="#fbf4ff"/></svg><b>Transmission</b> &middot; ':'')+esc(it.src)+' &#8599;</span></a>';});
   if(!n)h+='<p class="empty">Nothing stitched in here yet.</p>';
   h+='</div><p class="note">New stories are added by hand for now; an automatic feed is coming.</p>';
   return h;},
