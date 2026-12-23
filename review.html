@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Review candidates | Atomic Quilt</title>
+<style>
+@font-face{font-family:"Space Mono";font-weight:400;src:url(fonts/space-mono-400.woff2) format("woff2")}
+@font-face{font-family:"Space Mono";font-weight:700;src:url(fonts/space-mono-700.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#0f0d1a;--fg:#fbf4ff;--muted:#c3b4d6;--star:#ff4fa3;--ink:#120a1f}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 "Space Mono",monospace;padding:28px 16px 80px}
+main{max-width:860px;margin:0 auto}
+h1{font:800 32px/1.1 Georgia,serif;margin:0 0 6px}
+.muted{color:var(--muted);font-size:13px}
+.card{border:1px solid rgba(251,244,255,.22);border-radius:14px;padding:16px 18px;margin:16px 0;background:#1b1630}
+.card h2{font:800 20px/1.25 Georgia,serif;margin:0 0 6px}
+.card a{color:var(--fg)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+select,textarea,button{font:inherit;color:var(--fg);background:#0f0d1a;border:1px solid rgba(251,244,255,.35);border-radius:8px;padding:8px 10px}
+textarea{width:100%;min-height:70px}
+button{cursor:pointer;background:var(--star);color:var(--ink);font-weight:700;border:0}
+button.ghost{background:transparent;color:var(--fg);border:1px solid rgba(251,244,255,.35);font-weight:400}
+.big{white-space:pre-wrap;word-break:break-word;background:#0a0814;border-radius:8px;padding:10px;font-size:12px;margin-top:10px;display:none}
+.snip{color:var(--muted);font-size:13px}
+</style></head><body><main>
+<h1>Review candidates</h1>
+<p class="muted" id="meta">Loading…</p>
+<p class="muted">Nothing here is published. For each story worth keeping: pick a category, write the summary in your own words, click “Copy feed entry,” and send it to Hermes (or paste it at the top of feed.js). The snippet is only there to help you decide.</p>
+<div id="list"></div>
+</main>
+<script>
+(function(){
+var CATS={now:"Now",cleanup:"Cleanup",history:"History",workers:"Workers",research:"Research"};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function q(s){return JSON.stringify(s)}
+fetch("data/candidates.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){
+ document.getElementById("meta").textContent="Last checked: "+d.updated+" · "+(d.report||[]).join(" · ");
+ var list=document.getElementById("list");
+ if(!d.items.length){list.innerHTML='<p class="muted">No new candidates right now.</p>';return}
+ d.items.forEach(function(it,i){
+  var c=document.createElement("div");c.className="card";
+  c.innerHTML='<div class="muted">'+esc(it.feed)+(it.date?' · '+esc(it.date):'')+'</div><h2><a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></h2>'
+   +'<div class="snip">'+esc(it.snippet||"")+'</div><div class="row"><select aria-label="Category">'+Object.keys(CATS).map(function(k){return '<option value="'+k+'">'+CATS[k]+'</option>'}).join("")+'</select></div>'
+   +'<div class="row"><textarea placeholder="Your own-words summary (1–3 sentences)"></textarea></div>'
+   +'<div class="row"><button type="button">Copy feed entry</button><button type="button" class="ghost">Hide</button></div><div class="big"></div>';
+  var sel=c.querySelector("select"),ta=c.querySelector("textarea"),out=c.querySelector(".big"),b=c.querySelectorAll("button");
+  b[0].onclick=function(){
+   var line='{cat:'+q(sel.value)+',title:'+q(it.title)+',url:'+q(it.url)+',src:'+q(it.src)+(it.date?',date:'+q(it.date):'')+',blurb:'+q(ta.value||"")+'},';
+   out.style.display="block";out.textContent=line;
+   if(navigator.clipboard)navigator.clipboard.writeText(line).then(function(){b[0].textContent="Copied"},function(){b[0].textContent="Copy failed: select text below"});};
+  b[1].onclick=function(){c.style.display="none"};
+  list.appendChild(c);});
+}).catch(function(e){document.getElementById("meta").textContent="Could not load candidates: "+e});
+})();
+</script></body></html>
