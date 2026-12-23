@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-23 19:04 UTC",
+ "updated": "2026-12-23 19:09 UTC",
  "report": [
-  "Federal Register: 5 candidate(s)",
-  "Kentucky Lantern: 1 candidate(s)",
-  "WKMS: 1 candidate(s)",
-  "Paducah Sun: 3 candidate(s)"
+  "The Mimeograph (ours): 0 item(s) tagged for the feed",
+  "Federal Register: 0 candidate(s)",
+  "Kentucky Lantern: 0 candidate(s)",
+  "WKMS: 0 candidate(s)",
+  "Paducah Sun: 0 candidate(s)"
  ],
  "items": [
   {
@@ -32,43 +33,11 @@
    "feed": "Paducah Sun"
   },
   {
-   "title": "Paducah’s uranium enrichment projects made progress in 2026. Where will they go from here?",
-   "url": "https://www.wkms.org/energy/2026-12-16/paducahs-uranium-enrichment-projects-made-progress-in-2026-where-will-they-go-from-here",
-   "src": "wkms.org",
-   "date": "2026-12-16",
-   "snippet": "WKMS News Director Derek Operle sat down with Assistant News Director Hannah Saad to discuss the latest developments on the projects that have the potential to change the economic landscape in far western Kentucky for years to come.",
-   "feed": "WKMS"
-  },
-  {
-   "title": "Environmental Management Site-Specific Advisory Board, Paducah",
-   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25339/environmental-management-site-specific-advisory-board-paducah",
-   "src": "federalregister.gov",
-   "date": "2026-12-14",
-   "snippet": "This notice announces an in-person/livestreamed meeting of the Environmental Management Site-Specific Advisory Board (EM SSAB), Paducah. The Federal Advisory Committee Act requires that public notice of this meeting be announced in the Fede",
-   "feed": "Federal Register"
-  },
-  {
    "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24966/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
    "src": "federalregister.gov",
    "date": "2026-12-09",
    "snippet": "This rule establishes, amends, suspends, or removes Standard Instrument Approach Procedures (SIAPS) and associated Takeoff Minimums and Obstacle Departure procedures (ODPs) for operations at certain airports. These regulatory actions are ne",
-   "feed": "Federal Register"
-  },
-  {
-   "title": "Global Laser Enrichment granted license for first-of-its-kind uranium facility in Paducah",
-   "url": "https://kentuckylantern.com/2026/12/01/global-laser-enrichment-granted-license-for-first-of-its-kind-uranium-facility-in-paducah/",
-   "src": "kentuckylantern.com",
-   "date": "2026-12-01",
-   "snippet": "This story was originally published by WKMS and shared through the Appalachian News Exchange, a regional media collaboration. For the first time in more than a decade, the U.S. Nuclear Regulatory Commission on Monday issued a license for a ",
-   "feed": "Kentucky Lantern"
-  },
-  {
-   "title": "General Matter, Inc.; General Matter Paducah Enrichment Facility; Notice of Intent To Conduct Scoping Process and Prepare an Environmental Impact Statement",
-   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24127/general-matter-inc-general-matter-paducah-enrichment-facility-notice-of-intent-to-conduct-scoping",
-   "src": "federalregister.gov",
-   "date": "2026-11-27",
-   "snippet": "The U.S. Nuclear Regulatory Commission (NRC) will conduct a scoping process to gather information necessary to prepare an environmental impact statement (EIS) to evaluate the environmental impacts of issuing a license to General Matter, Inc",
    "feed": "Federal Register"
   },
   {
