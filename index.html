@@ -91,7 +91,7 @@ footer{color:var(--muted);font-size:13px;padding:24px 28px 40px;border-top:1px s
   <footer>Headlines link to their original sources. Summaries are in our own words; the full stories stay with their publishers.</footer>
  </div>
 </div>
-<script src="feed.js"></script>
+<script>document.write('<script src="feed.js?v='+Math.floor(Date.now()/300000)+'"><\/script>')</script>
 <script>
 (function(){
 "use strict";
