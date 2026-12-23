@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Archivo:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Atomic Age";font-weight:400;font-display:swap;src:url(fonts/atomic-age.woff2) format("woff2")}
 :root{color-scheme:dark;--bg:#161412;--fg:#f1ead9;--muted:#b3a995;--line:#f1ead9;
  --now:#c4491c;--cleanup:#1b8585;--history:#e8b02f;--workers:#6a3fa6;--ink:#17110c;--star:#f2a93b}
 *{box-sizing:border-box}
@@ -16,11 +17,14 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Archivo,system-ui,sans-serif;
  background-image:radial-gradient(circle at 20% 0%,rgba(232,176,47,.10),transparent 45%),radial-gradient(circle at 90% 10%,rgba(27,133,133,.12),transparent 40%)}
 a{color:inherit}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(img/quilt.svg) 0 0/200px 200px;opacity:.2}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,rgba(22,20,18,.0),rgba(22,20,18,.55) 80%)}
+@media (min-width:900px){body::before{background-size:240px 240px}}
 .skip{position:absolute;left:-999px;top:0;background:var(--star);color:var(--ink);padding:.6rem 1rem;z-index:50}.skip:focus{left:0}
 header{text-align:center;padding:34px 16px 6px}
 .brand{display:inline-flex;align-items:center;gap:16px;text-decoration:none;color:var(--fg)}
 .brand svg{width:clamp(54px,9vw,82px);height:auto;flex:none}
-.brand b{font:900 clamp(38px,7vw,68px)/1 "Playfair Display",serif;letter-spacing:-.02em;display:inline-block;transform:scaleX(.9);transform-origin:left center}
+.brand b{font:400 clamp(38px,7.4vw,74px)/1 "Atomic Age","Playfair Display",serif;letter-spacing:.03em;display:inline-block;text-shadow:3px 3px 0 var(--now),6px 6px 0 rgba(27,133,133,.9)}
 .tag{font:400 13px/1.4 "Space Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:10px 0 0}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 30px;margin:22px auto 0;padding:0 16px}
 nav a{text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:6px 0;border-bottom:2px solid transparent}
