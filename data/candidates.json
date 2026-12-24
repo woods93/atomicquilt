@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23 19:09 UTC",
+ "updated": "2026-12-24 18:45 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
-  "Federal Register: 0 candidate(s)",
-  "Kentucky Lantern: 0 candidate(s)",
-  "WKMS: 0 candidate(s)",
-  "Paducah Sun: 0 candidate(s)"
+  "Federal Register: 0 candidate(s) of 4 in feed",
+  "Kentucky Lantern: 0 candidate(s) of 100 in feed",
+  "WKMS: 0 candidate(s) of 10 in feed",
+  "Paducah Sun: FAILED (HTTPError: HTTP Error 429: Bot Blocked)"
  ],
  "items": []
 }

@@ -1,0 +1,28 @@
+{
+ "updated": "2026-12-24 18:45 UTC",
+ "feeds": {
+  "federal-register": {
+   "ok": true,
+   "fetched": 4,
+   "kept": 0,
+   "at": "2026-12-24 18:45 UTC"
+  },
+  "kentucky-lantern": {
+   "ok": true,
+   "fetched": 100,
+   "kept": 0,
+   "at": "2026-12-24 18:45 UTC"
+  },
+  "wkms": {
+   "ok": true,
+   "fetched": 10,
+   "kept": 0,
+   "at": "2026-12-24 18:45 UTC"
+  },
+  "paducah-sun": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Bot Blocked",
+   "at": "2026-12-24 18:45 UTC"
+  }
+ }
+}
