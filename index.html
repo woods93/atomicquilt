@@ -132,7 +132,7 @@ function makeQuilt(seed){
 var taps=[];
 document.getElementById("logo").addEventListener("click",function(){
  var now=Date.now();taps=taps.filter(function(t){return now-t<7000});taps.push(now);
- if(taps.length<8)return;taps=[];
+ if(taps.length<3)return;taps=[];
  var url='url("data:image/svg+xml,'+encodeURIComponent(makeQuilt((now%2147483647)||7))+'")';
  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
  qalt.style.backgroundImage=url;
