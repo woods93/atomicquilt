@@ -85,6 +85,30 @@ export default {
         "data/dismissed.json": JSON.stringify(dism, null, 1) }, `Curation by ${me.name}: ${log.join("; ").slice(0, 200)}`, me.name);
       return J({ ok: true, log });
     }
+    if (u.pathname === "/api/testfeed" && req.method === "GET") {
+      try {
+        const t = new URL(u.searchParams.get("url") || ""); if (t.protocol !== "https:") throw new Error("https only");
+        const r = await fetch(t, { headers: { "User-Agent": "Mozilla/5.0 (compatible; AtomicQuiltBot/1.0)" } });
+        const x = await r.text();
+        const items = [...x.matchAll(/<(item|entry)[\s>][\s\S]*?<\/\1>/g)].map(m => (m[0].match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1] || "").map(v => v.replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+>/g, "").trim());
+        return J({ ok: r.ok && items.length > 0, status: r.status, count: items.length, titles: items.slice(0, 3) });
+      } catch (e) { return J({ ok: false, error: String(e.message || e) }); }
+    }
+    if (u.pathname === "/api/sources" && req.method === "POST") {
+      const dec = await req.json(); const src = await readFile(env, "sources.json"); const log = [];
+      for (const [id, on] of Object.entries(dec.toggle || {})) { const x = src.sources.find(v => v.id === id); if (x) { x.on = !!on; log.push((on ? "enabled " : "disabled ") + id); } }
+      for (const id of dec.remove || []) { const n = src.sources.length; src.sources = src.sources.filter(v => v.id !== id); if (src.sources.length < n) log.push("removed " + id); }
+      for (const a of dec.add || []) {
+        const t = new URL(a.url); if (t.protocol !== "https:" || !String(a.name || "").trim()) { log.push("skipped add"); continue; }
+        let id = String(a.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "feed"; while (src.sources.some(v => v.id === id)) id += "-2";
+        src.sources.push({ id, name: String(a.name).trim().slice(0, 80), type: "rss", url: a.url, label: t.hostname.replace(/^www\./, ""),
+          filter: ["none", "loose", "strict", "atomic"].includes(a.filter) ? a.filter : "atomic", on: true });
+        log.push("added " + id);
+      }
+      src.updated = new Date().toISOString().slice(0, 10);
+      await commit(env, { "data/sources.json": JSON.stringify(src, null, 1) }, `Sources by ${me.name}: ${log.join("; ").slice(0, 200)}`, me.name);
+      return J({ ok: true, log });
+    }
     if (req.method === "GET" && !u.pathname.startsWith("/api/")) {
       const path = u.pathname === "/" ? "/admin.html" : u.pathname;
       if (path !== "/admin.html" && !/^\/(data|fonts|img)\//.test(path)) return J({ error: "not found" }, 404);

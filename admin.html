@@ -31,9 +31,10 @@ pre{white-space:pre-wrap;word-break:break-word;background:#0a0814;border-radius:
 <h1>Curation</h1>
 <p class="muted" id="meta">Loading…</p>
 <div id="health" class="muted"></div>
-<div class="tabs"><button id="t-in" class="on" type="button">Inbox <span id="n-in"></span></button><button id="t-pub" type="button">Published <span id="n-pub"></span></button></div>
+<div class="tabs"><button id="t-in" class="on" type="button">Inbox <span id="n-in"></span></button><button id="t-pub" type="button">Published <span id="n-pub"></span></button><button id="t-src" type="button">Sources</button></div>
 <div id="inbox"></div>
 <div id="pubs" hidden></div>
+<div id="srcs" hidden></div>
 <div class="bar" id="bar"><button type="button" id="send">Send decisions</button><span id="status" style="font-weight:700;color:#ff4fa3"></span><span class="muted" id="count">Nothing chosen yet.</span></div>
 <pre id="out" hidden></pre>
 </main>
@@ -71,9 +72,20 @@ function pubs(){var box=document.getElementById("pubs");box.innerHTML="";documen
   c.innerHTML='<div class="muted"><span class="pill">'+esc(CATS[s.cat]||s.cat)+'</span>'+esc(s.date||"")+' · <span class="'+((Date.now()-new Date((s.date||"2000-01-01")+"T12:00:00"))/864e5>60?"old":"")+'">'+age(s.date)+'</span>'+(s.published_by?" · by "+esc(s.published_by):"")+'</div><h2><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a></h2>'
   +'<div class="pick"><label><input type="checkbox"> Unpublish</label></div>';
   c.querySelector("input").onchange=function(e){if(e.target.checked)dec.unpublish[s.id]=1;else delete dec.unpublish[s.id];count()};box.appendChild(c)})}
-function tab(w){document.getElementById("inbox").hidden=w!=="in";document.getElementById("pubs").hidden=w!=="pub";
- document.getElementById("t-in").className=w==="in"?"on":"";document.getElementById("t-pub").className=w==="pub"?"on":""}
-document.getElementById("t-in").onclick=function(){tab("in")};document.getElementById("t-pub").onclick=function(){tab("pub")};
+function tab(w){document.getElementById("inbox").hidden=w!=="in";document.getElementById("pubs").hidden=w!=="pub";document.getElementById("srcs").hidden=w!=="src";document.getElementById("bar").hidden=w==="src";
+ document.getElementById("t-in").className=w==="in"?"on":"";document.getElementById("t-pub").className=w==="pub"?"on":"";document.getElementById("t-src").className=w==="src"?"on":""}
+var srcs=[],health=null,FM={none:"everything",loose:"atomic or local words",strict:"atomic and Paducah/KY",atomic:"atomic words only"};
+function srcpost(b,msg){var st=document.getElementById("sst");st.textContent="Saving…";return fetch("/api/sources",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(r){st.textContent="Done: "+(r.log||[]).join("; ")+". The change goes live in about a minute.";return J("data/sources.json").then(function(x){srcs=x.sources;sview()})}).catch(function(e){st.textContent="Did not save: "+e.message})}
+function sview(){var box=document.getElementById("srcs");
+ box.innerHTML='<p class="muted">Turn a feed off if it gets noisy, or add a new one. Changes apply at the next daily check.</p><div id="slist"></div><div class="card"><h2>Add a feed</h2><div class="row"><input type="text" id="sn" placeholder="Name, e.g. World Nuclear News"></div><div class="row"><input type="text" id="su" placeholder="Feed address (https://…, RSS or Atom)"></div><div class="pick"><select id="sf" aria-label="Filter">'+Object.keys(FM).map(function(k){return"<option value="+k+(k==="atomic"?" selected":"")+">"+FM[k]+"</option>"}).join("")+'</select><button type="button" class="ghost" id="stest">Test</button><button type="button" id="sadd">Add</button></div><div id="sres" class="muted"></div></div><p id="sst" style="font-weight:700;color:#ff4fa3"></p>';
+ var l=document.getElementById("slist");
+ srcs.forEach(function(x){var f=health&&health.feeds[x.id],c=document.createElement("div");c.className="card";
+  c.innerHTML='<div class="pick" style="margin-top:0"><label><input type="checkbox" '+(x.on?"checked":"")+'> <b>'+esc(x.name)+'</b></label><span class="pill '+(f?(f.ok?"ok":"bad"):"")+'">'+(f?(f.ok?f.fetched+" read, "+f.kept+" kept":"failed"):"not yet checked")+'</span><span class="pill">'+esc(FM[x.filter]||x.filter)+'</span><button type="button" class="ghost">Remove</button></div><div class="snip">'+esc(x.url)+'</div>';
+  c.querySelector("input").onchange=function(e){var t={};t[x.id]=e.target.checked;srcpost({toggle:t})};
+  c.querySelector("button").onclick=function(){if(confirm("Remove "+x.name+"? You can add it again later."))srcpost({remove:[x.id]})};l.appendChild(c)});
+ document.getElementById("stest").onclick=function(){var u=document.getElementById("su").value.trim(),o=document.getElementById("sres");o.textContent="Testing…";fetch("/api/testfeed?url="+encodeURIComponent(u)).then(function(r){return r.json()}).then(function(r){o.textContent=r.ok?"Works: "+r.count+" items. First: "+r.titles.join(" | "):"Could not read it"+(r.status?" (HTTP "+r.status+")":"")+(r.error?": "+r.error:"")+(r.status&&!r.count?", or it has no items":"")}).catch(function(e){o.textContent="Test failed: "+e.message})};
+ document.getElementById("sadd").onclick=function(){var n=document.getElementById("sn").value.trim(),u=document.getElementById("su").value.trim();if(!n||!/^https:\/\//.test(u)){document.getElementById("sst").textContent="Needs a name and an https address.";return}srcpost({add:[{name:n,url:u,filter:document.getElementById("sf").value}]})}}
+document.getElementById("t-in").onclick=function(){tab("in")};document.getElementById("t-pub").onclick=function(){tab("pub")};document.getElementById("t-src").onclick=function(){tab("src");sview()};
 document.getElementById("send").onclick=function(){
  var out={by:"",publish:[],dismiss:Object.keys(dec.dismiss),unpublish:Object.keys(dec.unpublish)};
  Object.keys(dec.publish).forEach(function(k){var p=dec.publish[k];if(!p.blurb.trim()){p.bad=1}out.publish.push(p)});
@@ -89,7 +101,7 @@ document.getElementById("send").onclick=function(){
 Promise.all([J("data/candidates.json"),J("data/stories.json"),J("data/health.json").catch(function(){return null}),J("data/sources.json").catch(function(){return null}),J("data/drafts.json").catch(function(){return {}})]).then(function(a){
  var dr=a[4]||{};cands=(a[0].items||[]).filter(function(x){return x.id});cands.forEach(function(x){if(dr[x.id])x.draft=dr[x.id]});stories=a[1].items||[];
  document.getElementById("meta").textContent="Last check: "+a[0].updated;
- var h=a[2],s=a[3];if(h&&s){document.getElementById("health").innerHTML=s.sources.map(function(x){var f=h.feeds[x.id];return f?'<span class="pill '+(f.ok?"ok":"bad")+'">'+esc(x.name)+(f.ok?" · "+f.fetched+" read, "+f.kept+" kept":" · failed")+'</span>':'<span class="pill">'+esc(x.name)+' · not yet checked</span>'}).join(" ")}
+ var h=a[2],s=a[3];health=h;srcs=s?s.sources:[];if(h&&s){document.getElementById("health").innerHTML=s.sources.map(function(x){var f=h.feeds[x.id];return f?'<span class="pill '+(f.ok?"ok":"bad")+'">'+esc(x.name)+(f.ok?" · "+f.fetched+" read, "+f.kept+" kept":" · failed")+'</span>':'<span class="pill">'+esc(x.name)+' · not yet checked</span>'}).join(" ")}
  inbox();pubs()}).catch(function(e){document.getElementById("meta").textContent="Could not load data: "+e});
 })();
 </script></body></html>
