@@ -1,28 +1,29 @@
 {
- "updated": "2026-12-24 18:45 UTC",
+ "updated": "2026-12-24 20:58 UTC",
  "feeds": {
   "federal-register": {
    "ok": true,
    "fetched": 4,
    "kept": 0,
-   "at": "2026-12-24 18:45 UTC"
+   "at": "2026-12-24 20:58 UTC"
   },
   "kentucky-lantern": {
    "ok": true,
    "fetched": 100,
    "kept": 0,
-   "at": "2026-12-24 18:45 UTC"
+   "at": "2026-12-24 20:58 UTC"
   },
   "wkms": {
    "ok": true,
    "fetched": 10,
    "kept": 0,
-   "at": "2026-12-24 18:45 UTC"
+   "at": "2026-12-24 20:58 UTC"
   },
   "paducah-sun": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Bot Blocked",
-   "at": "2026-12-24 18:45 UTC"
+   "ok": true,
+   "fetched": 100,
+   "kept": 100,
+   "at": "2026-12-24 20:58 UTC"
   }
  }
 }
