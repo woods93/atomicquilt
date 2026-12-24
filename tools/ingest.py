@@ -30,7 +30,7 @@ UA = {"User-Agent": "AtomicQuiltBot/1.0 (+https://atomicquilt.com; headline revi
 
 def clean(s):
     s = re.sub(r"<[^>]+>", " ", s or "")
-    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(s))).strip()
 
 def parse_date(s):
     if not s: return ""
