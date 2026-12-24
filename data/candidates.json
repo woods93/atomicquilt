@@ -1,11 +1,736 @@
 {
- "updated": "2026-12-24 21:00 UTC",
+ "updated": "2026-12-24 21:02 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
   "Federal Register: 0 candidate(s) of 4 in feed",
   "Kentucky Lantern: 0 candidate(s) of 100 in feed",
   "WKMS: 0 candidate(s) of 10 in feed",
-  "Paducah Sun (via Google News): 0 candidate(s) of 100 in feed"
+  "Paducah Sun (via Google News): FAILED (HTTPError: HTTP Error 429: Too Many Requests)",
+  "NPR Top Stories: 0 candidate(s) of 10 in feed",
+  "CNBC Top News: 0 candidate(s) of 30 in feed",
+  "CNBC Energy: 3 candidate(s) of 30 in feed",
+  "Google News: General Matter, GLE, Paducah plant: 100 candidate(s) of 100 in feed"
  ],
- "items": []
+ "items": [
+  {
+   "id": "4385865ddb",
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "src": "cnbc.com",
+   "date": "2026-12-19",
+   "snippet": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+   "feed": "CNBC Energy"
+  },
+  {
+   "id": "306dfd006a",
+   "title": "Paducah Gains Momentum in Reindustrialization Efforts - Department of Energy (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMzZHTFk5ZUNrbEttZHUzeGJnYkoxa19lNndWUTUxekhqVGp4dHhRWU5DNzNreHN5NktoX2tRQXV1bGFkbVpETXVDS1JyeW5BMWQyWkZZV2FpNWNxaWMtQmhvZGFwNnlJQVhzZExhQno3UGFQR0FsQ2RNNkFLT2VDdXJDcU1ERzVSX284cmNOdw?oc=5",
+   "src": "Google News",
+   "date": "2026-12-19",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "2a71a9de05",
+   "title": "Paducah - Department of Energy (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SdE11M3E0dUlaSGt5ajhXLTk4TTZFLU1PZXd1Sko0VTh3NzhURHU5cGN0NlM1YUt5X01YeUI2RzhWY2VvNVM0OHhB?oc=5",
+   "src": "Google News",
+   "date": "2026-12-17",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "77d6cec55c",
+   "title": "Murray State researchers studying residents’ perceptions of development around Paducah Gaseous Diffusion Plant site - WKMS",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVkJsVUJNUkhmTUNLLWRwc2d6d2ZEMUZlVnNOaEJFQVFRWnljWWR3a21SV3VsUEZEcWY1ZktFMFFDUmsyY3BjN2RQQ01WUzVYa1g5RzUxMUxtZzZCR291Z1g0OHM1d1dJQndMaHdPQnFDY1VyNWxGNDZVbWFpRWRkY0JxYmNpTHMxZ1JUTmREeFlpYVZXWDlSX3BaWW15dndKR29maWFNWm5KTDNGT1ZMaUYtaVBJQXR1eTRVaUEzeTFLVGJiR1UzV29nZnJJYXpLV19zS0RDNFU4YVpUOUhwQ28wLXJSMVRy?oc=5",
+   "src": "Google News",
+   "date": "2026-12-17",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "66d221702f",
+   "title": "Paducah’s uranium enrichment projects made progress in 2026. Where will they go from here? - WKMS",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzF1MU52ZDlfdkNRZzViVHFMUldZM0hKUFBqU3hta3BUSFlfMEN3M1FpR25ONmVoNjBXNW1kX1A0ejlJTms2cGhjQ09Xa3M1Zk5PWE9sdk1GcU93ZkppNVFBUmdxR1duRzFBck5SSDR2cXl6REYzeHVxaFpQTnJVQ1I3LVJmekRLbWZZdnJtV3V0c2Ezd1RyNUNMclFsWHcybW5WSEJIcUxrcE9xU0pFUWRYdHpjRU95TGtZTDZZTFVoZHJa?oc=5",
+   "src": "Google News",
+   "date": "2026-12-16",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "30fe7e9278",
+   "title": "General Matter to build manufacturing facility in Paducah - American Nuclear Society -- ANS",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUtTTG9zelA3WFNJYmcxMzk4SEIwdDIyXzNMRjhFLVFqSWdBZUI5SGdfaVRVdEg0czg0UUZjUklYS0JMNHMxUkR0YmlYMjdxTW9sUDMtalFIUGIwbGQtWkpMYm5jN2pFcHJuRXZnX1l2NVcyVFd1ckxxbm91SUpXanhqckhVOUY4MnNjUFhFRy1zOG5zb19PNmItSFU?oc=5",
+   "src": "Google News",
+   "date": "2026-12-15",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "6a88ce0170",
+   "title": "Leaders tour new Paducah General Matter site in Illinois Central Railroad building - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdkRnd3BmSlFWSU05SjZWNDVjUU9SZUgzR1ZkWTRuX2dzakxXWHhkam5NUVE2QjBjU3EtaVVoWmNqQU9jZ0JneEJvaEw5WXI0QnBHcm95VWxKa2VuYUdwamdNNUVoM18tWlJtTDE0VFc0VlZHUWZyNU1zR21LREhMT0dGRl8wcGRFWFJEVFUzRlFNNG1YWGRTem01QkJwMDR0NC1UNnNsR3J2V0pRQk5hWVkybXUzaFR2UG9PSlNFMUVDZjNvT0ZOQTU5VUItXy1qcmJESW1HTmJXMW1qN1AyT205cEdKd1NxLXN0eXVxZjhyZEJsb2tr?oc=5",
+   "src": "Google News",
+   "date": "2026-12-15",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "f3c5c291c9",
+   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+   "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+   "src": "cnbc.com",
+   "date": "2026-12-14",
+   "snippet": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+   "feed": "CNBC Energy"
+  },
+  {
+   "id": "cc463ce6e5",
+   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+   "src": "cnbc.com",
+   "date": "2026-12-13",
+   "snippet": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
+   "feed": "CNBC Energy"
+  },
+  {
+   "id": "6e501a4a5e",
+   "title": "General Matter, local leaders discuss plans for Paducah manufacturing site - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUVZZelJfdVNhalFzUkkxcjlJemFLOVJwVlN1bzZBYUpYX09PSm8xTS03aFhxUVZWaXNac3NxTkpGZHJERnpab1RvSUtSam5pRTdHTkcxNlQyeE9KWlB6dWRLYkdUbjdGblAtLXkxblNEdHItNDNEeUF2OW1mTnQ4dU5QdEFtVDB6NlhJTFRpNGVVQ0lTNHJObEJQTk5fYUFVWUdkdlU1d0JYaF92LWU4WDVqOG5YTkVXaXpfSVlmbUw2Zzdwd0gzemlTZk02TGZjbFVFYV84OFoydVRNQjlLRmowQjAxZkMxeGZv?oc=5",
+   "src": "Google News",
+   "date": "2026-12-13",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "d964448bb9",
+   "title": "General Matter outlines vision for historic Paducah property; Company, local officials discuss railroad shop revival",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcmxENVVmWV8zbU1SYTg1OTFxYVpFM2NVMExCSkpRNzFQQmJCaGJUVUIzYzAycE9iQ1htWTRGcVlFRGNUdHBCenc4TFFJMG1yWTRYRzE2TFR5N1lFYmF1dVRWTzhrNWlUb3dSd1E1eHFFTWhMWUdjZ2wydzhEQUpLRjRfVFE2TFFiLVVraGlWQkk0ZTJwS0dieHExclc4bHVQd3hwZk5sZGZLWkZrU1ZPbVo4WWJ1SGFXZWZoQU1oOUxCQzVVcURCSTZrOE40VEE4M1BlQTh2ZXJ1RDJxVDlTSTdjOWRxd3JXRTZfdVpzN3FLUUV4bHhrY2I0ZndsbXNMY3htMU5mN2hJa2tnX1lHZ1dpell4TzhpQWozSWtpdjhaQQ?oc=5",
+   "src": "Google News",
+   "date": "2026-12-12",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "8b49fbfbfc",
+   "title": "General Matter announces new manufacturing facility in Paducah - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUmRMaTZjc1hDMHd3dTdfZlZxRmlDZW5DZkFOR290UHZvcG01RE9kNVh4YnMtN0JYcTNhSndHM2ZaQk9pdjdTc3A4M055Z3A2NmNzdHhDUTJ5SW9LTDZzdFdfQmR6RjMxRlZjTlo5MFl4MVBCaFNRVEFtaFJNWmtpRmg4cEthTWU4bGVHUXVGOWhBUDdxT2pfNVFMOW5pRDlqend6ZHBnX3dzVjdrcEpONjFveHBFQi1VVWVwMFgydHBYdC1FZlZLa29aOUxwaUZjT1hnc0E0a2l3djBt?oc=5",
+   "src": "Google News",
+   "date": "2026-12-11",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "57ae0820bf",
+   "title": "Raytheon boosts radar production; General Matter adds uranium facility - Manufacturing Dive",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3JNUU1tdmh5b2NyRDZES3ZqeWQyTnBmcFdJTlNkQ1pCQjE5LXVZa3BfZWNzcU1XMGV3MFdNU3FiWUFhc1U0VGtWMFNKaDdUUWJFRXJ2VjRuYVcwZU9heEJVVXY4Vkd4RWlTUFc4VnRyTUFneHE1MjV2NjV3ZEZLbEkxaHItZVphdHFFV2FNd01pZXdSaHdKSnEwY016bVRUdzF1bEtCdDl4YXNYWWNhWTRiX2xnZUIy?oc=5",
+   "src": "Google News",
+   "date": "2026-12-11",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "cf28444d7b",
+   "title": "General Matter announces new manufacturing facility in Paducah",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbm05c1lxWUlRZnRjLWpTM1BESlNJRTk1Y2NaSGJsRkxOdzlWZkxvWnpNcUkybTF1SnBFYWdkNUhzbmZyLXdscXNXdU1vcDV1QllGLW5sNjh3akdmM3FMdnIzZWx4R0dEcTRUSlBwT2psemZYVWwwbUh3dGNURGxDRmYwaEtRNEVEVHpVVFNBcTZJV29YRmNPdkFab2UxV1lLX19PbEpabEVZdTlsM3hsUzVIcVB6alZkR2h6VWpvTHprLWY1czNucXZtNUpHdU1XTk5ISVhUbklzNHF1?oc=5",
+   "src": "Google News",
+   "date": "2026-12-11",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "8ee56bd642",
+   "title": "General Matter announces plans for new manufacturing facility - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcWtXdkNLa3pWbndUQXQ2YlB6MFVqai1vUE5XRmVLUE1tWXhJZ0RVblBURFFtU0VFZ0xSSjZaOUtneHFpTXZTa1NVUUN3NzBlYU1mZmdkXzhRekU5SV9RX000VWRQRmtIdGxYR3VvWTV0dUFYSEFKQ0ZDdUxXVHRFRnFvSXNheWZSSm9DQlBaM2hYTjRsMTNNSzAwUkozeVVQSlBJZ3N0TFVQWFhDaW5HNmo5cERJMTdZaGFzdWNTWERSVFRRczQzbkdlSzBicERhVlA2WXBYcw?oc=5",
+   "src": "Google News",
+   "date": "2026-12-11",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "4b9ff70914",
+   "title": "Uranium Enrichment Company Announces $216M Factory to Boost U.S. Nuclear Energy Efforts - Industrial Equipment News",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOEQtamlsVW1HMFhiVHd2ZUIwMGpKMDhlRzZ5WU5fRWFpZWROa1M3eVZuQ1lKMlBZRUl3LU9uVkZ0Y1NQSk9Gd2NvRHJBU1ZWLWJETHYzSE1xWHVybGY5M2xFQ2I3bThRNVFNRFpCd0gyV1lkWExsZFhWb1dqRlJudGNJWl81WWhQM05ZUWdEV0JRVlU5QUItRW53eDNnTzF0ODNXY1RCUGVZZE9PQWZEVUlWT0NaSTBhMy1IRWZzT0VxME9oTExjcg?oc=5",
+   "src": "Google News",
+   "date": "2026-12-11",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "b20bb0f81e",
+   "title": "General Matter announces new manufacturing facility in Paducah",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdVFOY0xlREpMSVE4TjU5eDFndmFsZTQ5UjlzUVFzU0oyZDlBNTFBQUxSNWcyTjBvTmZ4V2c4UVY4b2F0Q2dtenI5ajhJTzFHOEJOVG0zc3hvbXYxbkxDZkVYdHhWb19IZVdtakNxSG1oTHB2ZDdTM2dvOWdYU0NKNXJPbWVvb1Fsb3R0WGhsaGhRcHdramI2QXpMNG1helV4MmpFZG5CXzFrdUNVTUJyTzh6d3VrX1RDVDRPZ1VzaGcySEI1Wk5JSUlKX1VqMTZYLWxn?oc=5",
+   "src": "Google News",
+   "date": "2026-12-11",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "ebe46f7638",
+   "title": "General Matter announces $215.6 million Paducah facility, creating 450 jobs - The Lane Report",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXozUFk3UU1YaUlOZi11VW5rUEFTRFVwZzhVbnVxdGVyb3FsV0thenJrSGY0ZExoT29LTGpiSGkxSm5GTlR4SGFaWTl4UDBvWmk3UzdFWGxwX3pvdTVRai0tb2ctZ3ZWTlRUaVppYnpYODlkNUJ4NUZOZTNxQmlCOGpLUzc0NktWTXJxOTkyLVhvdEprcjJQdVF0dw?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "2e5be41682",
+   "title": "General Matter announces $215M factory in Paducah to complement uranium enrichment project - WKMS",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ3dZWHZDUk9vSWlvR2tmc3l5Q2VDQkpIZHd1cXFMMTFHVzJDUVo4M0toVzA3Tk1wc241VHRDNFVnXzJoV1ZOdk11S045MDhvRkV5ZVlhYUZvVXVsR3VlNzNvXzlrNHBDT0pseVVvckFMWmxualBoV2ZYcTRxUUN2a3FlQnNWdVZFeWhQdW5CVlIwcUMxYzlEdjRUeC1rT1BfV25aaldaeExZUTdXSHY5Y0tONFNuMFhfSVNjdVdfT1BBRVVndnVQcC03U0JkM2o3RTcwZQ?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "db2c541538",
+   "title": "General Matter to build $215.6 million manufacturing facility in Paducah, creating 450 jobs - Marshall County Daily.com",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNVJJSWlfZ203REdRcjBKejhSc0JfdkxubjhUU180TUtRZ29NdXZlQmd6MDlBTFFsdjVXVGVjY0N6eHgwZkJ5RVBKUzB5TmdhUTVTdlp1a3pmeFZPS2djeTR1UllJd21wY194ZjhweHpYbF9JOTk3akp6ZkRYTjJhRTZKUTd1Qlh3MGcySU9FdmlhVThDeTg4aWFsMk9zWkI3ZXpJREF0N1l0dTNtZFQ3R3FTX0F6SS1Bck05akVpZXg5WG1mWXZNOVNwbm9LR0lsMVMw?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "a71c2c5113",
+   "title": "General Matter Announces New Manufacturing Facility in Paducah - WSON AM & FM",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnBHYW0yQnN1dllOSnRGVnotWHoyakozZTBXZkpUam1pV3ZhVjhad3c4UFRvUnVJU05hLWJBR1hlRVp1NnhrbklTcV9ST1lCdEtlb0RjWFdnc3RCYVRtbkhvbzFIUVBVVC1zLXhVQnVXTUxHTUZ4OEVMWUVNTUxrOXRJRXh0MlM0LTNteWEyUVV5R2pwU3JWUFB1ZTM?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "fb185c4187",
+   "title": "Former Paducah railroad shops to become uranium company’s manufacturing facility - KFVS12",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnNXcE9BaUFYOG1JUGZqOFhCc2RReVBhQUtUenQ3WXN4NVNNdWlWOGFhZzJBM1p2ai1SQjVIRXpaX0pIekpLaTA0Qm9faldBVE1wYmJDTTRUaGZLRE8weWRyYTFJNFdHTzVKd2JtTTRxOGRDdk1WZTJBeEp5dUZKczUyU2xmQTI3VllUZ2dDUmFybmZmeWRWRkEyNzdnQ0h2ZkJoUWRrTVEtUmw2Z1hiag?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "86c3af3efd",
+   "title": "Massive Kentucky nuclear project expands to $1.7 billion price tag - The Courier-Journal",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdGFSenBUT19KR20wNm9Fa1p5Tl83ODM3UVQxM2o5Z0FYdmlRNWpUZjZyUC1Vckw4c0IyZmxhNldfaDd5TU4wS20xbloxelYwd2pYZHl4ZmNMUDViQTF3V1dIRWVJN2R0bDZqMjFONUh5MWlTc3l5N0hMczBUVTBIMUdZdm9BRm95YzM4LXRHWEVEVHJRLTNyRmNtZ2F5S1NUUm9DS2YzXy16dUNhU1ctWnZmb055dlVDWDhSYzhNXzltakxaWlNEakRSNWl2dFVVU3c?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "b9c6399a5a",
+   "title": "Re-opening former IC railroad shops to create 450 new jobs - The Lake News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczk5b3N2QmhJZHpGT21EbFNhTEdQdWl1MlNpWTFtSDYxbm5JV2d1MUdlOXFZMDlWanpiREZsYXJhRHd1ZWdVdEh1dkYxN1RBRFlqOHBKcVJXd0lKR1BkLUlXTHRmaFVUQlZib2syMGREdEdXOUhMdEF2UkJ6V25nV1FpSFRLUHVQZUZqaFhpcGUzYXFjSkRTRG5mRnU?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "fa661804ec",
+   "title": "General Matters plans to build support facility at Paducah's old Illinois Central rail yard - West Kentucky Star",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVpWZ2NZUXhxUlNUTG5kcGxVclh0d21IZHhRUjVWZ1dGc1RiUWdxc0h0Tjg1MDZadzFfb1lfMUR0SmFsSDNDUEJZdDZxUFM5My1zVzMwTUlkWk5udDB2TldXQVlFUkt0NjhKLUZxeWpodGp1MlB1MzRhb3MzR0tpdUtDdkRjV2E5OUVTVWMxdVU3ZTU5ZURhWEZ2QzR6cDJ0aVE1UTJB?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "87a2f09eff",
+   "title": "Massive Kentucky nuclear project expands to $1.7 billion price tag - AOL.ca",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbXFHTDlmaWpkVkVFM0JHdXRvM1QtWVgzX3BzVVdEOXFLTmpyRHIwbjN0SlN3Y0N4VkROTmpJdHE1Wmx1MVRsbVJ6eThKNGw1d1pWdXgyV0NHemdaRjZfcEo1N3c0OHVHeFY3cGhZSndUOE1tQ3NCek9CZVZCS2ZYSWJDT0tHX0o4LXBn?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "f8a356caaa",
+   "title": "Global Laser Enrichment CEO discusses $1.76B project's future following licensing milestone - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLWZ1SFViNHZvY2N6ZVM0SDlDb091OGIyeFZrcXpMbWZRTkR3MmRDUnBtMlVRWEx4NnRtVlJoWkNwNFNXWWRodDQxaUJPQ25DSjNGSkhqVHpKdzdhVHJWd0Fab1BLU3JicHFlRUNiOXRTTmJFTm5SZ3FlQnpKTVpPbUZuZzdIdzdOWmpmWXZVZWlaVGQ2ZTlJenJsc2dWZEZDSkF1aThrOHAtaVFzeTR2TG03MkZidDdMMTNkTmNIQWtNYlA1VERzQV96YkVjM21IeHZuWWM0NGZZbDJPRDZXbmRUUkFZaXFYRGtZSExkdFBvNGhGdUlXS1N5MnhPNmRf?oc=5",
+   "src": "Google News",
+   "date": "2026-12-04",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "142b1d103f",
+   "title": "Global Laser Enrichment Gets World-First Operating License in US - Energy Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40N1Axb3d2OGRKWVJBS3hNUm4wdXhLQVZhS0diaWROazd3WHpfTjBDWnBTZWlrOUlHdDJfYnQzYkRtdVluaVF6QkcxbmJyajdYVFRZalBDUTBjS05jTjdYa2p1MlJaOW1WMmNmVEtnNmR5Zw?oc=5",
+   "src": "Google News",
+   "date": "2026-12-04",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "c01d6750ed",
+   "title": "Silex–Cameco uranium plant secures US operating licence - Mining.com.au",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQnJsa01XeS1uN0R3Unc2U2Y4Y2dMVjNnWXExOG5KNlFEQzBheDNvWWJkWUhBejhCUnR3WGlLVHVBV1c4ajV5WmJUUlJvV3gtWFpYeW9ZTGQ2NldwOWdUWERpbW5INlNLaS1NcGVmVEpTeXZBTGhVNnNxYUFzbGk4NmNLOEs?oc=5",
+   "src": "Google News",
+   "date": "2026-12-03",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "278d9d42f8",
+   "title": "NRC licenses GLE’s Paducah Laser Enrichment Facility - American Nuclear Society -- ANS",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYTkxbndvZi1NZjdMc2JDdEtkbVpYSWhyeGFzNkM0MDl4SlVuNW9pVnF3T00xM211U092NHQydHYxZC1fbGkweUJseGN1bExGcmNlVEJlLUdNQlR4WnAwWFNZQ0lXVHpwU3J1TVcxbks3MVdLMkZwTk0zX2hsMjVyZDgxTndsbl96cUhkQ3NyWWZZY2xU?oc=5",
+   "src": "Google News",
+   "date": "2026-12-01",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "65a2ba0b81",
+   "title": "NRC Greenlights GLE’s $1.8B Kentucky Enrichment Facility Plans, Marking First Domestic Uranium Plant Approval in Nearly 15 Years - EnergyTech",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTmVGLXJKXzV2LTFlSC1hVmpFWkttTXFTN3JkZjdyTWlHZWFyU2hXME0wQ042eGNDZHVwVmpfaWFDNTBjXzZROXcxNXROLTFXLUNXWlJXaFVQTjBFRWE1ZmJiY19MbFhQaWdJOXd4VW1zY3pXQUxRWHRGNW90LVByZml6cUUtdVc4UFlwX2NCMnlhRUpUUmVnRi1RanNLb25pRU9zc3FhREk2YjhMTW1haHZIamVIblZscENUN0hKQkJ0eHZjMWNkWmhsck9rX3EtaTJGby1jNUtRSmlfOGVaMW5KZm5ubnhwVG9YOHQtVjJrTExqQ1VwYTBLaEFfMTlqM0lCd3F6UllrVU9aN0Jn?oc=5",
+   "src": "Google News",
+   "date": "2026-12-01",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "b2b6dce72f",
+   "title": "Cameco Will Buy All the Output From America’s First Laser Enrichment Plant - 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHFCSS1GbmtIb2tPZDFFS25VZmQ0LWplalo2M0VaSlRqUFlfWFRSS2hKeFlzaWlQNEY4WUhENkFUcVgtVzVEMkVmZ3ZGOVRWSkJweVBUYTF5Q2IyYjFSd0V3ZkdaUkxmOGJaVWxPaUQ5aGI5LTI2by1aZ0ZZZmJndU9jSENmbF9GYktwZHJxNHJFLW1lMlNMSE5Sd2EtNGpkY1BLT0ZkQ054bC01WUV5clI2bzRNODVt?oc=5",
+   "src": "Google News",
+   "date": "2026-12-01",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "b0997b710f",
+   "title": "Global Laser Enrichment granted license for first-of-its-kind uranium facility in Paducah - WKMS",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR3UtSVliSEFaVks3cWFwM0M0Q19YU1lPWm5rZm5YTUVKVFQtTmtsZGRoMzU3RFVYZF91N1pKZkdzNUdTQ0h6S0xXc21Yamh0YzVvUzB0Z3pubHRnVmJwZVF2SVVFSks3NXZOclliXzNTbDJMVkFmbTRZU3RaT1NIbXktcmR3blJWUnFMQWZwNkRYbDlnZkIzSjVYbl9MVzZ4SDlVTTE0QWFZZXBZMmZsQVJoZXhMYkdqamZncENxS19XNEZxeFBGRHJEbGpWN2VmUzA4cA?oc=5",
+   "src": "Google News",
+   "date": "2026-11-30",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "c3222df3e4",
+   "title": "NRC Licenses Laser Uranium Enrichment Plant in Kentucky - The Well News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUtUdFNvUkR5SGpLRFhNaHJTQ3VwbXlja2ItdE05RGwyV09zUVV6VVB1Y1NlbC13UmxVMnprcGt3bkJOdG5JQnVyS1N2aW1Ra1N1X1dGc2JCbl9HMkNNV29DQVpRWGxOQTJvXzFtNnBzMGMxY0dCbUVsWGhZd1RuY3IyU2s3UTFONFlQRThndU9zQ2xjU0E?oc=5",
+   "src": "Google News",
+   "date": "2026-11-30",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "80867f16be",
+   "title": "NRC Launches General Matter Paducah EIS Scoping - CASRAI",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQk9sYXAzQW90eEY1V2tDcGs5M2lUTEdPTHFERVdUUkY4bXhQanlfSU1pQXlPejEwLVpHbUlZbkoxVFNFSUV0SUV4OE9DQ1pWSEUtRnlGMU1BbExuZEh1ZkFYSnAxd0UyTW1sMmZiVFRNNnBXc1pMZUZBUC12LVFCeUhJZlhmU3VmZHZ0MnJqN012NzZycG5Jb3l2Qml4OGJy?oc=5",
+   "src": "Google News",
+   "date": "2026-11-25",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "560f5fcf0c",
+   "title": "DOE Cleanup on Paducah Site Makes Headway for $1.5bn General Matter Uranium Enrichment Plant - Construction Review",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQkxBaTRCQTRmaEY3YWEtLU5QMFNISDUyVXBqUV9sQjE4NTZ2M0lySzFLRkt2c3JJY0N3UEtxT3dQMHpLdHZOejZ0SDM2UG8zV05DYTFVVS1BOXdCZmctV2dfa3V6YmY5SjBfTi1uMHByR1F3SFp0QWFjekJSbENGRVB4cFpJdTlZMXZ6NUF4Y3VpNzlQdUlaRXBYSjkxSlRxdm5qNlhFY0s5TkxPSFRKT3BGMVNKOWh4bDlMalc0bGpCUmpUQU96OQ?oc=5",
+   "src": "Google News",
+   "date": "2026-11-24",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "fdc5916be7",
+   "title": "Uranium Enrichment Finds Its Own Renaissance - ETF Database",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbE5nQmZvUjhtMVVhbi1TZmdxUzcwRTc5bXRrclppTXJ6OWhIMVpTSDRSYjdTVVhvMG9iZFhGN0QyUXBSamc0bDZvTlBKNWRaYW1GNjdpd0JuSGNXcEhLbzgzS2ZDc3FjRjNVd1ZGOXRiSWRRNVpMS2xBTE9ObGZPRXBBLXJHWXZrTG95MW1PZGxneHVi?oc=5",
+   "src": "Google News",
+   "date": "2026-11-09",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "8a44cdf009",
+   "title": "NRC accepts General Matter enrichment bid - Nuclear Engineering International",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzBpYVNIcDZoZWZJVG5wV1VGRFZrS2gzY0xhVzh3N1I1VTNUMjlvQVhtVFBWNkZFb2R3T3duMi1welBpX3FmMWxUTFB1Nms5RzBPLVFKMDlqSXBTVDMzOHM2Z3dfN1I3SnBsbEg3Zm1sMGppWGlweXVJX3lIY0h6cg?oc=5",
+   "src": "Google News",
+   "date": "2026-11-06",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "77293ee7a1",
+   "title": "General Matter's Scott Nolan on Cheeky Pint: why enriched uranium is nuclear power's real bottleneck - Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRnNGc01iakVrREdJSGRJR3JpLUVSV2kwUVRBemNuZkpXQXA5OU5KZUYwWnY5akEwRExGcFVWOFNxa2ZLeHROTS1oX1Y2d0pvaVdjODVqa2tNOTNxX1dramxxZ3pPamVHLXFwaER4QWhtaU5Db01neXkzT3pjNzRSMWF2czg0QkhGUmdRUjRxdFAySnRRUE1NUktKWkpYeWtPQl91Z1pKMGJXdXZ4Q1BfUi1GLURsdTRTTzliQllxWkJ5Qy12X1hGN1B6eEpJQQ?oc=5",
+   "src": "Google News",
+   "date": "2026-11-03",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "1dea6f2cba",
+   "title": "General Matter's Scott Nolan: America's Nuclear Revival Runs Through a Fuel Plant in Paducah - finance.biggo.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OdzIxUHpvbExWTHZtQVR1Q0tmV3ZzVXpFdFhGZ0xlbjlYLXJMTGZ1YTJocEc3MUlGQ05RNzNWWlVmbHhidmdOYW9LNUlkd1czRFpCMTZwalM5MDA?oc=5",
+   "src": "Google News",
+   "date": "2026-11-03",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "f5748f88d9",
+   "title": "DOE secretary touts Paducah energy projects - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRndSemVQRHQ1T1duMGRyYjR5X2xMSDNUdUgtUjFZU3J0bTctX19qNFZMb1NqaVQyVVRvODdVbUxWVkFuRGt2ZXBmN0NfMldXVDRIR21OeDdKX3F2X2I4aFVFNno2OW9hRFJKdF9Ra2VhanA5SFA1NVppLUNYcjM5ZW04cEhwQkN6OGh1bHNRRllZN2syNmUwc1Nucm1LZkdvTGZtQXFpX0lxT21CalRHNW9qakg4cU04WFhfb2FPQjFNc0U?oc=5",
+   "src": "Google News",
+   "date": "2026-10-30",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "b70aec4d1d",
+   "title": "Nuclear Regulatory Commission accepts General Matter's first license application, review phase begins - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYmVUdEdWZTNIQjZpdTkxN2V4UkpMNmgzR1ZaSExKb2dXbG1VakVNSWI1UHYxWTR5RXdyWTVFaGhFUDJxNHdwOUpHZEFNQm9ndTlHa0JXa0FFZ0RyZHY5V2lhNGlOam5GNnkzcFR5YmdYS0xGeVNmREwyUVBOV29WdXVGMFAwMUFUdFNRa1lzQXZ6aUVnYmw3aVpEMkk0Vm90RzZmdDU5VHNTdzBQQlRJY1dLUmpCSXZ0U3dkOWRtOXpvdVQtbzJEVlc2cG1fRnpZZHhfb3JKbHY2RjVZT2ppT2o5WV9mVVJzSm1YNVFpYmNMN1p4aFlSQjlQb2xxZFpBRzRLRFQ5QmZ5X1F1NUE?oc=5",
+   "src": "Google News",
+   "date": "2026-10-29",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "cdaee3a1d4",
+   "title": "Exclusive: Peter Thiel-Backed Nuclear Fuel Startup Hits a Key Regulatory Milestone - Heatmap News",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FdTVZdjczdDBLRVJhbWZiQ1IyQWpIMl9QY3hKUlQ1MFFTejR4OUpaQ25NSklURmVGcTA3WDhaX0pPM0JWV0FvVTBFbXJFeGxzNkhiSFljQWVOWUxObE9lUkd5X1pyZw?oc=5",
+   "src": "Google News",
+   "date": "2026-10-29",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "70f8715ec2",
+   "title": "Nuclear Regulatory Commission accepts General Matter application - West Kentucky Star",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjBrbU5BTHEzZFNxcU95TUFSR0dlMDE4eGxDV1MyTnBDdVZMb01oOU1hc2NicjlfbGFaQW53cVE3cVBoNkY4ejVaeHVTOThNelJycUh3cHAzRVdvdXptc0N0ZGYwRDBqYXZtSHl3TVB1eTVOdDQ0UmZCeDNuNTYzOTZOMWJnUXIxNzJfSzBNeWlHZnBmNERfRlNLQW1OWXpMa29idw?oc=5",
+   "src": "Google News",
+   "date": "2026-10-29",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "b1647def98",
+   "title": "Nuclear Regulatory Commission staff recommend license for Global Laser Enrichment’s Paducah site be granted - WKMS",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUFFMcEdNdFRidnFucEJDSWFHbGNzZ3RnMjZ0ZEpYUWo3ZzgwUnBnd1ZrQ25rM0QweE94T3U4bUpIV1VuU2RSVFlyR1JNZFgtREhjYnFlYmQ4b0JvVE1JNWg1R2w0eEhIRERBdGdWZXFNM1ByV3U0dVRpWUxTMVFhLTU3TlJiQVRGVS1CbWZ0eE5oNkJlUHZ5VndRYnFPXzZDX3JjSlprRDdnVzZKWHNRMklnLWs4YWI3VGN4Y3J4cVc4YUVxUHpTZ1NTemZkQ1ZVaHh6Sm5Wdm80aUZrVkxjYlkwR1FfcER0cVdJ?oc=5",
+   "src": "Google News",
+   "date": "2026-10-28",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "fb8ec6b507",
+   "title": "GLE and Silex announce final EIS for Paducah enrichment facility - American Nuclear Society -- ANS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUi1SdVMzYkNCMjE5bW44YXhtYU9pOUlQRDlZMFR4WTFnbGthWDFMdHZHazZONnYxUHVCbHhhX0VlX2lQMWQ3dVhubkJYd2FSNFlIT0pwZG9XbV9TWjIwTV9ZdzczcFFIRFJEbUhPLXRfd1YyeFRYWXd6clVGcFI2QjF6dGFsT0lHV2lIS2dHd2NUUHBPNVVxeUc3a29Sb0l5aU52NW91Q2dwXzdXLWd3ODlTRVc?oc=5",
+   "src": "Google News",
+   "date": "2026-10-27",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "bc0680b6db",
+   "title": "General Matter provides project updates, addresses safety concerns at open house - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYko0LWtZT3ZwTjYteGJOUE1mellWZXFsY1dWckNtYmhOUkVjS2RpbFN2X1JRcGIwb0M4UktGRmZkUm5Hb3M0Qk0yUWVyLUswV3dpbUIwNmhRN3ZiWXdyQnRETVE4VU1wSEhjUk1MQ2l5VzF3X3lrc21ZRjJUTkZSeTlzVFEzb3dqaWZpQmVIYUY1ZTJ3dUFQVTRfMU10YkpmTm1GX05LUTdQX2xCY3E2NXBhazZieUpBd2lZYjBPZHJQajgza3lDTjVUanpSYllWdjhRRUxIWTZwV0hPVXF5NHJFVUpuR295OFYxRk9uUUgyRE0?oc=5",
+   "src": "Google News",
+   "date": "2026-10-22",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "7dfbc2718d",
+   "title": "General Matter’s NRC license application materials publicly available - American Nuclear Society",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVNRX2NQMWxsejZsMlRLMTRFcXBjWHBCNVRwOG05emRfVDEwQVluQ2lJVEVocFFpaVAtOFppeDM1WU4yeFk4d2g4RlRtRTkxUmxMNEFTdDdpbDlra2VzbmJELVc3QmxhYl9qWVMxTHpYbWNxektnZldOa1lrYzRnSEtwUlc2eXFwR0pfdVBPb0g1bzhwcTdzbk40TGRKcFh4MFFzM2ZVR3lKV0JPWGFvWVNxaHBWM1kyT2c?oc=5",
+   "src": "Google News",
+   "date": "2026-10-06",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "b278f78e93",
+   "title": "General Matter to host community open house for project updates - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbFJwU0x2SkZfVjduNlI1b282dVVoOEk2MjY2YU9ubVRLVjJVaGl4QlBndFJtTEc0UWp3aXBEdTlYM0xQUzRwOVM3b1ljMjctN3JSOXB4bVAySFJtQmdCUFFXaWozd0k0YWV3UGxoSjlXZzV2c29jOHRRV1VlcTlueVdwT1J4Zk9VaXFRZ2FxUElDOWNaRHJXTlJ2a3FjYl9xZUNFeXlNX0hZVTdDTjRpMEFqcjhISktvTUhQVDJzRlFsamNMSHZsQzZmb3FfaEVfUzRWYUlIYlJFODZQaFE?oc=5",
+   "src": "Google News",
+   "date": "2026-10-05",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "d21b0baa91",
+   "title": "General Matter Applies for US Uranium Enrichment Licence - Nuclear Engineering International",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wQ3BPZmlTWTFVdkc0S1NGX0FfaS1meENfOVBrbE1COWpuandiU2tzYktGVWN4enp2QUlxa2dRbzNTRVQ0SVVNZVBQbVBieFFWRWlZQVp0WHJadm5UbzN3SjhCZlJUSTA3V1ZhMzdwd19FVV9JX1lUNHJGUFVTZw?oc=5",
+   "src": "Google News",
+   "date": "2026-10-02",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "a635b0d005",
+   "title": "Richland to consider power agreement key to $3B nuclear fuel plant - Tri-City Herald",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdEZjSWgwOVVrSnBaQm4tak0yQjhwNHFsU09OWi13SnRXSnViWUo0VmhkZGM1RHdYcVFOa3hneXpCZGlTY1VnVXZaMDVfWFBQVHk4NFVCY1BTMkwyWEJGR2I2VVJCTXdsVnpiakh6NHR6eGhETjdGYnVzUXJlbFc5LTJyMNIBgwFBVV95cUxPRExVcEtua3hmYzVyOHk0cGxKam1NS3NZUFZqazBKRUZZTWJLZHVMRVlZMU9GUlNNNmx5cWoyV01hTUdzMG1IZ0JXRjVtUHo2anZBMGlHZDdZcnBPTDByZFlrdDhQZUhmeU8yNDB2MG1jYkhFM0FYVnhjWWNreldJblJEMA?oc=5",
+   "src": "Google News",
+   "date": "2026-10-02",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "1dbcf68d32",
+   "title": "General Matter submits license for Paducah facility; Application advances $1.5B uranium enrichment project",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUmRoekdETlVYOFByQU5Kbk9pNkxIczVxaVdtQlU0ZVBqT1VXX3pmYkppUGdCOXc4aHBDSUdEQm5qd3lKLWItY2g4QThMamY5VGtuR092STZ3a096dFY0WVo0MjBQYUdodXhnNzF3NnBnMEtUVl8xeGFDRDRiWlNZNGF4RmN2UDdJVVdmS1FMV2kwd2kwNkdrYjM5WERNcTZUdEY0VkxRTUtfaEZoNUhrbkw5d3VkSlQ4blpGRk1MSkJoODJvUExIa0VUT3pEUGV2UTNxTS0tVTExMkh6aFBvY1JHc1JyeHJWWHhORjQzangtM1RXT1RxbDU0bTB5SlZYaGlQaFVRd2VaZlM3MzRVSjgzZzM?oc=5",
+   "src": "Google News",
+   "date": "2026-09-30",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "a92eb3dbd7",
+   "title": "General Matter submits licence application for enrichment plant - World Nuclear News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1ExQ3lhYUh6cmZrNjQ1Q21FY3BBWHVNUzlaSThRU2syWlpnblZkYTNOYnphX0FkdHRleHFQdVFWTEJSOXFRbmRBWGpCaHpVNEsxR2h0Mi1ERVNNTXpMQlVxQ2h3T2twWW5xQ1FmLWpDUVotbDFqZTVYbkQzSlpBU1Nzbml0U2xtaTJBVXZadXNnS1IzdUthZGEtVnh6dDFROXNQeU1R?oc=5",
+   "src": "Google News",
+   "date": "2026-09-29",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "41cd293531",
+   "title": "General Matter to focus on community connection while awaiting uranium facility license - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTmVvblBFWjlCOWV5VlEwajYyeHVqdDVLSGJzNW90TFptV0tUbVB6S21FSzdnQ1RrX1pNTWVnZzNXdUQ2QnhtVWZPalJRRk55a1VuelpJSExFcXFLdlJoeGRCeUc1LVY2V0o1MDRidnk5Z2lXbF82ZTd1YXBMS0F2UGJSNW56RDVGeGcydmVXWmNBX251aHNvbGlqdkdhcTRwM01EWkhsbWRVeE9qVnlNSk9IVTRLdjVLSGxuMzFEcTlwV216dFhhOElseTQ4eW8wVllOUXhBczNCQl9Zd01TemVXTENEMV9ldFpOdXRaS1VpNm9YZUpHVlFUSlhydw?oc=5",
+   "src": "Google News",
+   "date": "2026-09-29",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "cef554c42d",
+   "title": "General Matter submits NRC application - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2FQNS1pUTd6RnJUQnl4TnVPRURpLS0zTm9Pel8yZUV2bVB6SlBvM01nNXZobGdURDhoX3FUQ1drYm5FUkxyTmktNGc0UWpBTDh2dXgxY1JvajNRS0ZVUS1RSVEtU1FBcFA5WEUzMy02ZlVDSTBiWEk4THRfV2ZaQ1NZYmFfR1M5T3ZEbi1DWExCcFMydGNYZEhiU0U2Y0JPVWh5eXRoWS1UZkNrYk0xSzRfYkJSdjE1?oc=5",
+   "src": "Google News",
+   "date": "2026-09-29",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "355f409586",
+   "title": "General Matter submits license application to Nuclear Regulatory Commission - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSnBrRmpCM3lkZTlXSlF4X2JsMHZoNEpodXVldWJ5ZXdRVzBZRS1YWk45ai00UHllMXQtLVJNNUpWVTVBU3RSZ2JMNEo3Um8xYTVrSDNpYlphVGNURTNBZXZ4LWNFZjRhWE5tMGswZHMzU0VMM3doMWFBQmtsaTNnaEhGT2NvWXRQcGpvaURNV0R0R0hRMkp6clVOX0hJSF92OWdzXzZLWGNkZUhubWluTENlMFdfSkJSdy1JME9TQ0lzcVZEQXZxWmw1UkhORHNucWx5azc4bkFySEQ3QXJaM3h6dmlmckZ0SkJYTnB3?oc=5",
+   "src": "Google News",
+   "date": "2026-09-28",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "65327201ff",
+   "title": "Article | Startup company seeks NRC approval for new uranium enrichment plant - POLITICO Pro",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTEFEa1hORVNhMXE4S2NKem0ya2x6OWgyZURJZ3VEZFZSdzgyeFY3ZkZ1VjgzYndoWGZOSFczYkgxaTdUbkhJa215Yko1YTN0UUprVENBT2pHaW1zUDhISDFsOEJ3MDVkM3pBUnV1c09TaTB1czFvMm1BMHljNkJKYmQwWm9zLU9KcWVYSlI1eXhVYUVxV01aWWlCTkh5SEdsckJGaHJLSEN6UmR0VkNFVUtyZ3NtQ2N3dGxz?oc=5",
+   "src": "Google News",
+   "date": "2026-09-28",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "8f814b9586",
+   "title": "Can the SpaceX playbook work for nuclear power? - Politico",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa1NpZXNqbUVFZ0txVEJldE84eXB4dF80dHVvTWItb1FISkp1YmE4dm15ZWk3TTczaXU2RkRqV19ic3RHN2xpYjNmN1RSUjVFTldHYUJKeV9PZDF3RUgzN1JXdFAxa0phZGoxNzAwOTVQcGJMd1ppd1QtMXoyTFR1RTA2X1hiajlkNVFSM3NGRjFwdi1sSDNXcmpSRVM1X1FXUUFmbW9WWXNLZzA?oc=5",
+   "src": "Google News",
+   "date": "2026-09-27",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "d45f0f06b7",
+   "title": "Cameco becomes selling agent for all Global Laser Enrichment output - American Nuclear Society",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTdYZ0wzRTZzVm03bU5RTC1aV1Y3YWI4Q2hhS1FiQi1KWVhXamxBMUR1aXhMVWE1NXZoYnJ3WjdhY0FxOHp0SVRCVXVVWXctOE5fR0xyeWtiMHlCWHVUSWlKVUh2dEdiS2Zidlpva0M5WU1NOFpQMG5lVDJ6eEFYZS1BNUpXbkNma2JnUGpjNmQyN3NINGFMSEZ2clBoTk4xQWpsNUdvZncwTHlxR0FEbXVTSjdYUGRa?oc=5",
+   "src": "Google News",
+   "date": "2026-09-22",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "825787281c",
+   "title": "Global Laser Enrichment to exclusively sell uranium enriched in Paducah to parent company - WKMS",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNkZSWmxxUlpOLUozd1NraG8zWjVlVmNQaENRbW9xM3NKT0gyVVl6SnUzMmpQVnFZSHE3eFp6aHIxcDBUaWgyeFliYVhORjZ2RnZPRVVKSjdBUFFxdGxjeThndXpMUXI4ZkV1d0V0SFg3RjVtWHlWY0xnMFlHdm11aXZMRUhYTGhNVXJoQnJod0VNVW00Ny1yVVBqR0dxX2FuNGY5aHp5TFdmZXh2b2FEMDl3NzdiTVNpLUFvRWtWSXBFZWNTT21WUG16SElTUlJBLWs3UQ?oc=5",
+   "src": "Google News",
+   "date": "2026-09-18",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "e572a5bf16",
+   "title": "Officials address soil removal from DOE Paducah Site - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR21RekxfUEdDQ3hLY21EWVA0UUF0a3dzQUtMQmRuLTV4M3BCVXNYd0U4LV9pbU16VHg2ci1abmxYZFRNbU9GV0V1VVpkbFU3RXRRSHFMaEhLNDUtczhkMEFDRG9DcWtfaXRtbGhHc1JPTi1wdGJmV0lOQ2FicUF4bTB3MFdXclRWSGl0cEl3b1ZSRUxoNF9ia2lkRm1LVlh6WGZDdXpMWGNYMDBzUk9MaE10elNoVGNOQ0tZRzhFTjNZUk12SFBaSmdmOFdSa1U?oc=5",
+   "src": "Google News",
+   "date": "2026-09-02",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "30c83504b4",
+   "title": "General Matter Lands $900M to Enrich Uranium in America - Pirate Wires",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95VFdKOGhfQjU1WTBURDlmYlJUWjBOR2dCeEphS3lwcXgxal9Xdi1qWHVSazBLWWZZUUVLbFF1SDBwRnAyT2dzLTRUeEVCQ2VfNlBWdGt3S3VBNHhRNVROMVEtNmtUSGNOOVFrR2swT1gzYllT?oc=5",
+   "src": "Google News",
+   "date": "2026-08-28",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "6cd33a3534",
+   "title": "Four uranium enrichment companies detail U.S. capacity expansion plans at ANS Global 2026 conference - Energies Media",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zWkczUmg3UkNBb0xtWGFrQ3VYeVljbUF0bUx6R0pURFFGZTVPelBkY3pDdlc1WS03X1IwTmp1anhJQklpcXdkVXJodkpvT0RlWG11eHd0WUJnckZETEdNemZmWlFIaTRiN3l3R1FNMXNzbFF1Y1E?oc=5",
+   "src": "Google News",
+   "date": "2026-08-27",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "0bee78bd82",
+   "title": "Panelists talk domestic enrichment expansion at Global 2026 - American Nuclear Society -- ANS",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFBlSFdMbFJYY1kwWTBUSUtad3JNOHVjSDBUaVRUa0hHSy05SUFycnJWak5USHV1RTA0akE4NldxWndmV2NvT0JJeDlnLUhydFBEbjdXdW9SNVFrOF80M045R0dwalozR2dkZ2xZVWwydUktNlZoVU92bi1GcTB1YXhnV1ROZjNPZEhzNnlISXR2eS1LbXdFeGtFb3B3NndMQUhLNEM1UjNnZjQyemc?oc=5",
+   "src": "Google News",
+   "date": "2026-08-21",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "9d0c8547c6",
+   "title": "Inside X-energy's Haleu Contracts with Centrus and General Matter - Energy Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MbGZwOC1LRThKamdlTThaM0lFUzRfQUpGZWZ3ZDQ3SW1CcUIyMWFWSzJEbXNlc2IxTDU3LU1JOUFQNi1BdlVqLW94NHpEM0JLOE50SEE2bUFHRFRSeW0zZXY2bzQ5ZDFHbXZaMnZ4aHlhQQ?oc=5",
+   "src": "Google News",
+   "date": "2026-08-14",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "3bd13db328",
+   "title": "Q&A with Lee Robinson, COO of General Matter - Irregular Warfare Initiative",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWWRwUjJ6OFlhbmhpR2FKRnR5U3dqZ2JSLWVOWUFMSkxqaTNKRUJEaV9xakZiY1ctN1licktveDJHcTJvMVhIT2VoQjkxaVU4OWVmNDFpc0VJOU94eGhWZTlOUHZnZG4tU1NkLUZ5Q3dCNUVFR2tHWUdSa1J6ODk0YkNuaw?oc=5",
+   "src": "Google News",
+   "date": "2026-08-12",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "308ed9c4ac",
+   "title": "Gov. Beshear, local leaders speak at General Matter anniversary event",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVlBmcHYxQTNiR2RCNHNlSGtHSVBzRTRGUTBXcmxIb3NYOWpGQlpVcEExRHFBdkhOMERaYm1CTWRueko3bWwxbmE4bThGLVJkNm9NZms1eVVleURWZjFPQUtGanl2MFFjdFZBWmdBbDhJSmNvZzNyNWF3VDNKUWwyV3RlR2tUYkt6aXFCN2cyS3l1VVJ6NlQ1Rjd1d2dCMFkyQU82QWd6dXNwSHBsQ3FFT2gtMURNemJWRW5UTk1uUlJfMHNsdTVFTW5QOWY3X1BxOVJlNGJHdF9femJ6Mm1qM1pBYw?oc=5",
+   "src": "Google News",
+   "date": "2026-08-08",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "2bc6b581dc",
+   "title": "Jake Paul joins Gov. Beshear in Paducah to celebrate $1.5B nuclear facility - KFVS12",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONmJmX1JtUEZLSFRjeFlBUWhkRTc0Yk9yQmI5OWVZVF9vUEh4dXdKa1B5eWJuNW1pV2lEb1htUFpxdHhHNmhBMk5tMW04d1IxWHdJekdPUVo5M0kyZUtoX2loYkRBeEdQYkFtU29XNXYwc3BoRXFJbUE4UmEwbzJpYUpBMlNVdFpEZFhRR0xreDhCNl9WN00xS1BmRkdmRnUyNmgw0gG3AUFVX3lxTE9CdVR3R1pxTFZXcmM5V0Jpd0RhT2t0QzNaZ3o4cUNmT2d5Ti1VTzQ2SlZTSS1kbF9RS19TcHpxdG5fbk8zWGxoc05YR1JTMUZNeTNqT1Jxc0M1cmdhVGs5T0hTRFNSVTZjNzJTU3RPSmtrcUQzLU4yR0FlT19UbkhkS2FKVkxlWm4xU2FtM0lEUmUtUkY1T3dnVWxPOFJXWGkzOWFDRFQxcjhBTFBPZU56MUZWcm81aw?oc=5",
+   "src": "Google News",
+   "date": "2026-08-07",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "8c107ae1c0",
+   "title": "Ky. environmental group appealing petition to halt Global Laser Enrichment licensing process - WKMS",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVp4aHhuZWozc1QzTC0xcG8wY1dLYUhkOHhWVjA0b0JwR1MxS0Y1T1EydG9hVEVTOHIyeEtZR3J3dFJxcFoxSGlYQ0xDcU1JY3l5OTlVZG9yQ1QyRExRWHluWF85VkdOUlhnT0NHU05LTG84eWFTWjJlazlpQUNZUExxZTA5RWJzcXNYTGg5U3FBSUZNVjdSTjlYX2R1dkRwWkpQLWVwS3FzU3RkNmV5cjZIbnVsdklLVlU3U3Y4MEh0MnlwUkMyRjVOS1Q1SjdtQTB5WXZwNA?oc=5",
+   "src": "Google News",
+   "date": "2026-08-06",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "07e8054f01",
+   "title": "Proposed land ban puts $100B Kentucky data center in Democrats’ crosshairs - Lexington Herald Leader",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85Q3VtSVhqWXZ6Wkc0R29nSnVHRzlfMUlMUkVGS1VPNm9FMjkwS2FCOVJXdFl3UjdWdXFZMGE1NDlqYUNtTl9pUlNOT2ZjaHh5cW9hYkJ5S1hITUp0MVp3Um4wdTk4ZzBKXzFXMVowakNTTFJ0d3VZc280d9IBe0FVX3lxTFByQUcza08tVFI1MGVvdGpMVWIwU1RZUHZXRDV6SHU1ak1UdkNYSE41OUl5Q0owZ1liU1ZIMEljOUZ3WEE4dXR4RmhWXzN2MzMtdmMtLUtxRXktalY3QXpZTHFYLU55a1VKZnl5OEpKRVZqZlVhenk2TnhoQQ?oc=5",
+   "src": "Google News",
+   "date": "2026-08-06",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "afe88a29b6",
+   "title": "More details on government turning Paducah uranium plant into an AI data center and gas power complex - Kentucky Today",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbU1OVTY2MURYOGpYcld3ZDRveUxuNTRZUXhyVlNiYmcyRDhWaFhhai1sd2tpRmU2Si1pdE1ub09wTU85VTA3VXBrMWIzMnk3QmM5Y240UWFyRUlkVDM4LXhFdnZCNEk5NHJzdElySzhNSGJXSVZvbE1sbUtZRHlZUDdqVzJZTnpnUUVLQlg0YmY5emU2bTlXbHdnWTVNaTlhbllLeWY5NzdVb3Q3NG1xdk9rdEg4b1ozVDFLZy1ESEhuS1ltVjdpUzNGSXBYaDg4ZXJUOUdiUXdWR21PemR3b1FLUzQ1SFdENTRnRlI0a0RQcEdoT1VOdDJWcjd0VVZvVHc?oc=5",
+   "src": "Google News",
+   "date": "2026-08-02",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "8dc2ced079",
+   "title": "Private-sector data center plans advance for Paducah and Savannah River sites - American Nuclear Society -- ANS",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSFl4VG43SEVPdnlWM3dTX2J4WDlvdURyc0ZfdFBmbmpuTkNIR2tFT2VqZ1dCY1RkOHdhWld5SklRZmg3YnUxN0RwYVRwN3ZBWFdBMWlDTUZfNTBabUhTemFCV0dQTFYxNUVoTlN0QlU3eUdvenJpZmUxb1BtbG5yWklCcU5jLWxXd1FQcVRjVVVsTU1hNUVtc19jbzI4V3hpQ2VrOGZTYXJ0ZmdnUF9FV1BUOHpuWnVtVksyVnRGXzl4Z29Q?oc=5",
+   "src": "Google News",
+   "date": "2026-07-31",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "ef1f7a5fd6",
+   "title": "Hyperscale data center, natural gas-fired project planned for Paducah’s former nuclear plant - Kentucky Lantern",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkZLcDhwYVMwbXZvNzlOZHROUUhVTUtFWXJGOUQtNjN0TjQ2bXlVS2FfOGtoQS1EbnRnZ0NJUVdzdWRFSFVmQkZ6cmdWYjFYclczNjBQTFFfWXczMndZbXl5QU1oam5wNkVCZk54S09RbEJodUoxS2V3blNLdGhKWDdIazhBc0tGR0h0NnUyZklVM0hyVWRqemtrNXFfRzVfanM5YURoajI1NFd6ZURkREtPb0VhMnRtbzFSSVdBUXIyMmJwNjU2WkNB?oc=5",
+   "src": "Google News",
+   "date": "2026-07-29",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "e12671ab87",
+   "title": "$100B data center, gas-fired power plant to be developed around Paducah DOE site - WKMS",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGJaVHlSV245SUs4U1pYbVNWRzNEalF3VGFPVXhQcFMyZTRzam4zcGhoVXo4bE9lWFJBdDZYaU4zQkdhOWo3NVRyVmthaldyMVVIck1KUE9Wb3dtOTZ2N1RhRjhRWjlUczZTOG1SMjktVHBRY2kxTTRYanR3MVJOUEk1TFl3YzNkNE9HNGtVbmdLSmpUVTI4OTJ2TzFTeVlDT1BKX2h5RVlMeE5qMllPTF9YSXNfUVk4dGRjUEtnWXNIUlFYY2c?oc=5",
+   "src": "Google News",
+   "date": "2026-07-29",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "f5e3dc6353",
+   "title": "How lasers could help provide fuel for nuclear reactors - MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTEZuaEFueXF2T0EwSWlDRjhHb2pEWmdFSHYzQXJyN09yX1dLOWxwVzdhTnRFMnRoeklvNG1kNXR6b3BFTjZ5ZWVobGY1bWxqSFhQSDZaVmNBWTlUOWw3d01uSVAwdDgwMy1VS3NQR2NPNy1Ha1VhTG1XNWNtbV9zb3l5TdIBiAFBVV95cUxPTlc2eWIxRi1ZYS01S1UtMlM5ZDN4RENOX056WUktWVlUbUxhUVZtTXB6d001RFJEM29MSzl6TGRFQWQ2SUQ4blZ2T0FJSWFxZ212NzRGelh0aHNjcDJXYmgzNlVmZzRIYmtyMEVqWWpuLV8yUnZYcFF6Q1VtS0VuMkEyVEk3Q0Rk?oc=5",
+   "src": "Google News",
+   "date": "2026-07-27",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "834ad5932f",
+   "title": "Caricom agrees to refer Secretary General matter to CCJ - Trinidad Guardian",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0RlYjVXN1M3RkVpSHJ0V1BDbXJGeDZXU1FxQXdvcTJnSFR0dGpkVmlPSU9SVTNZdnpUQzVDNEtfV1Foa19wY1RSRjI2ZVRJSGNSbktCTzNsS1U3RXgyNk44M0pPRHBDMjk3NzhROW5fLTNXUFVfN0RTdHB6NWpQTjZ0WUpwR1hMX1NhVHhLSmtPWFAwc3pOVFpVaGkteGVQRVRKdEpSNVFrY2hyY0E?oc=5",
+   "src": "Google News",
+   "date": "2026-07-08",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "e2d6f1c731",
+   "title": "General Matter outlines plans, addresses concerns during Paducah open house - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYVpBM1dTZUc3OEpabFV6WjZpeWtsZzF4LTVGTjZTVXNCS012RmQ1VFdjclY0QXhNZkU2UXVfZWpUQ2psd3d0TWRxQVlDNndTb25qQkdURXZOT29QR21aWml0V1ZIQ1FVemNoeXQzM0xVcHY5aFFISWxtOG9FVWVreG1ZSXl0d0hZRTIwLVNXRy1TM2tPN1Y0MTIxeGdxTnpUR3lMSnBpdDV1RnF1OENtTV9xMEJPYjNvLW5iUkZQV25JUkxhS3RKOXhhYWdHUVpDMTVuSUVLcEo3aGFWckpXaXJ2SVlyeVRaTTlOSw?oc=5",
+   "src": "Google News",
+   "date": "2026-06-09",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "324dd0826c",
+   "title": "General Matter outlines plans, addresses concerns; Residents voice support, concerns during Paducah open house",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ3JHMk1GSThCTXNnVkhBQmp0Yi1lb1dXWmdPSlgzRXNndzhlaEhQVU4xd2hEaktseXRENFY0aXo1bUpIcGFRTWtUcnZiUldveC13TGhPXzQwZGNZdmhXbmlKRm5CSmlqZ0F1MFA1cGQtZDdJOWlPc0cyWEZLcVlvVDREU2ZOa1ZkcmhLTzhVaXBDRzhGUFpvVFl2d1lOenUwZklhby1tNnM0Ujh4bzVjVTBpcWhGUFhTaVJieGd3bHJ6NV9PN2tLbUZDalN5VTFaclRiNExKV3h5TVEtU2pUQzRVcW1jdnVCa2RsckdFeW5QZWtvalJ1UHNkNC1mU0s0MXdzd3ZGWnMtTWl2TlFoQXVNdmdMNzVV?oc=5",
+   "src": "Google News",
+   "date": "2026-06-09",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "4d6f665484",
+   "title": "General Matter hosts open house on proposed Paducah uranium enrichment facility - KBSI Fox 23 Cape Girardeau News | Paducah News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd0NhUmNHSHg4U1FGeXR5S3V0enJHYUNYLThSNUp5eTNCVjJiVUtjdkplcjBRVl9Pb3d0a2p0dXRYa3lYbHQ0a0YwU3hHRUZmYWRzMl96bnJQYUgwU1RFWTFYTldBX293MGVENzVYdzI0bEJTcUpqSi1KQ2RDNTE2UGFzX29Id3h6WjJNSl82S3g1a2FZSENrX1MxQTJ4ZW9QZC11WlBEd0REbm9X?oc=5",
+   "src": "Google News",
+   "date": "2026-06-08",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "b2226d7bc4",
+   "title": "General Matter hosting community open house on Monday - WKMS",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUxRMDUwdnFwOUwtQ2FvNEtKcDZNT250WV94Y2dDMjlpVThyRldHVUFWTVZPRVA3N1dGTEsyVnhydjR2b196c29TbEpUQ2JTVzlaY0pTbWVLeERQY2hQRXNuVEFEUUNWWkg3V0tDdEVReC1LbmxjOW5wWHN2RnFpRHZZTlVpUXlNZUxmMEVodFFlSmo4V0Rr?oc=5",
+   "src": "Google News",
+   "date": "2026-06-04",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  }
+ ]
 }

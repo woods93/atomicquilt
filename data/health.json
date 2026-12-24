@@ -1,29 +1,52 @@
 {
- "updated": "2026-12-24 21:00 UTC",
+ "updated": "2026-12-24 21:02 UTC",
  "feeds": {
   "federal-register": {
    "ok": true,
    "fetched": 4,
    "kept": 0,
-   "at": "2026-12-24 21:00 UTC"
+   "at": "2026-12-24 21:02 UTC"
   },
   "kentucky-lantern": {
    "ok": true,
    "fetched": 100,
    "kept": 0,
-   "at": "2026-12-24 21:00 UTC"
+   "at": "2026-12-24 21:02 UTC"
   },
   "wkms": {
    "ok": true,
    "fetched": 10,
    "kept": 0,
-   "at": "2026-12-24 21:00 UTC"
+   "at": "2026-12-24 21:02 UTC"
   },
   "paducah-sun": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-24 21:02 UTC"
+  },
+  "npr": {
+   "ok": true,
+   "fetched": 10,
+   "kept": 0,
+   "at": "2026-12-24 21:02 UTC"
+  },
+  "cnbc": {
+   "ok": true,
+   "fetched": 30,
+   "kept": 0,
+   "at": "2026-12-24 21:02 UTC"
+  },
+  "cnbc-energy": {
+   "ok": true,
+   "fetched": 30,
+   "kept": 3,
+   "at": "2026-12-24 21:02 UTC"
+  },
+  "gn-watch": {
    "ok": true,
    "fetched": 100,
-   "kept": 0,
-   "at": "2026-12-24 21:00 UTC"
+   "kept": 100,
+   "at": "2026-12-24 21:02 UTC"
   }
  }
 }
