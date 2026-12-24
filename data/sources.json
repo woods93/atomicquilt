@@ -30,9 +30,9 @@
   },
   {
    "id": "paducah-sun",
-   "name": "Paducah Sun",
+   "name": "Paducah Sun (via Google News)",
    "type": "rss",
-   "url": "https://www.paducahsun.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
+   "url": "https://news.google.com/rss/search?q=site:paducahsun.com&hl=en-US&gl=US&ceid=US:en",
    "label": "paducahsun.com",
    "filter": "loose",
    "on": true
