@@ -3,17 +3,6 @@
  "items": [
   {
    "cat": "now",
-   "title": "TEST: curation dashboard check (delete me)",
-   "url": "https://atomicquilt.com/#test-candidate",
-   "src": "Atomic Quilt test",
-   "date": "2026-12-24",
-   "blurb": "Test item to confirm the dashboard can publish. It will be taken down right away.",
-   "id": "s025",
-   "published_by": "Steve",
-   "published_at": "2026-12-24"
-  },
-  {
-   "cat": "now",
    "big": 1,
    "title": "DOE says Paducah's future is cleanup now, a \"nuclear renaissance\" next",
    "url": "https://www.energy.gov/node/4861932",
