@@ -50,7 +50,7 @@ function count(){var p=Object.keys(dec.publish).length,d=Object.keys(dec.dismiss
 function inbox(){var box=document.getElementById("inbox");box.innerHTML="";
  document.getElementById("n-in").textContent="("+cands.length+")";
  if(!cands.length){box.innerHTML='<p class="muted">Inbox is empty. The next check runs on schedule.</p>';return}
- cands.forEach(function(it){var c=document.createElement("div");c.className="card";cards[it.id]=c;
+ cands.slice().sort(function(a,b){return ((b.draft&&b.draft.action==="publish")?1:0)-((a.draft&&a.draft.action==="publish")?1:0)}).forEach(function(it){var c=document.createElement("div");c.className="card";cards[it.id]=c;
   c.innerHTML='<div class="muted">'+esc(it.feed)+(it.date?" · "+esc(it.date)+" · "+age(it.date):"")+'</div><h2><a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></h2><div class="snip">'+esc(it.snippet)+'</div>'
   +'<div class="pick"><label><input type="radio" name="r'+it.id+'" value="publish"> Publish</label><label><input type="radio" name="r'+it.id+'" value="dismiss"> Dismiss</label><label><input type="radio" name="r'+it.id+'" value="" checked> Later</label>'
   +'<select aria-label="Category">'+Object.keys(CATS).map(function(k){return'<option value="'+k+'">'+CATS[k]+'</option>'}).join("")+'</select><label><input type="checkbox" class="big"> Lead story</label></div>'
