@@ -36,6 +36,42 @@
    "label": "paducahsun.com",
    "filter": "atomic",
    "on": true
+  },
+  {
+   "id": "npr",
+   "name": "NPR Top Stories",
+   "type": "rss",
+   "url": "https://feeds.npr.org/1001/rss.xml",
+   "label": "npr.org",
+   "filter": "atomic",
+   "on": true
+  },
+  {
+   "id": "cnbc",
+   "name": "CNBC Top News",
+   "type": "rss",
+   "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+   "label": "cnbc.com",
+   "filter": "atomic",
+   "on": true
+  },
+  {
+   "id": "cnbc-energy",
+   "name": "CNBC Energy",
+   "type": "rss",
+   "url": "https://www.cnbc.com/id/19836768/device/rss/rss.html",
+   "label": "cnbc.com",
+   "filter": "atomic",
+   "on": true
+  },
+  {
+   "id": "gn-watch",
+   "name": "Google News: General Matter, GLE, Paducah plant",
+   "type": "rss",
+   "url": "https://news.google.com/rss/search?q=%22General+Matter%22+OR+%22Global+Laser+Enrichment%22+OR+%22Paducah+gaseous+diffusion%22+OR+%22Paducah+uranium%22&hl=en-US&gl=US&ceid=US:en",
+   "label": "Google News",
+   "filter": "none",
+   "on": true
   }
  ]
 }

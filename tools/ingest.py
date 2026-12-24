@@ -20,7 +20,7 @@ def load_feeds():
             for x in srcs if x.get("on", True) and x.get("type", "rss") == "rss"]
 ATOMIC = re.compile(r"paducah gaseous|gaseous diffusion|pgdp|uranium|enrichment|general matter|global laser|silex|"
                     r"nuclear|radioactiv|radiation|depleted|portsmouth paducah|energy hub|environmental management|"
-                    r"cleanup advisory|citizens advisory", re.I)
+                    r"cleanup advisory|citizens advisory|centrus|urenco|orano|haleu|nuclear fuel|fuel cycle|\bGLE\b", re.I)
 SKIP_TITLE = re.compile(r"sunshine act|instrument approach|takeoff minimums|airworthiness", re.I)
 PADUCAH_OR_KY = re.compile(r"paducah|mccracken|western kentucky|jackson purchase|kentucky", re.I)
 LOCAL = re.compile(r"paducah|mccracken|atomic city|jackson purchase", re.I)
