@@ -7,5 +7,15 @@
   "WKMS: 0 candidate(s) of 10 in feed",
   "Paducah Sun: FAILED (HTTPError: HTTP Error 429: Bot Blocked)"
  ],
- "items": []
+ "items": [
+  {
+   "id": "46ac6e24b9",
+   "title": "TEST: curation dashboard check (delete me)",
+   "url": "https://atomicquilt.com/#test-candidate",
+   "src": "Atomic Quilt test",
+   "date": "2026-12-24",
+   "blurb": "Harmless test item for the curation dashboard.",
+   "cat": "news"
+  }
+ ]
 }
