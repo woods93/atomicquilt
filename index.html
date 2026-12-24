@@ -105,7 +105,7 @@ footer{color:var(--muted);font-size:13px;padding:24px 28px 40px;border-top:1px s
   <footer>Headlines link to their original sources. Summaries are in our own words; the full stories stay with their publishers.</footer>
  </div>
 </div>
-<script>document.write('<script src="feed.js?v='+Math.floor(Date.now()/300000)+'"><\/script>')</script>
+<script>window.FEED=[]</script>
 <script>
 (function(){
 "use strict";
@@ -206,7 +206,9 @@ function merge(own){var seen={};window.FEED.forEach(function(x){seen[x.url]=1});
   var i=0;for(;i<window.FEED.length;i++){var d=window.FEED[i].date;if(d&&d<=(o.date||""))break}
   window.FEED.splice(i,0,o)})}
 route();
-fetch("data/own.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){if(d.items&&d.items.length){merge(d.items);route()}}).catch(function(){});
+function getJ(u){return fetch(u+"?v="+Math.floor(Date.now()/60000)).then(function(r){if(!r.ok)throw 0;return r.json()})}
+getJ("data/stories.json").then(function(d){window.FEED=(d.items||[]).slice();route()}).catch(function(){}).then(function(){
+ return getJ("data/own.json").then(function(d){if(d.items&&d.items.length){merge(d.items);route()}}).catch(function(){})});
 })();
 </script>
 </body></html>

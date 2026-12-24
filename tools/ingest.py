@@ -2,28 +2,28 @@
 """Pull Paducah-related candidates from public RSS feeds into data/candidates.json.
 
 Nothing here publishes anything. Candidates wait in review.html until a person
-picks a category and copies the entry into feed.js.
+picks a category and approves it in admin.html.
 
 Run:  python3 tools/ingest.py            (live feeds)
       python3 tools/ingest.py --offline tools/sample  (test with saved XML files)
 """
-import json, re, sys, os, html, datetime, urllib.request
+import json, re, sys, os, html, datetime, hashlib, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FEEDS = [
-    # name, url, only_atomic (apply keyword filter), short source label
-    ("Federal Register", "https://www.federalregister.gov/api/v1/documents.rss?conditions[term]=Paducah", False, "federalregister.gov"),
-    ("Kentucky Lantern", "https://kentuckylantern.com/feed/", True, "kentuckylantern.com"),
-    ("WKMS", "https://www.wkms.org/rss.xml", True, "wkms.org"),
-    ("Paducah Sun", "https://www.paducahsun.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc", True, "paducahsun.com"),
-]
+def load_feeds():
+    """Sources live in data/sources.json (edited from the dashboard). filter: none | loose | strict."""
+    try: srcs = json.load(open(os.path.join(ROOT, "data", "sources.json")))["sources"]
+    except Exception: srcs = []
+    return [(x["name"], x["url"], x.get("filter", "loose"), x.get("label", x["name"]), x["id"])
+            for x in srcs if x.get("on", True) and x.get("type", "rss") == "rss"]
 ATOMIC = re.compile(r"paducah gaseous|gaseous diffusion|pgdp|uranium|enrichment|general matter|global laser|silex|"
                     r"nuclear|radioactiv|radiation|depleted|portsmouth paducah|energy hub|environmental management|"
                     r"cleanup advisory|citizens advisory", re.I)
 SKIP_TITLE = re.compile(r"sunshine act|instrument approach|takeoff minimums|airworthiness", re.I)
 PADUCAH_OR_KY = re.compile(r"paducah|mccracken|western kentucky|jackson purchase|kentucky", re.I)
+LOCAL = re.compile(r"paducah|mccracken|atomic city|jackson purchase", re.I)
 OWN_FEEDS = [("The Mimeograph", "https://themimeograph.com/dispatches/feed.xml", "themimeograph.com")]
 OWN_CATS = {"now", "cleanup", "history", "workers", "research"}
 UA = {"User-Agent": "AtomicQuiltBot/1.0 (+https://atomicquilt.com; headline review list only)"}
@@ -58,8 +58,7 @@ def fetch(url):
 def known_urls():
     seen = set()
     try:
-        t = open(os.path.join(ROOT, "feed.js"), encoding="utf-8").read()
-        seen |= set(re.findall(r'url:"([^"]+)"', t))
+        seen |= {i["url"] for i in json.load(open(os.path.join(ROOT, "data", "stories.json")))["items"]}
     except FileNotFoundError: pass
     try:
         seen |= set(json.load(open(os.path.join(ROOT, "data", "dismissed.json"))))
@@ -77,7 +76,7 @@ def own_items(xml_bytes):
                    "date": parse_date(it.findtext("pubDate")), "blurb": clean(it.findtext("description")), "own": 1}
 
 def update_own(offline):
-    seen = set(re.findall(r'url:"([^"]+)"', open(os.path.join(ROOT, "feed.js"), encoding="utf-8").read()))
+    seen = {i["url"] for i in json.load(open(os.path.join(ROOT, "data", "stories.json")))["items"]}
     path = os.path.join(ROOT, "data", "own.json"); items_out = []; report = []
     for name, url, label in OWN_FEEDS:
         try:
@@ -96,24 +95,31 @@ def update_own(offline):
 
 def main():
     offline = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--offline" else None
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     seen = known_urls(); out = []; report = []
     report += update_own(offline)
-    for name, url, only_atomic, label in FEEDS:
+    health = {}
+    for name, url, filt, label, sid in load_feeds():
         try:
             if offline:
                 data = open(os.path.join(offline, re.sub(r"\W+", "_", name) + ".xml"), "rb").read()
             else:
                 data = fetch(url)
-            n = 0
+            n = 0; total = 0
             for title, link, desc, date in items(data):
+                total += 1
                 if not title or not link or link in seen or SKIP_TITLE.search(title): continue
                 text = f"{title} {desc}"
-                if only_atomic and not (ATOMIC.search(text) and PADUCAH_OR_KY.search(text)): continue
-                out.append({"title": title, "url": link, "src": label, "date": date,
-                            "snippet": desc[:240], "feed": name}); n += 1
-            report.append(f"{name}: {n} candidate(s)")
+                # loose: anything atomic OR plainly local. strict: atomic AND Kentucky. none: everything.
+                if filt == "loose" and not (ATOMIC.search(text) or LOCAL.search(text)): continue
+                if filt == "strict" and not (ATOMIC.search(text) and PADUCAH_OR_KY.search(text)): continue
+                out.append({"id": hashlib.sha1(link.encode()).hexdigest()[:10], "title": title, "url": link, "src": label,
+                            "date": date, "snippet": desc[:240], "feed": name}); n += 1
+            report.append(f"{name}: {n} candidate(s) of {total} in feed")
+            health[sid] = {"ok": True, "fetched": total, "kept": n, "at": now}
         except Exception as e:
             report.append(f"{name}: FAILED ({type(e).__name__}: {e})")
+            health[sid] = {"ok": False, "error": f"{type(e).__name__}: {e}", "at": now}
     # keep older undismissed candidates for 30 days so they do not vanish before review
     path = os.path.join(ROOT, "data", "candidates.json")
     try: old = json.load(open(path)).get("items", [])
@@ -121,12 +127,14 @@ def main():
     have = {i["url"] for i in out}
     cutoff = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
     for i in old:
-        if i["url"] not in have and i["url"] not in seen and (i.get("date") or "9999") >= cutoff and not SKIP_TITLE.search(i["title"]) and (i["feed"] == "Federal Register" or ATOMIC.search(i["title"] + " " + i.get("snippet", ""))):
+        if i["url"] not in have and i["url"] not in seen and (i.get("date") or "9999") >= cutoff and not SKIP_TITLE.search(i["title"]) and (True):
             out.append(i)
+    for i in out: i.setdefault("id", hashlib.sha1(i["url"].encode()).hexdigest()[:10])
     out.sort(key=lambda i: i.get("date") or "", reverse=True)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump({"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
                "report": report, "items": out[:80]}, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    json.dump({"updated": now, "feeds": health}, open(os.path.join(ROOT, "data", "health.json"), "w"), indent=1)
     print("\n".join(report)); print(f"{len(out)} candidate(s) written")
 
 if __name__ == "__main__":

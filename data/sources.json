@@ -1,0 +1,41 @@
+{
+ "updated": "2026-12-24",
+ "sources": [
+  {
+   "id": "federal-register",
+   "name": "Federal Register",
+   "type": "rss",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions[term]=Paducah",
+   "label": "federalregister.gov",
+   "filter": "none",
+   "on": true
+  },
+  {
+   "id": "kentucky-lantern",
+   "name": "Kentucky Lantern",
+   "type": "rss",
+   "url": "https://kentuckylantern.com/feed/",
+   "label": "kentuckylantern.com",
+   "filter": "loose",
+   "on": true
+  },
+  {
+   "id": "wkms",
+   "name": "WKMS",
+   "type": "rss",
+   "url": "https://www.wkms.org/rss.xml",
+   "label": "wkms.org",
+   "filter": "loose",
+   "on": true
+  },
+  {
+   "id": "paducah-sun",
+   "name": "Paducah Sun",
+   "type": "rss",
+   "url": "https://www.paducahsun.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
+   "label": "paducahsun.com",
+   "filter": "loose",
+   "on": true
+  }
+ ]
+}
