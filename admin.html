@@ -34,13 +34,14 @@ pre{white-space:pre-wrap;word-break:break-word;background:#0a0814;border-radius:
 <div class="tabs"><button id="t-in" class="on" type="button">Inbox <span id="n-in"></span></button><button id="t-pub" type="button">Published <span id="n-pub"></span></button></div>
 <div id="inbox"></div>
 <div id="pubs" hidden></div>
-<div class="bar" id="bar"><button type="button" id="send">Send decisions</button><span class="muted" id="count">Nothing chosen yet.</span><span class="muted" id="status"></span></div>
+<div class="bar" id="bar"><button type="button" id="send">Send decisions</button><span id="status" style="font-weight:700;color:#ff4fa3"></span><span class="muted" id="count">Nothing chosen yet.</span></div>
 <pre id="out" hidden></pre>
 </main>
 <script>
 (function(){
 var CATS={now:"Now",cleanup:"Cleanup",history:"History",workers:"Workers",research:"Research"};
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var cards={};
 function J(u){return fetch(u+"?"+Date.now()).then(function(r){if(!r.ok)throw new Error(u+" "+r.status);return r.json()})}
 var cands=[],stories=[],dec={publish:{},dismiss:{},unpublish:{}};
 function age(d){if(!d)return"";var n=Math.floor((Date.now()-new Date(d+"T12:00:00"))/864e5);return n<=0?"today":n+"d old"}
@@ -49,7 +50,7 @@ function count(){var p=Object.keys(dec.publish).length,d=Object.keys(dec.dismiss
 function inbox(){var box=document.getElementById("inbox");box.innerHTML="";
  document.getElementById("n-in").textContent="("+cands.length+")";
  if(!cands.length){box.innerHTML='<p class="muted">Inbox is empty. The next check runs on schedule.</p>';return}
- cands.forEach(function(it){var c=document.createElement("div");c.className="card";
+ cands.forEach(function(it){var c=document.createElement("div");c.className="card";cards[it.id]=c;
   c.innerHTML='<div class="muted">'+esc(it.feed)+(it.date?" · "+esc(it.date)+" · "+age(it.date):"")+'</div><h2><a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></h2><div class="snip">'+esc(it.snippet)+'</div>'
   +'<div class="pick"><label><input type="radio" name="r'+it.id+'" value="publish"> Publish</label><label><input type="radio" name="r'+it.id+'" value="dismiss"> Dismiss</label><label><input type="radio" name="r'+it.id+'" value="" checked> Later</label>'
   +'<select aria-label="Category">'+Object.keys(CATS).map(function(k){return'<option value="'+k+'">'+CATS[k]+'</option>'}).join("")+'</select><label><input type="checkbox" class="big"> Lead story</label></div>'
@@ -70,7 +71,11 @@ document.getElementById("t-in").onclick=function(){tab("in")};document.getElemen
 document.getElementById("send").onclick=function(){
  var out={by:"",publish:[],dismiss:Object.keys(dec.dismiss),unpublish:Object.keys(dec.unpublish)};
  Object.keys(dec.publish).forEach(function(k){var p=dec.publish[k];if(!p.blurb.trim()){p.bad=1}out.publish.push(p)});
- if(out.publish.some(function(p){return p.bad})){document.getElementById("status").textContent="Every story to publish needs a summary in our own words.";return}
+ var badp=out.publish.filter(function(p){return p.bad});
+ if(badp.length){document.getElementById("status").textContent=badp.length+" to publish still need"+(badp.length==1?"s":"")+" a summary in our own words. Scroll up.";
+  Object.keys(cards).forEach(function(k){var t=cards[k].querySelector("textarea");if(t)t.style.outline=""});
+  badp.forEach(function(p){var t=cards[p.id].querySelector("textarea");t.style.outline="2px solid #ff4fa3"});
+  cards[badp[0].id].scrollIntoView({block:"center",behavior:"smooth"});cards[badp[0].id].querySelector("textarea").focus({preventScroll:true});return}
  if(!out.publish.length&&!out.dismiss.length&&!out.unpublish.length){document.getElementById("status").textContent="Choose something first.";return}
  var st=document.getElementById("status");st.textContent="Sending…";
  fetch("/api/decisions",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(out)}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(r){st.textContent="Done: "+(r.log||[]).join("; ");setTimeout(function(){location.reload()},1500)})
