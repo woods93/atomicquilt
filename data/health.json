@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-24 20:59 UTC",
+ "updated": "2026-12-24 21:00 UTC",
  "feeds": {
   "federal-register": {
    "ok": true,
    "fetched": 4,
    "kept": 0,
-   "at": "2026-12-24 20:59 UTC"
+   "at": "2026-12-24 21:00 UTC"
   },
   "kentucky-lantern": {
    "ok": true,
    "fetched": 100,
    "kept": 0,
-   "at": "2026-12-24 20:59 UTC"
+   "at": "2026-12-24 21:00 UTC"
   },
   "wkms": {
    "ok": true,
    "fetched": 10,
    "kept": 0,
-   "at": "2026-12-24 20:59 UTC"
+   "at": "2026-12-24 21:00 UTC"
   },
   "paducah-sun": {
    "ok": true,
    "fetched": 100,
-   "kept": 100,
-   "at": "2026-12-24 20:59 UTC"
+   "kept": 0,
+   "at": "2026-12-24 21:00 UTC"
   }
  }
 }
