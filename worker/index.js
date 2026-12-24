@@ -1,4 +1,5 @@
-// Atomic Quilt curation Worker. Route: atomicquilt.com/api/*  (behind Cloudflare Access)
+// Atomic Quilt curation Worker. Custom domain: admin.atomicquilt.com (whole host behind Cloudflare Access).
+// /api/* is handled here; everything else is the public site's admin page and data files, fetched from atomicquilt.com.
 // Secrets/vars to set in the Worker settings:
 //   GITHUB_TOKEN  (secret)  fine-grained token, repo woods93/atomicquilt, Contents: read and write
 //   TEAM_DOMAIN   (var)     e.g. yourteam.cloudflareaccess.com
@@ -83,6 +84,12 @@ export default {
         "data/candidates.json": JSON.stringify(cands, null, 1), "data/stories.json": JSON.stringify(stories, null, 1),
         "data/dismissed.json": JSON.stringify(dism, null, 1) }, `Curation by ${me.name}: ${log.join("; ").slice(0, 200)}`, me.name);
       return J({ ok: true, log });
+    }
+    if (req.method === "GET" && !u.pathname.startsWith("/api/")) {
+      const path = u.pathname === "/" ? "/admin.html" : u.pathname;
+      if (path !== "/admin.html" && !/^\/(data|fonts|img)\//.test(path)) return J({ error: "not found" }, 404);
+      const r = await fetch("https://atomicquilt.com" + path + "?v=" + Date.now(), { cf: { cacheTtl: 0 } });
+      return new Response(r.body, { status: r.status, headers: { "Content-Type": r.headers.get("Content-Type") || "text/plain", "Cache-Control": "no-store" } });
     }
     return J({ error: "not found" }, 404);
   }
