@@ -72,6 +72,33 @@
    "label": "Google News",
    "filter": "none",
    "on": true
+  },
+  {
+   "id": "doe-pppo",
+   "name": "DOE Portsmouth/Paducah Project Office",
+   "type": "rss",
+   "url": "https://www.energy.gov/rss/pppo/948006",
+   "label": "energy.gov",
+   "filter": "loose",
+   "on": true
+  },
+  {
+   "id": "ans-newswire",
+   "name": "ANS Nuclear Newswire",
+   "type": "rss",
+   "url": "https://www.ans.org/news/feed/",
+   "label": "ans.org",
+   "filter": "strict",
+   "on": true
+  },
+  {
+   "id": "nucnet",
+   "name": "NucNet",
+   "type": "rss",
+   "url": "https://www.nucnet.org/feed.rss",
+   "label": "nucnet.org",
+   "filter": "strict",
+   "on": true
   }
  ]
 }
