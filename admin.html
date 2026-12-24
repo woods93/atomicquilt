@@ -86,8 +86,8 @@ document.getElementById("send").onclick=function(){
  var st=document.getElementById("status");st.textContent="Sending…";
  fetch("/api/decisions",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(out)}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(r){st.textContent="Done: "+(r.log||[]).join("; ");setTimeout(function(){location.reload()},1500)})
  .catch(function(){st.textContent="The publishing service is not connected yet. Copy this and send it to Hermes:";var o=document.getElementById("out");o.hidden=false;o.textContent=JSON.stringify(out,null,1)})};
-Promise.all([J("data/candidates.json"),J("data/stories.json"),J("data/health.json").catch(function(){return null}),J("data/sources.json").catch(function(){return null})]).then(function(a){
- cands=(a[0].items||[]).filter(function(x){return x.id});stories=a[1].items||[];
+Promise.all([J("data/candidates.json"),J("data/stories.json"),J("data/health.json").catch(function(){return null}),J("data/sources.json").catch(function(){return null}),J("data/drafts.json").catch(function(){return {}})]).then(function(a){
+ var dr=a[4]||{};cands=(a[0].items||[]).filter(function(x){return x.id});cands.forEach(function(x){if(dr[x.id])x.draft=dr[x.id]});stories=a[1].items||[];
  document.getElementById("meta").textContent="Last check: "+a[0].updated;
  var h=a[2],s=a[3];if(h&&s){document.getElementById("health").innerHTML=s.sources.map(function(x){var f=h.feeds[x.id];return f?'<span class="pill '+(f.ok?"ok":"bad")+'">'+esc(x.name)+(f.ok?" · "+f.fetched+" read, "+f.kept+" kept":" · failed")+'</span>':'<span class="pill">'+esc(x.name)+' · not yet checked</span>'}).join(" ")}
  inbox();pubs()}).catch(function(e){document.getElementById("meta").textContent="Could not load data: "+e});

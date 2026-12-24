@@ -1,0 +1,406 @@
+{
+ "4385865ddb": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "306dfd006a": {
+  "action": "dismiss",
+  "reason": "Same article as the direct DOE link, which is the better source."
+ },
+ "2a71a9de05": {
+  "action": "dismiss",
+  "reason": "A generic DOE page, not a story."
+ },
+ "77d6cec55c": {
+  "action": "publish",
+  "cat": "research",
+  "blurb": "Researchers at Murray State are studying how nearby residents view development around the former Paducah Gaseous Diffusion Plant.",
+  "basis": "headline"
+ },
+ "66d221702f": {
+  "action": "dismiss",
+  "reason": "Already covered by s022 (WKMS, Dec 16)."
+ },
+ "30fe7e9278": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "6a88ce0170": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "f3c5c291c9": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "cc463ce6e5": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "6e501a4a5e": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "d964448bb9": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "8b49fbfbfc": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "57ae0820bf": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "cf28444d7b": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "8ee56bd642": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "4b9ff70914": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "b20bb0f81e": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "ebe46f7638": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "2e5be41682": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "db2c541538": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "a71c2c5113": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "fb185c4187": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "86c3af3efd": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "The Courier-Journal reports that the cost of the General Matter uranium enrichment project in Kentucky has grown to $1.7 billion.",
+  "basis": "headline"
+ },
+ "b9c6399a5a": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "fa661804ec": {
+  "action": "dismiss",
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+ },
+ "87a2f09eff": {
+  "action": "dismiss",
+  "reason": "Duplicate of the Courier-Journal $1.7 billion item."
+ },
+ "f8a356caaa": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "The CEO of Global Laser Enrichment talks with WPSD about the future of its $1.76 billion Paducah project now that it holds its NRC license.",
+  "basis": "headline"
+ },
+ "142b1d103f": {
+  "action": "dismiss",
+  "reason": "The NRC license for GLE is already covered (s017, s019)."
+ },
+ "c01d6750ed": {
+  "action": "dismiss",
+  "reason": "The NRC license for GLE is already covered (s017, s019)."
+ },
+ "278d9d42f8": {
+  "action": "dismiss",
+  "reason": "The NRC license for GLE is already covered (s017, s019)."
+ },
+ "65a2ba0b81": {
+  "action": "dismiss",
+  "reason": "The NRC license for GLE is already covered (s017, s019)."
+ },
+ "b2b6dce72f": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "Cameco has agreed to buy all of the output from what is billed as America's first laser enrichment plant.",
+  "basis": "headline"
+ },
+ "b0997b710f": {
+  "action": "dismiss",
+  "reason": "The NRC license for GLE is already covered (s017, s019)."
+ },
+ "c3222df3e4": {
+  "action": "dismiss",
+  "reason": "The NRC license for GLE is already covered (s017, s019)."
+ },
+ "80867f16be": {
+  "action": "dismiss",
+  "reason": "Already covered by s020."
+ },
+ "560f5fcf0c": {
+  "action": "publish",
+  "cat": "cleanup",
+  "blurb": "The Department of Energy's cleanup at the Paducah site is making headway, clearing the way for General Matter's planned $1.5 billion uranium enrichment plant.",
+  "basis": "headline"
+ },
+ "fdc5916be7": {
+  "action": "dismiss",
+  "reason": "Investor commentary, not about Paducah itself."
+ },
+ "8a44cdf009": {
+  "action": "dismiss",
+  "reason": "Duplicate of the NRC accepts General Matter application item."
+ },
+ "77293ee7a1": {
+  "action": "dismiss",
+  "reason": "Podcast version of the Scott Nolan item."
+ },
+ "1dea6f2cba": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "Business Insider profiles General Matter's Scott Nolan and makes the case that America's nuclear revival runs through a fuel plant in Paducah.",
+  "basis": "headline"
+ },
+ "f5748f88d9": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "The Energy Secretary promoted the energy projects planned for Paducah, according to WPSD.",
+  "basis": "headline"
+ },
+ "b70aec4d1d": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "The Nuclear Regulatory Commission has accepted General Matter's first license application, which starts the formal review.",
+  "basis": "headline"
+ },
+ "cdaee3a1d4": {
+  "action": "dismiss",
+  "reason": "Duplicate of the NRC accepts General Matter application item."
+ },
+ "70f8715ec2": {
+  "action": "dismiss",
+  "reason": "Duplicate of the NRC accepts General Matter application item."
+ },
+ "b1647def98": {
+  "action": "dismiss",
+  "reason": "The NRC license for GLE is already covered (s017, s019)."
+ },
+ "fb8ec6b507": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "Global Laser Enrichment and Silex announced the final environmental impact statement for the Paducah enrichment facility.",
+  "basis": "headline"
+ },
+ "bc0680b6db": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "At a community open house, General Matter gave project updates and answered residents' safety concerns.",
+  "basis": "headline"
+ },
+ "7dfbc2718d": {
+  "action": "dismiss",
+  "reason": "Duplicate of the General Matter license application item."
+ },
+ "b278f78e93": {
+  "action": "dismiss",
+  "reason": "Open house coverage; the October open house item stands in for these."
+ },
+ "d21b0baa91": {
+  "action": "dismiss",
+  "reason": "Duplicate of the General Matter license application item."
+ },
+ "a635b0d005": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "1dbcf68d32": {
+  "action": "dismiss",
+  "reason": "Duplicate of the General Matter license application item."
+ },
+ "a92eb3dbd7": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "General Matter has submitted its license application for the Paducah enrichment plant, a roughly $1.5 billion uranium project.",
+  "basis": "headline"
+ },
+ "41cd293531": {
+  "action": "dismiss",
+  "reason": "Duplicate of the General Matter license application item."
+ },
+ "cef554c42d": {
+  "action": "dismiss",
+  "reason": "Duplicate of the General Matter license application item."
+ },
+ "355f409586": {
+  "action": "dismiss",
+  "reason": "Duplicate of the General Matter license application item."
+ },
+ "65327201ff": {
+  "action": "dismiss",
+  "reason": "Duplicate of the General Matter license application item."
+ },
+ "8f814b9586": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "d45f0f06b7": {
+  "action": "dismiss",
+  "reason": "Duplicate of the Cameco purchase item."
+ },
+ "825787281c": {
+  "action": "dismiss",
+  "reason": "Duplicate of the Cameco purchase item."
+ },
+ "e572a5bf16": {
+  "action": "publish",
+  "cat": "cleanup",
+  "blurb": "Officials explained why soil is being removed from the Department of Energy's Paducah site.",
+  "basis": "headline"
+ },
+ "30c83504b4": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "6cd33a3534": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "0bee78bd82": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "9d0c8547c6": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "3bd13db328": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "308ed9c4ac": {
+  "action": "dismiss",
+  "reason": "Duplicate of the Beshear celebration item."
+ },
+ "2bc6b581dc": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "Gov. Beshear and Jake Paul joined local leaders in Paducah to celebrate the $1.5 billion nuclear facility.",
+  "basis": "headline"
+ },
+ "8c107ae1c0": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "A Kentucky environmental group has appealed in its effort to halt the licensing process for Global Laser Enrichment.",
+  "basis": "headline"
+ },
+ "07e8054f01": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "afe88a29b6": {
+  "action": "dismiss",
+  "reason": "Duplicate of the Paducah data center item (and s022)."
+ },
+ "8dc2ced079": {
+  "action": "dismiss",
+  "reason": "Duplicate of the Paducah data center item (and s022)."
+ },
+ "ef1f7a5fd6": {
+  "action": "dismiss",
+  "reason": "Duplicate of the Paducah data center item (and s022)."
+ },
+ "e12671ab87": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "A $100 billion data center and a gas-fired power plant are planned around the DOE's Paducah site, WKMS reports.",
+  "basis": "headline"
+ },
+ "f5e3dc6353": {
+  "action": "publish",
+  "cat": "research",
+  "blurb": "MIT Technology Review explains how lasers could help produce fuel for nuclear reactors.",
+  "basis": "headline"
+ },
+ "834ad5932f": {
+  "action": "dismiss",
+  "reason": "Off topic or national: not about the Paducah site."
+ },
+ "e2d6f1c731": {
+  "action": "dismiss",
+  "reason": "Open house coverage; the October open house item stands in for these."
+ },
+ "324dd0826c": {
+  "action": "dismiss",
+  "reason": "Open house coverage; the October open house item stands in for these."
+ },
+ "4d6f665484": {
+  "action": "dismiss",
+  "reason": "Open house coverage; the October open house item stands in for these."
+ },
+ "b2226d7bc4": {
+  "action": "dismiss",
+  "reason": "Open house coverage; the October open house item stands in for these."
+ },
+ "7ee0e433b2": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "DOE says significant cleanup progress at the Portsmouth and Paducah sites has opened the way for billions of dollars in new investment, as part of rebuilding America's energy future.",
+  "basis": "article"
+ },
+ "7cbcd5700c": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "DOE says the future of the Paducah Site is clear: finish the environmental cleanup to make way for a nuclear renaissance.",
+  "basis": "article"
+ },
+ "95f5b3f6bb": {
+  "action": "publish",
+  "cat": "cleanup",
+  "blurb": "DOE reports that upgrades to the Paducah plant that converts depleted uranium hexafluoride are improving how well it performs.",
+  "basis": "headline"
+ },
+ "4daf9df5fb": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "DOE describes Paducah as rebuilding America's energy future.",
+  "basis": "headline"
+ },
+ "a70a631624": {
+  "action": "publish",
+  "cat": "workers",
+  "blurb": "The Portsmouth and Paducah sites have started a student program with a wider regional reach.",
+  "basis": "headline"
+ },
+ "75b8b456a7": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "The last stop of DOE's Powering America roadshow put the Paducah hub in the spotlight.",
+  "basis": "headline"
+ },
+ "e33c4543e2": {
+  "action": "dismiss",
+  "reason": "Contractor fee awards across the whole DOE complex, not about Paducah in particular."
+ },
+ "263e132dc8": {
+  "action": "dismiss",
+  "reason": "About the Portsmouth site, not Paducah."
+ },
+ "a771f03ae6": {
+  "action": "dismiss",
+  "reason": "About the Portsmouth site, not Paducah."
+ },
+ "91b3fc4012": {
+  "action": "dismiss",
+  "reason": "About the Portsmouth site, not Paducah."
+ }
+}
