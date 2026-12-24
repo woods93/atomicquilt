@@ -59,7 +59,13 @@ function inbox(){var box=document.getElementById("inbox");box.innerHTML="";
   function upd(){var v=c.querySelector("input[type=radio]:checked").value;delete dec.publish[it.id];delete dec.dismiss[it.id];more.hidden=v!=="publish";
    if(v==="publish")dec.publish[it.id]={id:it.id,cat:sel.value,blurb:ta.value,title:ttl.value===it.title?undefined:ttl.value,big:big.checked?1:0};
    if(v==="dismiss")dec.dismiss[it.id]=1;count()}
-  c.addEventListener("change",upd);c.addEventListener("input",upd);box.appendChild(c)})}
+  c.addEventListener("change",upd);c.addEventListener("input",upd);
+  if(it.draft){var dr=it.draft,note=document.createElement("div");note.className="muted";note.style.cssText="margin:6px 0;color:#ff9ccc";
+   if(dr.action==="publish"){c.querySelector("input[value=publish]").checked=true;if(dr.cat)sel.value=dr.cat;ta.value=dr.blurb||"";
+    note.textContent="Draft by Hermes ("+(dr.basis==="article"?"from the article":"from the headline only: check before publishing")+"). Edit anything, or change the choice.";}
+   else if(dr.action==="dismiss"){c.querySelector("input[value=dismiss]").checked=true;note.textContent="Suggested dismiss: "+(dr.reason||"")}
+   c.querySelector(".pick").before(note);upd()}
+  box.appendChild(c)})}
 function pubs(){var box=document.getElementById("pubs");box.innerHTML="";document.getElementById("n-pub").textContent="("+stories.length+")";
  stories.forEach(function(s){var c=document.createElement("div");c.className="card";
   c.innerHTML='<div class="muted"><span class="pill">'+esc(CATS[s.cat]||s.cat)+'</span>'+esc(s.date||"")+' · <span class="'+((Date.now()-new Date((s.date||"2000-01-01")+"T12:00:00"))/864e5>60?"old":"")+'">'+age(s.date)+'</span>'+(s.published_by?" · by "+esc(s.published_by):"")+'</div><h2><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a></h2>'
