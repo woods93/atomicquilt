@@ -109,9 +109,11 @@ def main():
             for title, link, desc, date in items(data):
                 total += 1
                 if not title or not link or link in seen or SKIP_TITLE.search(title): continue
+                if "news.google.com" in url: desc = ""   # Google's description only repeats the title and outlet
                 text = f"{title} {desc}"
                 # loose: anything atomic OR plainly local. strict: atomic AND Kentucky. none: everything.
                 if filt == "loose" and not (ATOMIC.search(text) or LOCAL.search(text)): continue
+                if filt == "atomic" and not ATOMIC.search(text): continue
                 if filt == "strict" and not (ATOMIC.search(text) and PADUCAH_OR_KY.search(text)): continue
                 out.append({"id": hashlib.sha1(link.encode()).hexdigest()[:10], "title": title, "url": link, "src": label,
                             "date": date, "snippet": desc[:240], "feed": name}); n += 1

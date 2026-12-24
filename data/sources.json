@@ -34,7 +34,7 @@
    "type": "rss",
    "url": "https://news.google.com/rss/search?q=site:paducahsun.com&hl=en-US&gl=US&ceid=US:en",
    "label": "paducahsun.com",
-   "filter": "loose",
+   "filter": "atomic",
    "on": true
   }
  ]
