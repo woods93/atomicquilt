@@ -1,17 +1,38 @@
 {
- "updated": "2026-12-24 21:02 UTC",
+ "updated": "2026-12-24 21:20 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
   "Federal Register: 0 candidate(s) of 4 in feed",
   "Kentucky Lantern: 0 candidate(s) of 100 in feed",
   "WKMS: 0 candidate(s) of 10 in feed",
-  "Paducah Sun (via Google News): FAILED (HTTPError: HTTP Error 429: Too Many Requests)",
+  "Paducah Sun (via Google News): 0 candidate(s) of 100 in feed",
   "NPR Top Stories: 0 candidate(s) of 10 in feed",
   "CNBC Top News: 0 candidate(s) of 30 in feed",
   "CNBC Energy: 3 candidate(s) of 30 in feed",
-  "Google News: General Matter, GLE, Paducah plant: 100 candidate(s) of 100 in feed"
+  "Google News: General Matter, GLE, Paducah plant: 100 candidate(s) of 100 in feed",
+  "DOE Portsmouth/Paducah Project Office: 10 candidate(s) of 10 in feed",
+  "ANS Nuclear Newswire: 0 candidate(s) of 50 in feed",
+  "NucNet: 0 candidate(s) of 15 in feed"
  ],
  "items": [
+  {
+   "id": "7ee0e433b2",
+   "title": "PPPO Turns Cleanup Into U.S. Energy, Innovation Opportunities in 2026",
+   "url": "https://www.energy.gov/nrr/articles/pppo-turns-cleanup-us-energy-innovation-opportunities-2026",
+   "src": "energy.gov",
+   "date": "2026-12-22",
+   "snippet": "Significant cleanup progress on the former gaseous diffusion plants at the Portsmouth and Paducah sites led to opportunities for billions of dollars in new investments, advancing efforts to rebuild America’s energy future in 2026.",
+   "feed": "DOE Portsmouth/Paducah Project Office"
+  },
+  {
+   "id": "e33c4543e2",
+   "title": "NRR Awards Fees for Contractors’ Performance Across DOE Complex",
+   "url": "https://www.energy.gov/nrr/articles/nrr-awards-fees-contractors-performance-across-doe-complex",
+   "src": "energy.gov",
+   "date": "2026-12-22",
+   "snippet": "Office of Nuclear Restoration and Revitalization recently awarded performance-based fee payments to 16 of its contractors at sites across the DOE complex",
+   "feed": "DOE Portsmouth/Paducah Project Office"
+  },
   {
    "id": "4385865ddb",
    "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
@@ -19,11 +40,7 @@
    "src": "cnbc.com",
    "date": "2026-12-19",
    "snippet": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-   "feed": "CNBC Energy",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "CNBC Energy"
   },
   {
    "id": "306dfd006a",
@@ -32,13 +49,7 @@
    "src": "Google News",
    "date": "2026-12-19",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "The Department of Energy says Paducah is gaining momentum in efforts to bring new industry to the former plant site.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "2a71a9de05",
@@ -47,11 +58,7 @@
    "src": "Google News",
    "date": "2026-12-17",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "A generic DOE page, not a story."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "77d6cec55c",
@@ -60,13 +67,7 @@
    "src": "Google News",
    "date": "2026-12-17",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "research",
-    "blurb": "Researchers at Murray State are studying how nearby residents view development around the former Paducah Gaseous Diffusion Plant.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "66d221702f",
@@ -75,11 +76,7 @@
    "src": "Google News",
    "date": "2026-12-16",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Already covered by s022 (WKMS, Dec 16)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "30fe7e9278",
@@ -88,11 +85,7 @@
    "src": "Google News",
    "date": "2026-12-15",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "6a88ce0170",
@@ -101,11 +94,16 @@
    "src": "Google News",
    "date": "2026-12-15",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "7cbcd5700c",
+   "title": "Paducah Gains Momentum in Reindustrialization Efforts",
+   "url": "https://www.energy.gov/em/articles/paducah-gains-momentum-reindustrialization-efforts",
+   "src": "energy.gov",
+   "date": "2026-12-15",
+   "snippet": "The future of the U.S. Department of Energy’s Paducah Site is clear: complete environmental remediation to make way for the nuclear renaissance.",
+   "feed": "DOE Portsmouth/Paducah Project Office"
   },
   {
    "id": "f3c5c291c9",
@@ -114,11 +112,7 @@
    "src": "cnbc.com",
    "date": "2026-12-14",
    "snippet": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
-   "feed": "CNBC Energy",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "CNBC Energy"
   },
   {
    "id": "cc463ce6e5",
@@ -127,11 +121,7 @@
    "src": "cnbc.com",
    "date": "2026-12-13",
    "snippet": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
-   "feed": "CNBC Energy",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "CNBC Energy"
   },
   {
    "id": "6e501a4a5e",
@@ -140,11 +130,7 @@
    "src": "Google News",
    "date": "2026-12-13",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "d964448bb9",
@@ -153,11 +139,7 @@
    "src": "Google News",
    "date": "2026-12-12",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "8b49fbfbfc",
@@ -166,11 +148,7 @@
    "src": "Google News",
    "date": "2026-12-11",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "57ae0820bf",
@@ -179,11 +157,7 @@
    "src": "Google News",
    "date": "2026-12-11",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "cf28444d7b",
@@ -192,11 +166,7 @@
    "src": "Google News",
    "date": "2026-12-11",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "8ee56bd642",
@@ -205,11 +175,7 @@
    "src": "Google News",
    "date": "2026-12-11",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "4b9ff70914",
@@ -218,11 +184,7 @@
    "src": "Google News",
    "date": "2026-12-11",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "b20bb0f81e",
@@ -231,11 +193,7 @@
    "src": "Google News",
    "date": "2026-12-11",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "ebe46f7638",
@@ -244,11 +202,7 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "2e5be41682",
@@ -257,11 +211,7 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "db2c541538",
@@ -270,11 +220,7 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "a71c2c5113",
@@ -283,11 +229,7 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "fb185c4187",
@@ -296,11 +238,7 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "86c3af3efd",
@@ -309,13 +247,7 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "The Courier-Journal reports that the cost of the General Matter uranium enrichment project in Kentucky has grown to $1.7 billion.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "b9c6399a5a",
@@ -324,11 +256,7 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "fa661804ec",
@@ -337,11 +265,7 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "87a2f09eff",
@@ -350,11 +274,16 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the Courier-Journal $1.7 billion item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "263e132dc8",
+   "title": "Water Treatment System Makes Way for Portsmouth Disposal Facility Expansion",
+   "url": "https://www.energy.gov/em/articles/water-treatment-system-makes-way-portsmouth-disposal-facility-expansion",
+   "src": "energy.gov",
+   "date": "2026-12-08",
+   "snippet": "Regulators have given the U.S. Department of Energy’s Portsmouth Site the green light to begin final testing for a new system that expands treatment of impacted water from the On-Site Waste Disposal Facility to keep pace with its growth fue",
+   "feed": "DOE Portsmouth/Paducah Project Office"
   },
   {
    "id": "f8a356caaa",
@@ -363,13 +292,7 @@
    "src": "Google News",
    "date": "2026-12-04",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "The CEO of Global Laser Enrichment talks with WPSD about the future of its $1.76 billion Paducah project now that it holds its NRC license.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "142b1d103f",
@@ -378,11 +301,7 @@
    "src": "Google News",
    "date": "2026-12-04",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "The NRC license for GLE is already covered (s017, s019)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "c01d6750ed",
@@ -391,11 +310,7 @@
    "src": "Google News",
    "date": "2026-12-03",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "The NRC license for GLE is already covered (s017, s019)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "278d9d42f8",
@@ -404,11 +319,7 @@
    "src": "Google News",
    "date": "2026-12-01",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "The NRC license for GLE is already covered (s017, s019)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "65a2ba0b81",
@@ -417,11 +328,7 @@
    "src": "Google News",
    "date": "2026-12-01",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "The NRC license for GLE is already covered (s017, s019)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "b2b6dce72f",
@@ -430,13 +337,7 @@
    "src": "Google News",
    "date": "2026-12-01",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "Cameco has agreed to buy all of the output from what is billed as America's first laser enrichment plant.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "b0997b710f",
@@ -445,11 +346,7 @@
    "src": "Google News",
    "date": "2026-11-30",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "The NRC license for GLE is already covered (s017, s019)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "c3222df3e4",
@@ -458,11 +355,7 @@
    "src": "Google News",
    "date": "2026-11-30",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "The NRC license for GLE is already covered (s017, s019)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "80867f16be",
@@ -471,11 +364,7 @@
    "src": "Google News",
    "date": "2026-11-25",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Already covered by s020."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "560f5fcf0c",
@@ -484,13 +373,61 @@
    "src": "Google News",
    "date": "2026-11-24",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "cleanup",
-    "blurb": "The Department of Energy's cleanup at the Paducah site is making headway, clearing the way for General Matter's planned $1.5 billion uranium enrichment plant.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "95f5b3f6bb",
+   "title": "Upgrading Paducah DUF6 Conversion Facility Elevates Performance",
+   "url": "https://www.energy.gov/em/articles/upgrading-paducah-duf6-conversion-facility-elevates-performance",
+   "src": "energy.gov",
+   "date": "2026-11-24",
+   "snippet": "Crews modernizing the Paducah Depleted Uranium Hexafluoride Conversion Facility replaced aging vacuum pumps with a new system that removes residual material from cylinders during the final stages of processing more reliably and efficiently,",
+   "feed": "DOE Portsmouth/Paducah Project Office"
+  },
+  {
+   "id": "4daf9df5fb",
+   "title": "Paducah is Rebuilding America’s Energy Future",
+   "url": "https://www.energy.gov/em/articles/paducah-rebuilding-americas-energy-future",
+   "src": "energy.gov",
+   "date": "2026-11-24",
+   "snippet": "Assistant Secretary Tim Walsh visited DOE’s Paducah site to see how cleanup is making room for new investment, restoring domestic nuclear fuel production, creating jobs, and strengthening America’s energy future.",
+   "feed": "DOE Portsmouth/Paducah Project Office"
+  },
+  {
+   "id": "a70a631624",
+   "title": "Portsmouth, Paducah Kick Off Student Program With Expanded Regional Reach",
+   "url": "https://www.energy.gov/em/articles/portsmouth-paducah-kick-student-program-expanded-regional-reach",
+   "src": "energy.gov",
+   "date": "2026-11-17",
+   "snippet": "The U.S. Department of Energy’s Portsmouth Paducah Project Office kicked off an undertaking that calls on students to summarize complex scientific findings from the cleanup in plain language for the public, marking a milestone year for regi",
+   "feed": "DOE Portsmouth/Paducah Project Office"
+  },
+  {
+   "id": "75b8b456a7",
+   "title": "Final Leg of Powering America Roadshow Spotlights Paducah Hub",
+   "url": "https://www.energy.gov/em/articles/final-leg-powering-america-roadshow-spotlights-paducah-hub",
+   "src": "energy.gov",
+   "date": "2026-11-10",
+   "snippet": "Assistant Secretary for Environmental Management Tim Walsh and other EM leaders concluded a multisite tour highlighting recent accomplishments across the U.S. Department of Energy complex with a stop at the Paducah Site.",
+   "feed": "DOE Portsmouth/Paducah Project Office"
+  },
+  {
+   "id": "a771f03ae6",
+   "title": "EnergyCast: Portsmouth Enters New Era With Nation’s Largest Energy, SI Center",
+   "url": "https://www.energy.gov/em/articles/energycast-portsmouth-enters-new-era-nations-largest-energy-si-center",
+   "src": "energy.gov",
+   "date": "2026-11-10",
+   "snippet": "Excitement grows in southern Ohio as residents prepare for the nation’s largest energy generation project and super intelligence center bolstered by $37 billion in investments at the new American Energy Hub at the U.S. Department of Energy’",
+   "feed": "DOE Portsmouth/Paducah Project Office"
+  },
+  {
+   "id": "91b3fc4012",
+   "title": "Portsmouth Site Hosts Largest Student Group Ever for STEM Event",
+   "url": "https://www.energy.gov/em/articles/portsmouth-site-hosts-largest-student-group-ever-stem-event",
+   "src": "energy.gov",
+   "date": "2026-11-10",
+   "snippet": "More than 1,500 students from 34 schools in five counties descended upon the former Portsmouth Gaseous Diffusion Plant to take part in the 15th annual U.S. Department of Energy’s Science Alliance — a record participation for the event.",
+   "feed": "DOE Portsmouth/Paducah Project Office"
   },
   {
    "id": "fdc5916be7",
@@ -499,11 +436,7 @@
    "src": "Google News",
    "date": "2026-11-09",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Investor commentary, not about Paducah itself."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "8a44cdf009",
@@ -512,11 +445,7 @@
    "src": "Google News",
    "date": "2026-11-06",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the NRC accepts General Matter application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "77293ee7a1",
@@ -525,11 +454,7 @@
    "src": "Google News",
    "date": "2026-11-03",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Podcast version of the Scott Nolan item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "1dea6f2cba",
@@ -538,13 +463,7 @@
    "src": "Google News",
    "date": "2026-11-03",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "Business Insider profiles General Matter's Scott Nolan and makes the case that America's nuclear revival runs through a fuel plant in Paducah.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "f5748f88d9",
@@ -553,13 +472,7 @@
    "src": "Google News",
    "date": "2026-10-30",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "The Energy Secretary promoted the energy projects planned for Paducah, according to WPSD.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "b70aec4d1d",
@@ -568,13 +481,7 @@
    "src": "Google News",
    "date": "2026-10-29",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "The Nuclear Regulatory Commission has accepted General Matter's first license application, which starts the formal review.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "cdaee3a1d4",
@@ -583,11 +490,7 @@
    "src": "Google News",
    "date": "2026-10-29",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the NRC accepts General Matter application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "70f8715ec2",
@@ -596,11 +499,7 @@
    "src": "Google News",
    "date": "2026-10-29",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the NRC accepts General Matter application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "b1647def98",
@@ -609,11 +508,7 @@
    "src": "Google News",
    "date": "2026-10-28",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "The NRC license for GLE is already covered (s017, s019)."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "fb8ec6b507",
@@ -622,13 +517,7 @@
    "src": "Google News",
    "date": "2026-10-27",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "Global Laser Enrichment and Silex announced the final environmental impact statement for the Paducah enrichment facility.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "bc0680b6db",
@@ -637,13 +526,7 @@
    "src": "Google News",
    "date": "2026-10-22",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "At a community open house, General Matter gave project updates and answered residents' safety concerns.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "7dfbc2718d",
@@ -652,11 +535,7 @@
    "src": "Google News",
    "date": "2026-10-06",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the General Matter license application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "b278f78e93",
@@ -665,11 +544,7 @@
    "src": "Google News",
    "date": "2026-10-05",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Open house coverage; the October open house item stands in for these."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "d21b0baa91",
@@ -678,11 +553,7 @@
    "src": "Google News",
    "date": "2026-10-02",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the General Matter license application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "a635b0d005",
@@ -691,11 +562,7 @@
    "src": "Google News",
    "date": "2026-10-02",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "1dbcf68d32",
@@ -704,11 +571,7 @@
    "src": "Google News",
    "date": "2026-09-30",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the General Matter license application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "a92eb3dbd7",
@@ -717,13 +580,7 @@
    "src": "Google News",
    "date": "2026-09-29",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "General Matter has submitted its license application for the Paducah enrichment plant, a roughly $1.5 billion uranium project.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "41cd293531",
@@ -732,11 +589,7 @@
    "src": "Google News",
    "date": "2026-09-29",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the General Matter license application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "cef554c42d",
@@ -745,11 +598,7 @@
    "src": "Google News",
    "date": "2026-09-29",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the General Matter license application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "355f409586",
@@ -758,11 +607,7 @@
    "src": "Google News",
    "date": "2026-09-28",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the General Matter license application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "65327201ff",
@@ -771,11 +616,7 @@
    "src": "Google News",
    "date": "2026-09-28",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the General Matter license application item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "8f814b9586",
@@ -784,11 +625,7 @@
    "src": "Google News",
    "date": "2026-09-27",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "d45f0f06b7",
@@ -797,11 +634,7 @@
    "src": "Google News",
    "date": "2026-09-22",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the Cameco purchase item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "825787281c",
@@ -810,11 +643,7 @@
    "src": "Google News",
    "date": "2026-09-18",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the Cameco purchase item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "e572a5bf16",
@@ -823,13 +652,7 @@
    "src": "Google News",
    "date": "2026-09-02",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "cleanup",
-    "blurb": "Officials explained why soil is being removed from the Department of Energy's Paducah site.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "30c83504b4",
@@ -838,11 +661,7 @@
    "src": "Google News",
    "date": "2026-08-28",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "6cd33a3534",
@@ -851,11 +670,7 @@
    "src": "Google News",
    "date": "2026-08-27",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "0bee78bd82",
@@ -864,11 +679,7 @@
    "src": "Google News",
    "date": "2026-08-21",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "9d0c8547c6",
@@ -877,11 +688,7 @@
    "src": "Google News",
    "date": "2026-08-14",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "3bd13db328",
@@ -890,11 +697,7 @@
    "src": "Google News",
    "date": "2026-08-12",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "308ed9c4ac",
@@ -903,11 +706,7 @@
    "src": "Google News",
    "date": "2026-08-08",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the Beshear celebration item."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "2bc6b581dc",
@@ -916,13 +715,7 @@
    "src": "Google News",
    "date": "2026-08-07",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "Gov. Beshear and Jake Paul joined local leaders in Paducah to celebrate the $1.5 billion nuclear facility.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "8c107ae1c0",
@@ -931,13 +724,7 @@
    "src": "Google News",
    "date": "2026-08-06",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "A Kentucky environmental group has appealed in its effort to halt the licensing process for Global Laser Enrichment.",
-    "basis": "headline"
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
    "id": "07e8054f01",
@@ -946,145 +733,7 @@
    "src": "Google News",
    "date": "2026-08-06",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
-  },
-  {
-   "id": "afe88a29b6",
-   "title": "More details on government turning Paducah uranium plant into an AI data center and gas power complex - Kentucky Today",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbU1OVTY2MURYOGpYcld3ZDRveUxuNTRZUXhyVlNiYmcyRDhWaFhhai1sd2tpRmU2Si1pdE1ub09wTU85VTA3VXBrMWIzMnk3QmM5Y240UWFyRUlkVDM4LXhFdnZCNEk5NHJzdElySzhNSGJXSVZvbE1sbUtZRHlZUDdqVzJZTnpnUUVLQlg0YmY5emU2bTlXbHdnWTVNaTlhbllLeWY5NzdVb3Q3NG1xdk9rdEg4b1ozVDFLZy1ESEhuS1ltVjdpUzNGSXBYaDg4ZXJUOUdiUXdWR21PemR3b1FLUzQ1SFdENTRnRlI0a0RQcEdoT1VOdDJWcjd0VVZvVHc?oc=5",
-   "src": "Google News",
-   "date": "2026-08-02",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the Paducah data center item (and s022)."
-   }
-  },
-  {
-   "id": "8dc2ced079",
-   "title": "Private-sector data center plans advance for Paducah and Savannah River sites - American Nuclear Society -- ANS",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSFl4VG43SEVPdnlWM3dTX2J4WDlvdURyc0ZfdFBmbmpuTkNIR2tFT2VqZ1dCY1RkOHdhWld5SklRZmg3YnUxN0RwYVRwN3ZBWFdBMWlDTUZfNTBabUhTemFCV0dQTFYxNUVoTlN0QlU3eUdvenJpZmUxb1BtbG5yWklCcU5jLWxXd1FQcVRjVVVsTU1hNUVtc19jbzI4V3hpQ2VrOGZTYXJ0ZmdnUF9FV1BUOHpuWnVtVksyVnRGXzl4Z29Q?oc=5",
-   "src": "Google News",
-   "date": "2026-07-31",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the Paducah data center item (and s022)."
-   }
-  },
-  {
-   "id": "ef1f7a5fd6",
-   "title": "Hyperscale data center, natural gas-fired project planned for Paducah’s former nuclear plant - Kentucky Lantern",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkZLcDhwYVMwbXZvNzlOZHROUUhVTUtFWXJGOUQtNjN0TjQ2bXlVS2FfOGtoQS1EbnRnZ0NJUVdzdWRFSFVmQkZ6cmdWYjFYclczNjBQTFFfWXczMndZbXl5QU1oam5wNkVCZk54S09RbEJodUoxS2V3blNLdGhKWDdIazhBc0tGR0h0NnUyZklVM0hyVWRqemtrNXFfRzVfanM5YURoajI1NFd6ZURkREtPb0VhMnRtbzFSSVdBUXIyMmJwNjU2WkNB?oc=5",
-   "src": "Google News",
-   "date": "2026-07-29",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Duplicate of the Paducah data center item (and s022)."
-   }
-  },
-  {
-   "id": "e12671ab87",
-   "title": "$100B data center, gas-fired power plant to be developed around Paducah DOE site - WKMS",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGJaVHlSV245SUs4U1pYbVNWRzNEalF3VGFPVXhQcFMyZTRzam4zcGhoVXo4bE9lWFJBdDZYaU4zQkdhOWo3NVRyVmthaldyMVVIck1KUE9Wb3dtOTZ2N1RhRjhRWjlUczZTOG1SMjktVHBRY2kxTTRYanR3MVJOUEk1TFl3YzNkNE9HNGtVbmdLSmpUVTI4OTJ2TzFTeVlDT1BKX2h5RVlMeE5qMllPTF9YSXNfUVk4dGRjUEtnWXNIUlFYY2c?oc=5",
-   "src": "Google News",
-   "date": "2026-07-29",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "now",
-    "blurb": "A $100 billion data center and a gas-fired power plant are planned around the DOE's Paducah site, WKMS reports.",
-    "basis": "headline"
-   }
-  },
-  {
-   "id": "f5e3dc6353",
-   "title": "How lasers could help provide fuel for nuclear reactors - MIT Technology Review",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTEZuaEFueXF2T0EwSWlDRjhHb2pEWmdFSHYzQXJyN09yX1dLOWxwVzdhTnRFMnRoeklvNG1kNXR6b3BFTjZ5ZWVobGY1bWxqSFhQSDZaVmNBWTlUOWw3d01uSVAwdDgwMy1VS3NQR2NPNy1Ha1VhTG1XNWNtbV9zb3l5TdIBiAFBVV95cUxPTlc2eWIxRi1ZYS01S1UtMlM5ZDN4RENOX056WUktWVlUbUxhUVZtTXB6d001RFJEM29MSzl6TGRFQWQ2SUQ4blZ2T0FJSWFxZ212NzRGelh0aHNjcDJXYmgzNlVmZzRIYmtyMEVqWWpuLV8yUnZYcFF6Q1VtS0VuMkEyVEk3Q0Rk?oc=5",
-   "src": "Google News",
-   "date": "2026-07-27",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "publish",
-    "cat": "research",
-    "blurb": "MIT Technology Review explains how lasers could help produce fuel for nuclear reactors.",
-    "basis": "headline"
-   }
-  },
-  {
-   "id": "834ad5932f",
-   "title": "Caricom agrees to refer Secretary General matter to CCJ - Trinidad Guardian",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0RlYjVXN1M3RkVpSHJ0V1BDbXJGeDZXU1FxQXdvcTJnSFR0dGpkVmlPSU9SVTNZdnpUQzVDNEtfV1Foa19wY1RSRjI2ZVRJSGNSbktCTzNsS1U3RXgyNk44M0pPRHBDMjk3NzhROW5fLTNXUFVfN0RTdHB6NWpQTjZ0WUpwR1hMX1NhVHhLSmtPWFAwc3pOVFpVaGkteGVQRVRKdEpSNVFrY2hyY0E?oc=5",
-   "src": "Google News",
-   "date": "2026-07-08",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Off topic or national: not about the Paducah site."
-   }
-  },
-  {
-   "id": "e2d6f1c731",
-   "title": "General Matter outlines plans, addresses concerns during Paducah open house - WPSD Local 6",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYVpBM1dTZUc3OEpabFV6WjZpeWtsZzF4LTVGTjZTVXNCS012RmQ1VFdjclY0QXhNZkU2UXVfZWpUQ2psd3d0TWRxQVlDNndTb25qQkdURXZOT29QR21aWml0V1ZIQ1FVemNoeXQzM0xVcHY5aFFISWxtOG9FVWVreG1ZSXl0d0hZRTIwLVNXRy1TM2tPN1Y0MTIxeGdxTnpUR3lMSnBpdDV1RnF1OENtTV9xMEJPYjNvLW5iUkZQV25JUkxhS3RKOXhhYWdHUVpDMTVuSUVLcEo3aGFWckpXaXJ2SVlyeVRaTTlOSw?oc=5",
-   "src": "Google News",
-   "date": "2026-06-09",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Open house coverage; the October open house item stands in for these."
-   }
-  },
-  {
-   "id": "324dd0826c",
-   "title": "General Matter outlines plans, addresses concerns; Residents voice support, concerns during Paducah open house",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ3JHMk1GSThCTXNnVkhBQmp0Yi1lb1dXWmdPSlgzRXNndzhlaEhQVU4xd2hEaktseXRENFY0aXo1bUpIcGFRTWtUcnZiUldveC13TGhPXzQwZGNZdmhXbmlKRm5CSmlqZ0F1MFA1cGQtZDdJOWlPc0cyWEZLcVlvVDREU2ZOa1ZkcmhLTzhVaXBDRzhGUFpvVFl2d1lOenUwZklhby1tNnM0Ujh4bzVjVTBpcWhGUFhTaVJieGd3bHJ6NV9PN2tLbUZDalN5VTFaclRiNExKV3h5TVEtU2pUQzRVcW1jdnVCa2RsckdFeW5QZWtvalJ1UHNkNC1mU0s0MXdzd3ZGWnMtTWl2TlFoQXVNdmdMNzVV?oc=5",
-   "src": "Google News",
-   "date": "2026-06-09",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Open house coverage; the October open house item stands in for these."
-   }
-  },
-  {
-   "id": "4d6f665484",
-   "title": "General Matter hosts open house on proposed Paducah uranium enrichment facility - KBSI Fox 23 Cape Girardeau News | Paducah News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd0NhUmNHSHg4U1FGeXR5S3V0enJHYUNYLThSNUp5eTNCVjJiVUtjdkplcjBRVl9Pb3d0a2p0dXRYa3lYbHQ0a0YwU3hHRUZmYWRzMl96bnJQYUgwU1RFWTFYTldBX293MGVENzVYdzI0bEJTcUpqSi1KQ2RDNTE2UGFzX29Id3h6WjJNSl82S3g1a2FZSENrX1MxQTJ4ZW9QZC11WlBEd0REbm9X?oc=5",
-   "src": "Google News",
-   "date": "2026-06-08",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Open house coverage; the October open house item stands in for these."
-   }
-  },
-  {
-   "id": "b2226d7bc4",
-   "title": "General Matter hosting community open house on Monday - WKMS",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUxRMDUwdnFwOUwtQ2FvNEtKcDZNT250WV94Y2dDMjlpVThyRldHVUFWTVZPRVA3N1dGTEsyVnhydjR2b196c29TbEpUQ2JTVzlaY0pTbWVLeERQY2hQRXNuVEFEUUNWWkg3V0tDdEVReC1LbmxjOW5wWHN2RnFpRHZZTlVpUXlNZUxmMEVodFFlSmo4V0Rr?oc=5",
-   "src": "Google News",
-   "date": "2026-06-04",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant",
-   "draft": {
-    "action": "dismiss",
-    "reason": "Open house coverage; the October open house item stands in for these."
-   }
+   "feed": "Google News: General Matter, GLE, Paducah plant"
   }
  ]
 }
