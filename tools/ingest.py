@@ -43,7 +43,7 @@ def items(xml_bytes):
     root = ET.fromstring(xml_bytes)
     ns = {"a": "http://www.w3.org/2005/Atom"}
     for it in root.iter("item"):
-        yield (clean(it.findtext("title")), (it.findtext("link") or "").strip(),
+        yield (re.sub(r"\s+-\s+The Paducah Sun$", "", clean(it.findtext("title"))), (it.findtext("link") or "").strip(),
                clean(it.findtext("description")), parse_date(it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date")))
     for en in root.findall("a:entry", ns):
         link = en.find("a:link", ns)
