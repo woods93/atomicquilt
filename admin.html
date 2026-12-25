@@ -66,6 +66,16 @@ function inbox(){var box=document.getElementById("inbox");box.innerHTML="";
     note.textContent="Draft by Hermes ("+(dr.basis==="article"?"from the article":"from the headline only: check before publishing")+"). Edit anything, or change the choice.";}
    else if(dr.action==="dismiss"){c.querySelector("input[value=dismiss]").checked=true;note.textContent="Suggested dismiss: "+(dr.reason||"")}
    c.querySelector(".pick").before(note);upd()}
+  var now=document.createElement("button");now.type="button";now.textContent="Publish this one now";now.className="ghost";now.onclick=function(){
+   var st=document.getElementById("status");
+   if(!ta.value.trim()){st.textContent="Add a summary first, then publish this one.";ta.style.outline="2px solid #ff4fa3";ta.focus();return}
+   ta.style.outline="";st.textContent="Publishing…";now.disabled=true;
+   var one={id:it.id,cat:sel.value,blurb:ta.value,title:ttl.value===it.title?undefined:ttl.value,big:big.checked?1:0};
+   fetch("/api/decisions",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({publish:[one],dismiss:[],unpublish:[]})}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(r){
+    st.textContent="Published: "+(r.log||[]).join("; ")+". It's on the site in about a minute.";delete dec.publish[it.id];delete dec.dismiss[it.id];
+    cands=cands.filter(function(x){return x.id!==it.id});c.remove();document.getElementById("n-in").textContent="("+cands.length+")";count();
+    J("data/stories.json").then(function(x){stories=x.items||[];pubs()}).catch(function(){})}).catch(function(e){now.disabled=false;st.textContent="Did not publish: "+e.message})};
+  c.querySelector(".pick").appendChild(now);
   box.appendChild(c)})}
 function pubs(){var box=document.getElementById("pubs");box.innerHTML="";document.getElementById("n-pub").textContent="("+stories.length+")";
  stories.forEach(function(s){var c=document.createElement("div");c.className="card";
