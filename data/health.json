@@ -1,71 +1,71 @@
 {
- "updated": "2026-12-24 21:20 UTC",
+ "updated": "2026-12-25 18:43 UTC",
  "feeds": {
   "federal-register": {
    "ok": true,
-   "fetched": 4,
+   "fetched": 3,
    "kept": 0,
-   "at": "2026-12-24 21:20 UTC"
+   "at": "2026-12-25 18:43 UTC"
   },
   "kentucky-lantern": {
    "ok": true,
    "fetched": 100,
    "kept": 0,
-   "at": "2026-12-24 21:20 UTC"
+   "at": "2026-12-25 18:43 UTC"
   },
   "wkms": {
    "ok": true,
    "fetched": 10,
    "kept": 0,
-   "at": "2026-12-24 21:20 UTC"
+   "at": "2026-12-25 18:43 UTC"
   },
   "paducah-sun": {
    "ok": true,
    "fetched": 100,
    "kept": 0,
-   "at": "2026-12-24 21:20 UTC"
+   "at": "2026-12-25 18:43 UTC"
   },
   "npr": {
    "ok": true,
    "fetched": 10,
    "kept": 0,
-   "at": "2026-12-24 21:20 UTC"
+   "at": "2026-12-25 18:43 UTC"
   },
   "cnbc": {
    "ok": true,
    "fetched": 30,
    "kept": 0,
-   "at": "2026-12-24 21:20 UTC"
+   "at": "2026-12-25 18:43 UTC"
   },
   "cnbc-energy": {
    "ok": true,
    "fetched": 30,
    "kept": 3,
-   "at": "2026-12-24 21:20 UTC"
+   "at": "2026-12-25 18:43 UTC"
   },
   "gn-watch": {
    "ok": true,
    "fetched": 100,
-   "kept": 100,
-   "at": "2026-12-24 21:20 UTC"
+   "kept": 98,
+   "at": "2026-12-25 18:43 UTC"
   },
   "doe-pppo": {
    "ok": true,
    "fetched": 10,
-   "kept": 10,
-   "at": "2026-12-24 21:20 UTC"
+   "kept": 9,
+   "at": "2026-12-25 18:43 UTC"
   },
   "ans-newswire": {
    "ok": true,
    "fetched": 50,
    "kept": 0,
-   "at": "2026-12-24 21:20 UTC"
+   "at": "2026-12-25 18:43 UTC"
   },
   "nucnet": {
    "ok": true,
    "fetched": 15,
    "kept": 0,
-   "at": "2026-12-24 21:20 UTC"
+   "at": "2026-12-25 18:43 UTC"
   }
  }
 }

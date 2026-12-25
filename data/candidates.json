@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-24 21:20 UTC",
+ "updated": "2026-12-25 18:43 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
-  "Federal Register: 0 candidate(s) of 4 in feed",
+  "Federal Register: 0 candidate(s) of 3 in feed",
   "Kentucky Lantern: 0 candidate(s) of 100 in feed",
   "WKMS: 0 candidate(s) of 10 in feed",
   "Paducah Sun (via Google News): 0 candidate(s) of 100 in feed",
   "NPR Top Stories: 0 candidate(s) of 10 in feed",
   "CNBC Top News: 0 candidate(s) of 30 in feed",
   "CNBC Energy: 3 candidate(s) of 30 in feed",
-  "Google News: General Matter, GLE, Paducah plant: 100 candidate(s) of 100 in feed",
-  "DOE Portsmouth/Paducah Project Office: 10 candidate(s) of 10 in feed",
+  "Google News: General Matter, GLE, Paducah plant: 98 candidate(s) of 100 in feed",
+  "DOE Portsmouth/Paducah Project Office: 9 candidate(s) of 10 in feed",
   "ANS Nuclear Newswire: 0 candidate(s) of 50 in feed",
   "NucNet: 0 candidate(s) of 15 in feed"
  ],
@@ -503,7 +503,7 @@
   },
   {
    "id": "7dfbc2718d",
-   "title": "General Matter’s NRC license application materials publicly available - American Nuclear Society",
+   "title": "General Matter’s NRC license application materials publicly available - American Nuclear Society -- ANS",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVNRX2NQMWxsejZsMlRLMTRFcXBjWHBCNVRwOG05emRfVDEwQVluQ2lJVEVocFFpaVAtOFppeDM1WU4yeFk4d2g4RlRtRTkxUmxMNEFTdDdpbDlra2VzbmJELVc3QmxhYl9qWVMxTHpYbWNxektnZldOa1lrYzRnSEtwUlc2eXFwR0pfdVBPb0g1bzhwcTdzbk40TGRKcFh4MFFzM2ZVR3lKV0JPWGFvWVNxaHBWM1kyT2c?oc=5",
    "src": "Google News",
    "date": "2026-10-06",
@@ -602,7 +602,7 @@
   },
   {
    "id": "d45f0f06b7",
-   "title": "Cameco becomes selling agent for all Global Laser Enrichment output - American Nuclear Society",
+   "title": "Cameco becomes selling agent for all Global Laser Enrichment output - American Nuclear Society -- ANS",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTdYZ0wzRTZzVm03bU5RTC1aV1Y3YWI4Q2hhS1FiQi1KWVhXamxBMUR1aXhMVWE1NXZoYnJ3WjdhY0FxOHp0SVRCVXVVWXctOE5fR0xyeWtiMHlCWHVUSWlKVUh2dEdiS2Zidlpva0M5WU1NOFpQMG5lVDJ6eEFYZS1BNUpXbkNma2JnUGpjNmQyN3NINGFMSEZ2clBoTk4xQWpsNUdvZncwTHlxR0FEbXVTSjdYUGRa?oc=5",
    "src": "Google News",
    "date": "2026-09-22",
@@ -705,6 +705,33 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85Q3VtSVhqWXZ6Wkc0R29nSnVHRzlfMUlMUkVGS1VPNm9FMjkwS2FCOVJXdFl3UjdWdXFZMGE1NDlqYUNtTl9pUlNOT2ZjaHh5cW9hYkJ5S1hITUp0MVp3Um4wdTk4ZzBKXzFXMVowakNTTFJ0d3VZc280d9IBe0FVX3lxTFByQUcza08tVFI1MGVvdGpMVWIwU1RZUHZXRDV6SHU1ak1UdkNYSE41OUl5Q0owZ1liU1ZIMEljOUZ3WEE4dXR4RmhWXzN2MzMtdmMtLUtxRXktalY3QXpZTHFYLU55a1VKZnl5OEpKRVZqZlVhenk2TnhoQQ?oc=5",
    "src": "Google News",
    "date": "2026-08-06",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "afe88a29b6",
+   "title": "More details on government turning Paducah uranium plant into an AI data center and gas power complex - Kentucky Today",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbU1OVTY2MURYOGpYcld3ZDRveUxuNTRZUXhyVlNiYmcyRDhWaFhhai1sd2tpRmU2Si1pdE1ub09wTU85VTA3VXBrMWIzMnk3QmM5Y240UWFyRUlkVDM4LXhFdnZCNEk5NHJzdElySzhNSGJXSVZvbE1sbUtZRHlZUDdqVzJZTnpnUUVLQlg0YmY5emU2bTlXbHdnWTVNaTlhbllLeWY5NzdVb3Q3NG1xdk9rdEg4b1ozVDFLZy1ESEhuS1ltVjdpUzNGSXBYaDg4ZXJUOUdiUXdWR21PemR3b1FLUzQ1SFdENTRnRlI0a0RQcEdoT1VOdDJWcjd0VVZvVHc?oc=5",
+   "src": "Google News",
+   "date": "2026-08-02",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "8dc2ced079",
+   "title": "Private-sector data center plans advance for Paducah and Savannah River sites - American Nuclear Society -- ANS",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSFl4VG43SEVPdnlWM3dTX2J4WDlvdURyc0ZfdFBmbmpuTkNIR2tFT2VqZ1dCY1RkOHdhWld5SklRZmg3YnUxN0RwYVRwN3ZBWFdBMWlDTUZfNTBabUhTemFCV0dQTFYxNUVoTlN0QlU3eUdvenJpZmUxb1BtbG5yWklCcU5jLWxXd1FQcVRjVVVsTU1hNUVtc19jbzI4V3hpQ2VrOGZTYXJ0ZmdnUF9FV1BUOHpuWnVtVksyVnRGXzl4Z29Q?oc=5",
+   "src": "Google News",
+   "date": "2026-07-31",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
+   "id": "ef1f7a5fd6",
+   "title": "Hyperscale data center, natural gas-fired project planned for Paducah’s former nuclear plant - Kentucky Lantern",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkZLcDhwYVMwbXZvNzlOZHROUUhVTUtFWXJGOUQtNjN0TjQ2bXlVS2FfOGtoQS1EbnRnZ0NJUVdzdWRFSFVmQkZ6cmdWYjFYclczNjBQTFFfWXczMndZbXl5QU1oam5wNkVCZk54S09RbEJodUoxS2V3blNLdGhKWDdIazhBc0tGR0h0NnUyZklVM0hyVWRqemtrNXFfRzVfanM5YURoajI1NFd6ZURkREtPb0VhMnRtbzFSSVdBUXIyMmJwNjU2WkNB?oc=5",
+   "src": "Google News",
+   "date": "2026-07-29",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant"
   }
