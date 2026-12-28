@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 16:34 UTC",
+ "updated": "2026-12-28 22:28 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
   "Federal Register: 0 candidate(s) of 2 in feed",
@@ -23,15 +23,6 @@
    "date": "2026-12-27",
    "snippet": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
    "feed": "CNBC Top News"
-  },
-  {
-   "id": "58f47530f3",
-   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-   "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-   "src": "cnbc.com",
-   "date": "2026-12-27",
-   "snippet": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-   "feed": "CNBC Energy"
   },
   {
    "id": "e33c4543e2",
@@ -79,6 +70,15 @@
    "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
+   "id": "6a88ce0170",
+   "title": "Leaders tour new Paducah General Matter site in Illinois Central Railroad building - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdkRnd3BmSlFWSU05SjZWNDVjUU9SZUgzR1ZkWTRuX2dzakxXWHhkam5NUVE2QjBjU3EtaVVoWmNqQU9jZ0JneEJvaEw5WXI0QnBHcm95VWxKa2VuYUdwamdNNUVoM18tWlJtTDE0VFc0VlZHUWZyNU1zR21LREhMT0dGRl8wcGRFWFJEVFUzRlFNNG1YWGRTem01QkJwMDR0NC1UNnNsR3J2V0pRQk5hWVkybXUzaFR2UG9PSlNFMUVDZjNvT0ZOQTU5VUItXy1qcmJESW1HTmJXMW1qN1AyT205cEdKd1NxLXN0eXVxZjhyZEJsb2tr?oc=5",
+   "src": "Google News",
+   "date": "2026-12-15",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
    "id": "93ae156532",
    "title": "Leaders tour new Paducah General Matter site in Illinois Central Railroad building - WPSD Local 6",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMlVPdFBvcnhWZ295ZFJmMlBhcFEtUHVfaVBJbUt2Y3R0SVdYUWVESUUwbENRcjEtWTd1WUdXUHc0UkZOdkZCM3dlcTRzYkw4dFdsZG42enFrNW53S1lLNkZQUWNKSllvZ093OGxwajMwSkxBNXEwQnFTRFFGdmF5SGtMSUtYTVFWRXZORzBOTEstdWJmeGlUTTFEcHBfXzVFZTlhU09Mak9sY0xzbEhGZWhLRHlYTS1Ma2VRVTdzam5YU2ZlTXR5ZU8yd1VpNzJlNDc2LU9VeExJSEFXSW5GdmduTzZ3R3VkeVRzTjlpMUk4YlpCV3VBRF9hU0ZrRU9xa1V3TGZJSmtRQQ?oc=5",
@@ -91,15 +91,6 @@
    "id": "30fe7e9278",
    "title": "General Matter to build manufacturing facility in Paducah - American Nuclear Society -- ANS",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUtTTG9zelA3WFNJYmcxMzk4SEIwdDIyXzNMRjhFLVFqSWdBZUI5SGdfaVRVdEg0czg0UUZjUklYS0JMNHMxUkR0YmlYMjdxTW9sUDMtalFIUGIwbGQtWkpMYm5jN2pFcHJuRXZnX1l2NVcyVFd1ckxxbm91SUpXanhqckhVOUY4MnNjUFhFRy1zOG5zb19PNmItSFU?oc=5",
-   "src": "Google News",
-   "date": "2026-12-15",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
-  },
-  {
-   "id": "6a88ce0170",
-   "title": "Leaders tour new Paducah General Matter site in Illinois Central Railroad building - WPSD Local 6",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdkRnd3BmSlFWSU05SjZWNDVjUU9SZUgzR1ZkWTRuX2dzakxXWHhkam5NUVE2QjBjU3EtaVVoWmNqQU9jZ0JneEJvaEw5WXI0QnBHcm95VWxKa2VuYUdwamdNNUVoM18tWlJtTDE0VFc0VlZHUWZyNU1zR21LREhMT0dGRl8wcGRFWFJEVFUzRlFNNG1YWGRTem01QkJwMDR0NC1UNnNsR3J2V0pRQk5hWVkybXUzaFR2UG9PSlNFMUVDZjNvT0ZOQTU5VUItXy1qcmJESW1HTmJXMW1qN1AyT205cEdKd1NxLXN0eXVxZjhyZEJsb2tr?oc=5",
    "src": "Google News",
    "date": "2026-12-15",
    "snippet": "",
@@ -133,18 +124,18 @@
    "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
-   "id": "dda8eb6b25",
-   "title": "General Matter announces new manufacturing facility in Paducah - WPSD Local 6",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYVMwWnVEdGNYNG9jU1BSSXJBdnBjUVo1TEdydUM3MmV2UWtaaERmQ0VfdmZDWkgxWVVETDktdGhoRUJfVkhXUEZxaUdhb1RjakRHSERwRTVrTGZPS2NlZWh1NVRpQzVPcld4Z09IRnJSSkVxUU5tZ1FTQk9XdjFxM1VjTktSWjV3X0xNaWxpb3hEaDc2M1BNcnJKdHZEWUhQOWR0WmsyZlU4YkFKcW96ZzRWZUJzb2psSFJENlF1UUFscEZyV0JqRWRYNEhJQzdGSVVMb1k1cmtOTTNf?oc=5",
+   "id": "d964448bb9",
+   "title": "General Matter outlines vision for historic Paducah property; Company, local officials discuss railroad shop revival",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcmxENVVmWV8zbU1SYTg1OTFxYVpFM2NVMExCSkpRNzFQQmJCaGJUVUIzYzAycE9iQ1htWTRGcVlFRGNUdHBCenc4TFFJMG1yWTRYRzE2TFR5N1lFYmF1dVRWTzhrNWlUb3dSd1E1eHFFTWhMWUdjZ2wydzhEQUpLRjRfVFE2TFFiLVVraGlWQkk0ZTJwS0dieHExclc4bHVQd3hwZk5sZGZLWkZrU1ZPbVo4WWJ1SGFXZWZoQU1oOUxCQzVVcURCSTZrOE40VEE4M1BlQTh2ZXJ1RDJxVDlTSTdjOWRxd3JXRTZfdVpzN3FLUUV4bHhrY2I0ZndsbXNMY3htMU5mN2hJa2tnX1lHZ1dpell4TzhpQWozSWtpdjhaQQ?oc=5",
    "src": "Google News",
    "date": "2026-12-12",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
-   "id": "d964448bb9",
-   "title": "General Matter outlines vision for historic Paducah property; Company, local officials discuss railroad shop revival",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcmxENVVmWV8zbU1SYTg1OTFxYVpFM2NVMExCSkpRNzFQQmJCaGJUVUIzYzAycE9iQ1htWTRGcVlFRGNUdHBCenc4TFFJMG1yWTRYRzE2TFR5N1lFYmF1dVRWTzhrNWlUb3dSd1E1eHFFTWhMWUdjZ2wydzhEQUpLRjRfVFE2TFFiLVVraGlWQkk0ZTJwS0dieHExclc4bHVQd3hwZk5sZGZLWkZrU1ZPbVo4WWJ1SGFXZWZoQU1oOUxCQzVVcURCSTZrOE40VEE4M1BlQTh2ZXJ1RDJxVDlTSTdjOWRxd3JXRTZfdVpzN3FLUUV4bHhrY2I0ZndsbXNMY3htMU5mN2hJa2tnX1lHZ1dpell4TzhpQWozSWtpdjhaQQ?oc=5",
+   "id": "dda8eb6b25",
+   "title": "General Matter announces new manufacturing facility in Paducah - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYVMwWnVEdGNYNG9jU1BSSXJBdnBjUVo1TEdydUM3MmV2UWtaaERmQ0VfdmZDWkgxWVVETDktdGhoRUJfVkhXUEZxaUdhb1RjakRHSERwRTVrTGZPS2NlZWh1NVRpQzVPcld4Z09IRnJSSkVxUU5tZ1FTQk9XdjFxM1VjTktSWjV3X0xNaWxpb3hEaDc2M1BNcnJKdHZEWUhQOWR0WmsyZlU4YkFKcW96ZzRWZUJzb2psSFJENlF1UUFscEZyV0JqRWRYNEhJQzdGSVVMb1k1cmtOTTNf?oc=5",
    "src": "Google News",
    "date": "2026-12-12",
    "snippet": "",
@@ -232,6 +223,15 @@
    "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
+   "id": "a71c2c5113",
+   "title": "General Matter Announces New Manufacturing Facility in Paducah - WSON AM & FM",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnBHYW0yQnN1dllOSnRGVnotWHoyakozZTBXZkpUam1pV3ZhVjhad3c4UFRvUnVJU05hLWJBR1hlRVp1NnhrbklTcV9ST1lCdEtlb0RjWFdnc3RCYVRtbkhvbzFIUVBVVC1zLXhVQnVXTUxHTUZ4OEVMWUVNTUxrOXRJRXh0MlM0LTNteWEyUVV5R2pwU3JWUFB1ZTM?oc=5",
+   "src": "Google News",
+   "date": "2026-12-10",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
    "id": "fb185c4187",
    "title": "Former Paducah railroad shops to become uranium company’s manufacturing facility - KFVS12",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnNXcE9BaUFYOG1JUGZqOFhCc2RReVBhQUtUenQ3WXN4NVNNdWlWOGFhZzJBM1p2ai1SQjVIRXpaX0pIekpLaTA0Qm9faldBVE1wYmJDTTRUaGZLRE8weWRyYTFJNFdHTzVKd2JtTTRxOGRDdk1WZTJBeEp5dUZKczUyU2xmQTI3VllUZ2dDUmFybmZmeWRWRkEyNzdnQ0h2ZkJoUWRrTVEtUmw2Z1hiag?oc=5",
@@ -262,15 +262,6 @@
    "id": "87a2f09eff",
    "title": "Massive Kentucky nuclear project expands to $1.7 billion price tag - AOL.ca",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbXFHTDlmaWpkVkVFM0JHdXRvM1QtWVgzX3BzVVdEOXFLTmpyRHIwbjN0SlN3Y0N4VkROTmpJdHE1Wmx1MVRsbVJ6eThKNGw1d1pWdXgyV0NHemdaRjZfcEo1N3c0OHVHeFY3cGhZSndUOE1tQ3NCek9CZVZCS2ZYSWJDT0tHX0o4LXBn?oc=5",
-   "src": "Google News",
-   "date": "2026-12-10",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
-  },
-  {
-   "id": "a71c2c5113",
-   "title": "General Matter Announces New Manufacturing Facility in Paducah - WSON AM & FM",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnBHYW0yQnN1dllOSnRGVnotWHoyakozZTBXZkpUam1pV3ZhVjhad3c4UFRvUnVJU05hLWJBR1hlRVp1NnhrbklTcV9ST1lCdEtlb0RjWFdnc3RCYVRtbkhvbzFIUVBVVC1zLXhVQnVXTUxHTUZ4OEVMWUVNTUxrOXRJRXh0MlM0LTNteWEyUVV5R2pwU3JWUFB1ZTM?oc=5",
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
