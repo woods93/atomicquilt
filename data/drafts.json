@@ -402,5 +402,19 @@
  "91b3fc4012": {
   "action": "dismiss",
   "reason": "About the Portsmouth site, not Paducah."
+ },
+ "58f47530f3": {
+  "action": "dismiss",
+  "reason": "National and international nuclear news, not about Paducah."
+ },
+ "dda8eb6b25": {
+  "action": "dismiss",
+  "reason": "Already covered by s018 (General Matter's manufacturing hub at the former rail factory)."
+ },
+ "93ae156532": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "Local leaders toured the General Matter site in the former Illinois Central Railroad building in Paducah, where the company plans its manufacturing hub.",
+  "basis": "headline"
  }
 }

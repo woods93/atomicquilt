@@ -133,6 +133,7 @@ def main():
     _fresh = (datetime.date.today() - datetime.timedelta(days=45)).isoformat()
     out = [i for i in out if (i.get("date") or "9999") >= _fresh
            or _dr.get(hashlib.sha1(i["url"].encode()).hexdigest()[:10], {}).get("action") == "publish"]
+    _u = set(); out = [i for i in out if not (i["url"] in _u or _u.add(i["url"]))]
     have = {i["url"] for i in out}
     cutoff = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
     for i in old:
