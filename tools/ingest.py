@@ -126,6 +126,13 @@ def main():
     path = os.path.join(ROOT, "data", "candidates.json")
     try: old = json.load(open(path)).get("items", [])
     except (FileNotFoundError, ValueError): old = []
+    # Google News and similar feeds hand back months of back-catalog every run; keep the inbox to recent items.
+    # Anything with a publish draft (e.g. a research piece) is exempt so it does not vanish before review.
+    try: _dr = json.load(open(os.path.join(ROOT, "data", "drafts.json")))
+    except (FileNotFoundError, ValueError): _dr = {}
+    _fresh = (datetime.date.today() - datetime.timedelta(days=45)).isoformat()
+    out = [i for i in out if (i.get("date") or "9999") >= _fresh
+           or _dr.get(hashlib.sha1(i["url"].encode()).hexdigest()[:10], {}).get("action") == "publish"]
     have = {i["url"] for i in out}
     cutoff = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
     for i in old:
