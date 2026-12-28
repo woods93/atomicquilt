@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27 18:04 UTC",
+ "updated": "2026-12-28 16:33 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
-  "Federal Register: 0 candidate(s) of 3 in feed",
+  "Federal Register: 0 candidate(s) of 2 in feed",
   "Kentucky Lantern: 0 candidate(s) of 100 in feed",
   "WKMS: 0 candidate(s) of 10 in feed",
-  "Paducah Sun (via Google News): 0 candidate(s) of 100 in feed",
+  "Paducah Sun (via Google News): 1 candidate(s) of 100 in feed",
   "NPR Top Stories: 0 candidate(s) of 10 in feed",
   "CNBC Top News: 1 candidate(s) of 30 in feed",
   "CNBC Energy: 4 candidate(s) of 30 in feed",
@@ -178,18 +178,18 @@
    "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
-   "id": "4b9ff70914",
-   "title": "Uranium Enrichment Company Announces $216M Factory to Boost U.S. Nuclear Energy Efforts - Industrial Equipment News",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOEQtamlsVW1HMFhiVHd2ZUIwMGpKMDhlRzZ5WU5fRWFpZWROa1M3eVZuQ1lKMlBZRUl3LU9uVkZ0Y1NQSk9Gd2NvRHJBU1ZWLWJETHYzSE1xWHVybGY5M2xFQ2I3bThRNVFNRFpCd0gyV1lkWExsZFhWb1dqRlJudGNJWl81WWhQM05ZUWdEV0JRVlU5QUItRW53eDNnTzF0ODNXY1RCUGVZZE9PQWZEVUlWT0NaSTBhMy1IRWZzT0VxME9oTExjcg?oc=5",
+   "id": "8ee56bd642",
+   "title": "General Matter announces plans for new manufacturing facility - WPSD Local 6",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcWtXdkNLa3pWbndUQXQ2YlB6MFVqai1vUE5XRmVLUE1tWXhJZ0RVblBURFFtU0VFZ0xSSjZaOUtneHFpTXZTa1NVUUN3NzBlYU1mZmdkXzhRekU5SV9RX000VWRQRmtIdGxYR3VvWTV0dUFYSEFKQ0ZDdUxXVHRFRnFvSXNheWZSSm9DQlBaM2hYTjRsMTNNSzAwUkozeVVQSlBJZ3N0TFVQWFhDaW5HNmo5cERJMTdZaGFzdWNTWERSVFRRczQzbkdlSzBicERhVlA2WXBYcw?oc=5",
    "src": "Google News",
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
-   "id": "8ee56bd642",
-   "title": "General Matter announces plans for new manufacturing facility - WPSD Local 6",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcWtXdkNLa3pWbndUQXQ2YlB6MFVqai1vUE5XRmVLUE1tWXhJZ0RVblBURFFtU0VFZ0xSSjZaOUtneHFpTXZTa1NVUUN3NzBlYU1mZmdkXzhRekU5SV9RX000VWRQRmtIdGxYR3VvWTV0dUFYSEFKQ0ZDdUxXVHRFRnFvSXNheWZSSm9DQlBaM2hYTjRsMTNNSzAwUkozeVVQSlBJZ3N0TFVQWFhDaW5HNmo5cERJMTdZaGFzdWNTWERSVFRRczQzbkdlSzBicERhVlA2WXBYcw?oc=5",
+   "id": "4b9ff70914",
+   "title": "Uranium Enrichment Company Announces $216M Factory to Boost U.S. Nuclear Energy Efforts - Industrial Equipment News",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOEQtamlsVW1HMFhiVHd2ZUIwMGpKMDhlRzZ5WU5fRWFpZWROa1M3eVZuQ1lKMlBZRUl3LU9uVkZ0Y1NQSk9Gd2NvRHJBU1ZWLWJETHYzSE1xWHVybGY5M2xFQ2I3bThRNVFNRFpCd0gyV1lkWExsZFhWb1dqRlJudGNJWl81WWhQM05ZUWdEV0JRVlU5QUItRW53eDNnTzF0ODNXY1RCUGVZZE9PQWZEVUlWT0NaSTBhMy1IRWZzT0VxME9oTExjcg?oc=5",
    "src": "Google News",
    "date": "2026-12-11",
    "snippet": "",
@@ -314,7 +314,7 @@
   },
   {
    "id": "65a2ba0b81",
-   "title": "NRC Greenlights GLE’s $1.8B Kentucky Enrichment Facility Plans, Marking First Domestic Uranium Plant Approval in Nearly 15 Years - EnergyTech",
+   "title": "NRC Greenlights GLE’s $1.8B Kentucky Enrichment Facility Plans, Marking First Domestic Uranium Plant Approval in Nearly 15 Years - energytech.com",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTmVGLXJKXzV2LTFlSC1hVmpFWkttTXFTN3JkZjdyTWlHZWFyU2hXME0wQ042eGNDZHVwVmpfaWFDNTBjXzZROXcxNXROLTFXLUNXWlJXaFVQTjBFRWE1ZmJiY19MbFhQaWdJOXd4VW1zY3pXQUxRWHRGNW90LVByZml6cUUtdVc4UFlwX2NCMnlhRUpUUmVnRi1RanNLb25pRU9zc3FhREk2YjhMTW1haHZIamVIblZscENUN0hKQkJ0eHZjMWNkWmhsck9rX3EtaTJGby1jNUtRSmlfOGVaMW5KZm5ubnhwVG9YOHQtVjJrTExqQ1VwYTBLaEFfMTlqM0lCd3F6UllrVU9aN0Jn?oc=5",
    "src": "Google News",
    "date": "2026-12-01",
