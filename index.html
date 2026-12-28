@@ -18,8 +18,8 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.7 "Space Mono",ui-monospace,Menlo,Consolas,monospace}
 a{color:inherit}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--quilt,url(img/quilt.svg?v=3)) 0 0/400px 500px;opacity:.38}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,rgba(15,13,26,.0),rgba(15,13,26,.6) 82%)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--quilt,none) 0 0/400px 500px;opacity:.38}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,rgba(15,13,26,.0),rgba(15,13,26,.6) 82%);opacity:0;transition:opacity 3.2s ease-in-out}body.q::after{opacity:1}
 @media (min-width:900px){body::before{background-size:480px 600px}}
 .skip{position:absolute;left:-999px;top:0;background:var(--star);color:var(--ink);padding:.6rem 1rem;z-index:50}.skip:focus{left:0}
 .app{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
@@ -112,7 +112,7 @@ footer{color:var(--muted);font-size:13px;padding:24px 28px 40px;border-top:1px s
 /* eight-rayed chaos star in a quilt diamond, with atomic orbit and particles */
 function star(s){return '<svg viewBox="-34 -34 68 68" width="'+(s||80)+'" aria-hidden="true" focusable="false"><path d="M3.04,0.00L0.00,-47.50L-3.04,-0.00ZM-0.00,2.66L24.70,0.00L0.00,-2.66ZM-2.66,0.00L0.00,24.70L2.66,-0.00ZM-0.00,-3.04L-47.50,0.00L0.00,3.04ZM1.41,1.41L10.75,-10.75L-1.41,-1.41ZM-1.41,1.41L10.75,10.75L1.41,-1.41ZM-1.41,-1.41L-10.75,10.75L1.41,1.41ZM1.41,-1.41L-10.75,-10.75L-1.41,1.41Z" fill="#fbf4ff"/><circle r="22" fill="none" stroke="#14d3cb" stroke-width="1.8"/><circle cx="15.6" cy="-15.6" r="3.6" fill="#ffe14a"/><circle r="3.4" fill="#e8208f"/></svg>'}
 document.getElementById("logo").innerHTML=star(52);
-/* Easter egg: eight quick clicks on the logo re-stitch the quilt background */
+/* Easter egg: the page starts as plain dark. Three quick clicks on the logo stitch the quilt into view; each set after that re-stitches a new pattern. */
 var qalt=document.createElement("div");qalt.id="qalt";qalt.setAttribute("aria-hidden","true");document.body.appendChild(qalt);
 var live=document.createElement("div");live.className="sr";live.setAttribute("role","status");document.body.appendChild(live);
 function makeQuilt(seed){
@@ -133,12 +133,14 @@ var taps=[];
 document.getElementById("logo").addEventListener("click",function(){
  var now=Date.now();taps=taps.filter(function(t){return now-t<7000});taps.push(now);
  if(taps.length<3)return;taps=[];
- var url='url("data:image/svg+xml,'+encodeURIComponent(makeQuilt((now%2147483647)||7))+'")';
+ var first=!document.body.classList.contains("q");
+ var url=first?'url("img/quilt.svg?v=3")':'url("data:image/svg+xml,'+encodeURIComponent(makeQuilt((now%2147483647)||7))+'")';
+ document.body.classList.add("q");
  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
  qalt.style.backgroundImage=url;
  requestAnimationFrame(function(){qalt.style.opacity=".38"});
  setTimeout(function(){document.body.style.setProperty("--quilt",url);qalt.style.transition="none";qalt.style.opacity="0";setTimeout(function(){qalt.style.transition=""},60)},reduce?60:3300);
- live.textContent="The quilt background has been re-stitched.";});
+ live.textContent=first?"A quilt has appeared in the background.":"The quilt background has been re-stitched.";});
 /* Transmission: a one-time flash the first time a visitor sees one of our own stories */
 function watchTransmissions(){
  var seen=[];try{seen=JSON.parse(localStorage.getItem("aq.seen")||"[]")}catch(e){}
