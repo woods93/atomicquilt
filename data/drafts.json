@@ -1,15 +1,24 @@
 {
  "4385865ddb": {
   "action": "dismiss",
-  "reason": "Off topic or national: not about the Paducah site."
+  "reason": "Off topic or national: not about the Paducah site.",
+  "cat": "now",
+  "blurb": "Governments around the world are turning to small modular reactors as a cheaper, quicker route to nuclear power, and they disagree about who should pay for them.",
+  "basis": "article"
  },
  "306dfd006a": {
   "action": "dismiss",
-  "reason": "Same article as the direct DOE link, which is the better source."
+  "reason": "Same article as the direct DOE link, which is the better source.",
+  "cat": "now",
+  "blurb": "DOE says Paducah is gaining momentum in reindustrialization efforts. This is the Google News copy of a DOE article we already published.",
+  "basis": "headline"
  },
  "2a71a9de05": {
   "action": "dismiss",
-  "reason": "A generic DOE page, not a story."
+  "reason": "A generic DOE page, not a story.",
+  "cat": "now",
+  "blurb": "A general DOE page about Paducah rather than a news story.",
+  "basis": "headline"
  },
  "77d6cec55c": {
   "action": "publish",
@@ -19,75 +28,129 @@
  },
  "66d221702f": {
   "action": "dismiss",
-  "reason": "Already covered by s022 (WKMS, Dec 16)."
+  "reason": "Already covered by s022 (WKMS, Dec 16).",
+  "cat": "now",
+  "blurb": "WKMS looks at the progress Paducah's uranium enrichment projects made in 2026 and where they go from here.",
+  "basis": "headline"
  },
  "30fe7e9278": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "The American Nuclear Society reports that General Matter will build a manufacturing facility in Paducah.",
+  "basis": "headline"
  },
  "6a88ce0170": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "Local leaders toured the new General Matter site in the former Illinois Central Railroad building in Paducah (WPSD Local 6).",
+  "basis": "headline"
  },
  "f3c5c291c9": {
   "action": "dismiss",
-  "reason": "Off topic or national: not about the Paducah site."
+  "reason": "Off topic or national: not about the Paducah site.",
+  "cat": "now",
+  "blurb": "Shareholders of Trump Media approved a merger with fusion developer TAE, a company that has not yet built a commercially viable reactor. National business news, not about Paducah.",
+  "basis": "article"
  },
  "cc463ce6e5": {
   "action": "dismiss",
-  "reason": "Off topic or national: not about the Paducah site."
+  "reason": "Off topic or national: not about the Paducah site.",
+  "cat": "now",
+  "blurb": "South Korea's president told CNBC he backs nuclear talks with North Korea and reaffirmed the goal of denuclearization. National news, not about Paducah.",
+  "basis": "article"
  },
  "6e501a4a5e": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "General Matter and local leaders discussed plans for the company's Paducah manufacturing site (WPSD Local 6).",
+  "basis": "headline"
  },
  "d964448bb9": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "General Matter described its vision for the historic Paducah railroad property, with company and local officials discussing the railroad shop redevelopment.",
+  "basis": "headline"
  },
  "8b49fbfbfc": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "General Matter says it will build a $215.6 million manufacturing facility in the former Illinois Central railroad shops in Paducah, a project expected to create about 450 jobs.",
+  "basis": "headline"
  },
  "57ae0820bf": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "Manufacturing Dive notes that General Matter is adding a uranium facility, in a roundup alongside a Raytheon radar production expansion.",
+  "basis": "headline"
  },
  "cf28444d7b": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "General Matter says it will build a $215.6 million manufacturing facility in the former Illinois Central railroad shops in Paducah, a project expected to create about 450 jobs.",
+  "basis": "headline"
  },
  "8ee56bd642": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "WPSD Local 6 reports General Matter's plans for a new manufacturing facility in Paducah.",
+  "basis": "headline"
  },
  "4b9ff70914": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "Industrial Equipment News covers a uranium enrichment company's $216 million factory plan meant to boost U.S. nuclear energy efforts.",
+  "basis": "headline"
  },
  "b20bb0f81e": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "General Matter says it will build a $215.6 million manufacturing facility in the former Illinois Central railroad shops in Paducah, a project expected to create about 450 jobs.",
+  "basis": "headline"
  },
  "ebe46f7638": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "The Lane Report covers General Matter's $215.6 million Paducah facility, which is expected to create 450 jobs.",
+  "basis": "headline"
  },
  "2e5be41682": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "WKMS reports that General Matter's $215 million Paducah factory is meant to complement its uranium enrichment project.",
+  "basis": "headline"
  },
  "db2c541538": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "General Matter says it will build a $215.6 million manufacturing facility in the former Illinois Central railroad shops in Paducah, a project expected to create about 450 jobs.",
+  "basis": "headline"
  },
  "a71c2c5113": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "WSON reports General Matter's announcement of a new manufacturing facility in Paducah.",
+  "basis": "headline"
  },
  "fb185c4187": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "KFVS12 reports that the former Paducah railroad shops will become a uranium company's manufacturing facility.",
+  "basis": "headline"
  },
  "86c3af3efd": {
   "action": "publish",
@@ -97,15 +160,24 @@
  },
  "b9c6399a5a": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "The Lake News reports that re-opening the former Illinois Central railroad shops will create 450 new jobs.",
+  "basis": "headline"
  },
  "fa661804ec": {
   "action": "dismiss",
-  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018)."
+  "reason": "Same news as the General Matter manufacturing hub story already on the site (s018).",
+  "cat": "now",
+  "blurb": "General Matter plans to build a support facility at Paducah's old Illinois Central rail yard, according to the West Kentucky Star.",
+  "basis": "headline"
  },
  "87a2f09eff": {
   "action": "dismiss",
-  "reason": "Duplicate of the Courier-Journal $1.7 billion item."
+  "reason": "Duplicate of the Courier-Journal $1.7 billion item.",
+  "cat": "now",
+  "blurb": "AOL.ca carries the report that the Kentucky nuclear project has expanded to a $1.7 billion price tag. We already published the Courier-Journal original.",
+  "basis": "headline"
  },
  "f8a356caaa": {
   "action": "publish",
@@ -115,19 +187,31 @@
  },
  "142b1d103f": {
   "action": "dismiss",
-  "reason": "The NRC license for GLE is already covered (s017, s019)."
+  "reason": "The NRC license for GLE is already covered (s017, s019).",
+  "cat": "now",
+  "blurb": "Energy Intelligence reports that Global Laser Enrichment received a world-first operating license in the U.S.",
+  "basis": "headline"
  },
  "c01d6750ed": {
   "action": "dismiss",
-  "reason": "The NRC license for GLE is already covered (s017, s019)."
+  "reason": "The NRC license for GLE is already covered (s017, s019).",
+  "cat": "now",
+  "blurb": "Mining.com.au reports that the Silex–Cameco uranium plant secured its U.S. operating license.",
+  "basis": "headline"
  },
  "278d9d42f8": {
   "action": "dismiss",
-  "reason": "The NRC license for GLE is already covered (s017, s019)."
+  "reason": "The NRC license for GLE is already covered (s017, s019).",
+  "cat": "now",
+  "blurb": "The American Nuclear Society reports that the NRC licensed GLE's Paducah Laser Enrichment Facility.",
+  "basis": "headline"
  },
  "65a2ba0b81": {
   "action": "dismiss",
-  "reason": "The NRC license for GLE is already covered (s017, s019)."
+  "reason": "The NRC license for GLE is already covered (s017, s019).",
+  "cat": "now",
+  "blurb": "The NRC approved plans for GLE's $1.8 billion Kentucky enrichment facility, the first domestic uranium plant approval of its kind.",
+  "basis": "headline"
  },
  "b2b6dce72f": {
   "action": "publish",
@@ -137,15 +221,24 @@
  },
  "b0997b710f": {
   "action": "dismiss",
-  "reason": "The NRC license for GLE is already covered (s017, s019)."
+  "reason": "The NRC license for GLE is already covered (s017, s019).",
+  "cat": "now",
+  "blurb": "WKMS reports that Global Laser Enrichment was granted a license for a first-of-its-kind uranium facility in Paducah.",
+  "basis": "headline"
  },
  "c3222df3e4": {
   "action": "dismiss",
-  "reason": "The NRC license for GLE is already covered (s017, s019)."
+  "reason": "The NRC license for GLE is already covered (s017, s019).",
+  "cat": "now",
+  "blurb": "The Well News reports that the NRC has licensed a laser uranium enrichment plant in Kentucky.",
+  "basis": "headline"
  },
  "80867f16be": {
   "action": "dismiss",
-  "reason": "Already covered by s020."
+  "reason": "Already covered by s020.",
+  "cat": "now",
+  "blurb": "The NRC has opened the environmental-review scoping process for General Matter's Paducah enrichment project.",
+  "basis": "headline"
  },
  "560f5fcf0c": {
   "action": "publish",
@@ -389,11 +482,17 @@
  },
  "e33c4543e2": {
   "action": "dismiss",
-  "reason": "Contractor fee awards across the whole DOE complex, not about Paducah in particular."
+  "reason": "Contractor fee awards across the whole DOE complex, not about Paducah in particular.",
+  "cat": "cleanup",
+  "blurb": "DOE's Office of Nuclear Restoration and Revitalization paid performance-based fees to 16 of its contractors at cleanup sites across the DOE complex. The item is about the whole complex rather than Paducah in particular.",
+  "basis": "article"
  },
  "263e132dc8": {
   "action": "dismiss",
-  "reason": "About the Portsmouth site, not Paducah."
+  "reason": "About the Portsmouth site, not Paducah.",
+  "cat": "cleanup",
+  "blurb": "Regulators cleared DOE's Portsmouth Site to begin final testing of a new water treatment system that expands the treatment of impacted groundwater. Portsmouth, Ohio, not Paducah.",
+  "basis": "article"
  },
  "a771f03ae6": {
   "action": "dismiss",
@@ -405,11 +504,17 @@
  },
  "58f47530f3": {
   "action": "dismiss",
-  "reason": "National and international nuclear news, not about Paducah."
+  "reason": "National and international nuclear news, not about Paducah.",
+  "cat": "now",
+  "blurb": "Iran's atomic energy chief says the country's nuclear activities are stronger than before and that it has no plans to let international inspectors in. Not a Paducah story; included only for national context.",
+  "basis": "article"
  },
  "dda8eb6b25": {
   "action": "dismiss",
-  "reason": "Already covered by s018 (General Matter's manufacturing hub at the former rail factory)."
+  "reason": "Already covered by s018 (General Matter's manufacturing hub at the former rail factory).",
+  "cat": "now",
+  "blurb": "General Matter says it will build a $215.6 million manufacturing facility in the former Illinois Central railroad shops in Paducah, a project expected to create about 450 jobs.",
+  "basis": "headline"
  },
  "93ae156532": {
   "action": "publish",

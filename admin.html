@@ -42,6 +42,8 @@ pre{white-space:pre-wrap;word-break:break-word;background:#0a0814;border-radius:
 (function(){
 var CATS={now:"Now",cleanup:"Cleanup",history:"History",workers:"Workers",research:"Research"};
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function toast(msg,kind){var t=document.getElementById("toast");if(!t){t=document.createElement("div");t.id="toast";t.setAttribute("role","status");t.style.cssText="position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:99;max-width:min(92vw,46rem);padding:16px 22px;border-radius:14px;font-weight:700;font-size:17px;box-shadow:0 8px 40px rgba(0,0,0,.6);transition:opacity .4s";document.body.appendChild(t)}
+ t.style.background=kind==="bad"?"#ff8f8f":"#7be0a4";t.style.color="#120a1f";t.textContent=(kind==="bad"?"✗ ":"✓ ")+msg;t.style.opacity="1";clearTimeout(t._h);t._h=setTimeout(function(){t.style.opacity="0"},kind==="bad"?9000:7000)}
 var cards={};
 function J(u){return fetch(u+"?"+Date.now()).then(function(r){if(!r.ok)throw new Error(u+" "+r.status);return r.json()})}
 var cands=[],stories=[],dec={publish:{},dismiss:{},unpublish:{}};
@@ -64,17 +66,18 @@ function inbox(){var box=document.getElementById("inbox");box.innerHTML="";
   if(it.draft){var dr=it.draft,note=document.createElement("div");note.className="muted";note.style.cssText="margin:6px 0;color:#ff9ccc";
    if(dr.action==="publish"){c.querySelector("input[value=publish]").checked=true;if(dr.cat)sel.value=dr.cat;ta.value=dr.blurb||"";
     note.textContent="Draft by Hermes ("+(dr.basis==="article"?"from the article":"from the headline only: check before publishing")+"). Edit anything, or change the choice.";}
-   else if(dr.action==="dismiss"){c.querySelector("input[value=dismiss]").checked=true;note.textContent="Suggested dismiss: "+(dr.reason||"")}
+   else if(dr.action==="dismiss"){c.querySelector("input[value=dismiss]").checked=true;if(dr.cat)sel.value=dr.cat;if(dr.blurb)ta.value=dr.blurb;note.textContent="Suggested dismiss: "+(dr.reason||"")+(dr.blurb?" (A summary is ready if you choose Publish instead"+(dr.basis==="headline"?"; written from the headline only":"")+".)":"")}
    c.querySelector(".pick").before(note);upd()}
   var now=document.createElement("button");now.type="button";now.textContent="Publish this one now";now.className="ghost";now.onclick=function(){
    var st=document.getElementById("status");
-   if(!ta.value.trim()){st.textContent="Add a summary first, then publish this one.";ta.style.outline="2px solid #ff4fa3";ta.focus();return}
+   if(!ta.value.trim()){st.textContent="Add a summary first, then publish this one.";toast("Add a summary first, then publish this one.","bad");ta.style.outline="2px solid #ff4fa3";ta.focus();return}
    ta.style.outline="";st.textContent="Publishing…";now.disabled=true;
    var one={id:it.id,cat:sel.value,blurb:ta.value,title:ttl.value===it.title?undefined:ttl.value,big:big.checked?1:0};
    fetch("/api/decisions",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({publish:[one],dismiss:[],unpublish:[]})}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(r){
-    st.textContent="Published: "+(r.log||[]).join("; ")+". It's on the site in about a minute.";delete dec.publish[it.id];delete dec.dismiss[it.id];
-    cands=cands.filter(function(x){return x.id!==it.id});c.remove();document.getElementById("n-in").textContent="("+cands.length+")";count();
-    J("data/stories.json").then(function(x){stories=x.items||[];pubs()}).catch(function(){})}).catch(function(e){now.disabled=false;st.textContent="Did not publish: "+e.message})};
+    st.textContent="Published: "+(r.log||[]).join("; ")+". It's on the site in about a minute.";toast("Published: "+one.title.slice(0,90)+". Live on the site in about a minute.");delete dec.publish[it.id];delete dec.dismiss[it.id];
+    var done=document.createElement("div");done.className="card";done.style.cssText="border-color:#7be0a4;background:rgba(123,224,164,.1)";done.innerHTML='<b style="color:#7be0a4">✓ Published</b> <span>'+esc(one.title)+'</span> <span class="muted">('+esc((r.log||[]).join("; "))+', live in about a minute)</span>';c.replaceWith(done);
+    cands=cands.filter(function(x){return x.id!==it.id});document.getElementById("n-in").textContent="("+cands.length+")";count();
+    J("data/stories.json").then(function(x){stories=x.items||[];pubs()}).catch(function(){})}).catch(function(e){now.disabled=false;st.textContent="Did not publish: "+e.message;toast("Did not publish: "+e.message,"bad")})};
   c.querySelector(".pick").appendChild(now);
   box.appendChild(c)})}
 function pubs(){var box=document.getElementById("pubs");box.innerHTML="";document.getElementById("n-pub").textContent="("+stories.length+")";
@@ -106,8 +109,8 @@ document.getElementById("send").onclick=function(){
   cards[badp[0].id].scrollIntoView({block:"center",behavior:"smooth"});cards[badp[0].id].querySelector("textarea").focus({preventScroll:true});return}
  if(!out.publish.length&&!out.dismiss.length&&!out.unpublish.length){document.getElementById("status").textContent="Choose something first.";return}
  var st=document.getElementById("status");st.textContent="Sending…";
- fetch("/api/decisions",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(out)}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(r){st.textContent="Done: "+(r.log||[]).join("; ");setTimeout(function(){location.reload()},1500)})
- .catch(function(){st.textContent="The publishing service is not connected yet. Copy this and send it to Hermes:";var o=document.getElementById("out");o.hidden=false;o.textContent=JSON.stringify(out,null,1)})};
+ fetch("/api/decisions",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(out)}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(r){st.textContent="Done: "+(r.log||[]).join("; ");toast("Decisions sent: "+(r.log||[]).length+" changes. Published stories go live in about a minute.");setTimeout(function(){location.reload()},4500)})
+ .catch(function(){toast("Decisions were not sent. See the message at the bottom.","bad");st.textContent="The publishing service is not connected yet. Copy this and send it to Hermes:";var o=document.getElementById("out");o.hidden=false;o.textContent=JSON.stringify(out,null,1)})};
 Promise.all([J("data/candidates.json"),J("data/stories.json"),J("data/health.json").catch(function(){return null}),J("data/sources.json").catch(function(){return null}),J("data/drafts.json").catch(function(){return {}})]).then(function(a){
  var dr=a[4]||{};cands=(a[0].items||[]).filter(function(x){return x.id});cands.forEach(function(x){if(dr[x.id])x.draft=dr[x.id]});stories=a[1].items||[];
  document.getElementById("meta").textContent="Last check: "+a[0].updated;
