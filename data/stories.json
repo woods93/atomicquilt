@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-29",
  "items": [
+  {
+   "cat": "cleanup",
+   "title": "NRR Awards Fees for Contractors’ Performance Across DOE Complex",
+   "url": "https://www.energy.gov/nrr/articles/nrr-awards-fees-contractors-performance-across-doe-complex",
+   "src": "energy.gov",
+   "date": "2026-12-22",
+   "blurb": "DOE's Office of Nuclear Restoration and Revitalization paid performance-based fees to 16 of its contractors at cleanup sites across the DOE complex. The item is about the whole complex rather than Paducah in particular.",
+   "id": "s030",
+   "published_by": "Steve",
+   "published_at": "2026-12-29"
+  },
   {
    "cat": "now",
    "title": "Paducah Gains Momentum in Reindustrialization Efforts",
