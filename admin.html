@@ -74,8 +74,8 @@ function inbox(){var box=document.getElementById("inbox");box.innerHTML="";
    ta.style.outline="";st.textContent="Publishing…";now.disabled=true;
    var one={id:it.id,cat:sel.value,blurb:ta.value,title:ttl.value===it.title?undefined:ttl.value,big:big.checked?1:0};
    fetch("/api/decisions",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({publish:[one],dismiss:[],unpublish:[]})}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(r){
-    st.textContent="Published: "+(r.log||[]).join("; ")+". It's on the site in about a minute.";toast("Published: "+one.title.slice(0,90)+". Live on the site in about a minute.");delete dec.publish[it.id];delete dec.dismiss[it.id];
-    var done=document.createElement("div");done.className="card";done.style.cssText="border-color:#7be0a4;background:rgba(123,224,164,.1)";done.innerHTML='<b style="color:#7be0a4">✓ Published</b> <span>'+esc(one.title)+'</span> <span class="muted">('+esc((r.log||[]).join("; "))+', live in about a minute)</span>';c.replaceWith(done);
+    st.textContent="Published: "+(r.log||[]).join("; ")+". It's on the site in about a minute.";toast("Published: "+ttl.value.slice(0,90)+". Live on the site in about a minute.");delete dec.publish[it.id];delete dec.dismiss[it.id];
+    var done=document.createElement("div");done.className="card";done.style.cssText="border-color:#7be0a4;background:rgba(123,224,164,.1)";done.innerHTML='<b style="color:#7be0a4">✓ Published</b> <span>'+esc(ttl.value)+'</span> <span class="muted">('+esc((r.log||[]).join("; "))+', live in about a minute)</span>';c.replaceWith(done);
     cands=cands.filter(function(x){return x.id!==it.id});document.getElementById("n-in").textContent="("+cands.length+")";count();
     J("data/stories.json").then(function(x){stories=x.items||[];pubs()}).catch(function(){})}).catch(function(e){now.disabled=false;st.textContent="Did not publish: "+e.message;toast("Did not publish: "+e.message,"bad")})};
   c.querySelector(".pick").appendChild(now);
