@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28 22:28 UTC",
+ "updated": "2026-12-29 19:57 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
   "Federal Register: 0 candidate(s) of 2 in feed",
   "Kentucky Lantern: 0 candidate(s) of 100 in feed",
   "WKMS: 0 candidate(s) of 10 in feed",
-  "Paducah Sun (via Google News): 1 candidate(s) of 100 in feed",
+  "Paducah Sun (via Google News): 0 candidate(s) of 100 in feed",
   "NPR Top Stories: 0 candidate(s) of 10 in feed",
-  "CNBC Top News: 1 candidate(s) of 30 in feed",
+  "CNBC Top News: 0 candidate(s) of 30 in feed",
   "CNBC Energy: 4 candidate(s) of 30 in feed",
   "Google News: General Matter, GLE, Paducah plant: 97 candidate(s) of 100 in feed",
-  "DOE Portsmouth/Paducah Project Office: 8 candidate(s) of 10 in feed",
+  "DOE Portsmouth/Paducah Project Office: 7 candidate(s) of 10 in feed",
   "ANS Nuclear Newswire: 0 candidate(s) of 50 in feed",
   "NucNet: 0 candidate(s) of 15 in feed"
  ],
@@ -22,7 +22,7 @@
    "src": "cnbc.com",
    "date": "2026-12-27",
    "snippet": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-   "feed": "CNBC Top News"
+   "feed": "CNBC Energy"
   },
   {
    "id": "4385865ddb",
@@ -61,6 +61,15 @@
    "feed": "Google News: General Matter, GLE, Paducah plant"
   },
   {
+   "id": "30fe7e9278",
+   "title": "General Matter to build manufacturing facility in Paducah - American Nuclear Society -- ANS",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUtTTG9zelA3WFNJYmcxMzk4SEIwdDIyXzNMRjhFLVFqSWdBZUI5SGdfaVRVdEg0czg0UUZjUklYS0JMNHMxUkR0YmlYMjdxTW9sUDMtalFIUGIwbGQtWkpMYm5jN2pFcHJuRXZnX1l2NVcyVFd1ckxxbm91SUpXanhqckhVOUY4MnNjUFhFRy1zOG5zb19PNmItSFU?oc=5",
+   "src": "Google News",
+   "date": "2026-12-15",
+   "snippet": "",
+   "feed": "Google News: General Matter, GLE, Paducah plant"
+  },
+  {
    "id": "6a88ce0170",
    "title": "Leaders tour new Paducah General Matter site in Illinois Central Railroad building - WPSD Local 6",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdkRnd3BmSlFWSU05SjZWNDVjUU9SZUgzR1ZkWTRuX2dzakxXWHhkam5NUVE2QjBjU3EtaVVoWmNqQU9jZ0JneEJvaEw5WXI0QnBHcm95VWxKa2VuYUdwamdNNUVoM18tWlJtTDE0VFc0VlZHUWZyNU1zR21LREhMT0dGRl8wcGRFWFJEVFUzRlFNNG1YWGRTem01QkJwMDR0NC1UNnNsR3J2V0pRQk5hWVkybXUzaFR2UG9PSlNFMUVDZjNvT0ZOQTU5VUItXy1qcmJESW1HTmJXMW1qN1AyT205cEdKd1NxLXN0eXVxZjhyZEJsb2tr?oc=5",
@@ -73,15 +82,6 @@
    "id": "93ae156532",
    "title": "Leaders tour new Paducah General Matter site in Illinois Central Railroad building - WPSD Local 6",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMlVPdFBvcnhWZ295ZFJmMlBhcFEtUHVfaVBJbUt2Y3R0SVdYUWVESUUwbENRcjEtWTd1WUdXUHc0UkZOdkZCM3dlcTRzYkw4dFdsZG42enFrNW53S1lLNkZQUWNKSllvZ093OGxwajMwSkxBNXEwQnFTRFFGdmF5SGtMSUtYTVFWRXZORzBOTEstdWJmeGlUTTFEcHBfXzVFZTlhU09Mak9sY0xzbEhGZWhLRHlYTS1Ma2VRVTdzam5YU2ZlTXR5ZU8yd1VpNzJlNDc2LU9VeExJSEFXSW5GdmduTzZ3R3VkeVRzTjlpMUk4YlpCV3VBRF9hU0ZrRU9xa1V3TGZJSmtRQQ?oc=5",
-   "src": "Google News",
-   "date": "2026-12-15",
-   "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
-  },
-  {
-   "id": "30fe7e9278",
-   "title": "General Matter to build manufacturing facility in Paducah - American Nuclear Society -- ANS",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUtTTG9zelA3WFNJYmcxMzk4SEIwdDIyXzNMRjhFLVFqSWdBZUI5SGdfaVRVdEg0czg0UUZjUklYS0JMNHMxUkR0YmlYMjdxTW9sUDMtalFIUGIwbGQtWkpMYm5jN2pFcHJuRXZnX1l2NVcyVFd1ckxxbm91SUpXanhqckhVOUY4MnNjUFhFRy1zOG5zb19PNmItSFU?oc=5",
    "src": "Google News",
    "date": "2026-12-15",
    "snippet": "",
