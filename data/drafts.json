@@ -521,5 +521,26 @@
   "cat": "now",
   "blurb": "Local leaders toured the General Matter site in the former Illinois Central Railroad building in Paducah, where the company plans its manufacturing hub.",
   "basis": "headline"
+ },
+ "e6d471ea82": {
+  "action": "dismiss",
+  "reason": "A job posting carried in a newsletter, not a news story.",
+  "cat": "workers",
+  "basis": "headline",
+  "blurb": "General Matter is recruiting a chemical engineering intern for Summer 2027, a small sign that the company is hiring ahead of its Paducah buildout."
+ },
+ "0e79b4736e": {
+  "action": "dismiss",
+  "reason": "Duplicate of the Courier-Journal $1.7 billion story we already published (s027).",
+  "cat": "now",
+  "basis": "headline",
+  "blurb": "Kentucky Today reports that the uranium company has expanded its Paducah investment to $1.7 billion. We already published the Courier-Journal original."
+ },
+ "934d9695e8": {
+  "action": "dismiss",
+  "reason": "The NRC license for GLE is already covered (s017, s019).",
+  "cat": "now",
+  "basis": "headline",
+  "blurb": "Energynews.pro reports that the NRC licensed Global Laser Enrichment to build its Paducah laser enrichment plant."
  }
 }
