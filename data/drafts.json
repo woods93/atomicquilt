@@ -542,5 +542,25 @@
   "cat": "now",
   "basis": "headline",
   "blurb": "Energynews.pro reports that the NRC licensed Global Laser Enrichment to build its Paducah laser enrichment plant."
+ },
+ "4ca95e7aca": {
+  "action": "dismiss",
+  "reason": "National energy-investing outlook, not about the Paducah site.",
+  "cat": "now",
+  "blurb": "A year-end look at the energy themes investors are watching in 2027. It is a national markets piece and does not mention Paducah.",
+  "basis": "headline"
+ },
+ "9b5e5076cf": {
+  "action": "dismiss",
+  "reason": "Same NRC license milestone already covered in s019 and s017.",
+  "cat": "now",
+  "blurb": "POWER Magazine reports that the NRC licensed the Paducah laser uranium enrichment facility ahead of the investment decision. We already cover this milestone.",
+  "basis": "headline"
+ },
+ "7a5443df99": {
+  "action": "publish",
+  "cat": "now",
+  "blurb": "Local leaders toured the future General Matter manufacturing site in Paducah, according to WPSD Local 6. The headline is the only part we could read, so check the article before publishing.",
+  "basis": "headline"
  }
 }
