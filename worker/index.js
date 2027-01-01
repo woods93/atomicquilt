@@ -50,6 +50,7 @@ export function applyDecisions(dec, cands, stories, dism, who, today) {
     const e = { cat: p.cat, title: String(p.title || c.title).slice(0, 300), url: c.url, src: c.src, date: c.date || today,
       blurb: String(p.blurb).trim().slice(0, 1200), id: "s" + String(nid).padStart(3, "0"), published_by: who, published_at: today };
     if (p.big) e.big = 1;
+    if (/^https:\/\/[^\s"'<>]{4,500}$/.test(String(p.img || "").trim())) { e.img = String(p.img).trim(); if (String(p.credit || "").trim()) e.credit = String(p.credit).trim().slice(0, 200); }
     stories.items.unshift(e); log.push("published " + e.id);
   }
   for (const id of dec.dismiss || []) { const c = byId[id]; if (c) { done.add(id); if (!dism.includes(c.url)) dism.push(c.url); log.push("dismissed " + id); } }
