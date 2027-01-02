@@ -214,6 +214,13 @@ def main():
     if not offline:
         try: report.append(f"Pictures: looked up {add_pictures(out[:80])} candidate(s)")
         except Exception as e: report.append(f"Pictures: FAILED ({type(e).__name__}: {e})")
+        try:   # same lookup for stories already published (keeps them filled in if they predate picture support)
+            sp = os.path.join(ROOT, "data", "stories.json"); sj = json.load(open(sp)); before = json.dumps(sj, sort_keys=True)
+            n = add_pictures(sj["items"], limit=40)
+            if json.dumps(sj, sort_keys=True) != before:
+                json.dump(sj, open(sp, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+            report.append(f"Pictures (published stories): looked up {n}")
+        except Exception as e: report.append(f"Pictures (published stories): FAILED ({type(e).__name__}: {e})")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump({"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
                "report": report, "items": out[:80]}, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
