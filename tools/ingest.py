@@ -88,12 +88,12 @@ def real_url(url):
         return "", f"googlenewsdecoder not importable ({type(e).__name__}: {e})"[:140]
     try:
         d = gnewsdecoder(url, interval=1)
-        if d.get("status") and d.get("decoded_url"): return d["decoded_url"], ""
+        if (d.get("success") or d.get("status")) and d.get("decoded_url"): return d["decoded_url"], ""
         return "", ("decoder said: " + str(d.get("message", d)))[:140]
     except Exception as e:
         return "", f"decoder error {type(e).__name__}: {e}"[:140]
 
-def add_pictures(items, limit=25):
+def add_pictures(items, limit=60):
     """Fill in img/imgcredit on candidates that lack them. Never fatal: a failure just leaves the quilt art."""
     tried = 0
     # direct publisher links first: they are cheap and reliable, Google News ones are slower
