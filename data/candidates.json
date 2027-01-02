@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 01:39 UTC",
+ "updated": "2027-01-02 01:41 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
   "Federal Register: 1 candidate(s) of 3 in feed",
@@ -24,9 +24,9 @@
    "date": "2027-01-04",
    "snippet": "On May 21, 2026, the Secretary of Energy issued a Secretarial Determination (the \"determination\") covering the sale, lease, or transfer of up to 500 kilograms uranium (kgU) of high-assay, low- enriched uranium (uranium having an assay great",
    "feed": "Federal Register",
-   "imgtry": 1,
    "img": "https://www.federalregister.gov/assets/open_graph_site_banner.png",
-   "imgcredit": "federalregister.gov"
+   "imgcredit": "federalregister.gov",
+   "imgtry": 1
   },
   {
    "id": "4ca95e7aca",
@@ -47,8 +47,8 @@
    "date": "2026-12-30",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.energy.gov/nrr/articles/paducah-gains-momentum-reindustrialization-efforts'}"
   },
   {
    "id": "e6d471ea82",
@@ -58,8 +58,8 @@
    "date": "2026-12-30",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://buttondown.com/internsignal/archive/just-opened-general-matter-summer-2027-internshi"
   },
   {
    "id": "58f47530f3",
@@ -91,8 +91,8 @@
    "date": "2026-12-18",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.energy.gov/nrr/paducah'}"
   },
   {
    "id": "66d221702f",
@@ -102,8 +102,8 @@
    "date": "2026-12-16",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.wkms.org/energy/2026-12-16/paducahs-uranium-enrichment-projects-made-progress-in"
   },
   {
    "id": "30fe7e9278",
@@ -113,8 +113,8 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.ans.org/news/article-8663/general-matter-to-build-manufacturing-facility-in-padu"
   },
   {
    "id": "a1589c31ed",
@@ -124,8 +124,8 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.paducahsun.com/news/general-matter-offers-look-inside-historic-rail-shops/articl"
   },
   {
    "id": "6a88ce0170",
@@ -135,8 +135,8 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.wpsdlocal6.com/news/leaders-tour-new-paducah-general-matter-site-in-illinois-cen"
   },
   {
    "id": "9b5e5076cf",
@@ -146,8 +146,8 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.powermag.com/nrc-licenses-paducah-laser-uranium-enrichment-facility-ahead-of-inv"
   },
   {
    "id": "7a5443df99",
@@ -157,8 +157,8 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.wpsdlocal6.com/ott/leaders-tour-future-general-matter-manufacturing-site/video_4"
   },
   {
    "id": "93ae156532",
@@ -168,8 +168,8 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.wpsdlocal6.com/newsletter_stories/leaders-tour-new-paducah-general-matter-site-i"
   },
   {
    "id": "f3c5c291c9",
@@ -190,8 +190,8 @@
    "date": "2026-12-13",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.wpsdlocal6.com/news/general-matter-local-leaders-discuss-plans-for-paducah-manuf"
   },
   {
    "id": "cc463ce6e5",
@@ -212,8 +212,8 @@
    "date": "2026-12-12",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.paducahsun.com/news/general-matter-outlines-vision-for-historic-paducah-property"
   },
   {
    "id": "0e79b4736e",
@@ -223,8 +223,8 @@
    "date": "2026-12-12",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.kentuckytoday.com/news/uranium-company-expands-paducah-investment-to-1-7-billion"
   },
   {
    "id": "dda8eb6b25",
@@ -234,8 +234,8 @@
    "date": "2026-12-12",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.wpsdlocal6.com/news/general-matter-announces-new-manufacturing-facility-in-paduc"
   },
   {
    "id": "8b49fbfbfc",
@@ -245,8 +245,8 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.wpsdlocal6.com/news/general-matter-announces-new-manufacturing-facility-in-paduc"
   },
   {
    "id": "57ae0820bf",
@@ -256,8 +256,8 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.manufacturingdive.com/news/raytheon-general-matter-uranium-expansion-bassett-mec"
   },
   {
    "id": "cf28444d7b",
@@ -267,8 +267,8 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.paducahsun.com/news/general-matter-announces-new-manufacturing-facility-in-paduc"
   },
   {
    "id": "8ee56bd642",
@@ -278,8 +278,8 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.wpsdlocal6.com/ott/general-matter-announces-plans-for-new-manufacturing-facility"
   },
   {
    "id": "4b9ff70914",
@@ -289,8 +289,8 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 3,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.ien.com/operations/news/22979920/uranium-enrichment-company-announces-216m-facto"
   },
   {
    "id": "b20bb0f81e",
@@ -300,8 +300,8 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 1,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 2,
+   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.paducahsun.com/general-matter-announces-new-manufacturing-facility-in-paducah/im"
   },
   {
    "id": "2e5be41682",
@@ -390,7 +390,9 @@
    "src": "energy.gov",
    "date": "2026-12-08",
    "snippet": "Regulators have given the U.S. Department of Energy’s Portsmouth Site the green light to begin final testing for a new system that expands treatment of impacted water from the On-Site Waste Disposal Facility to keep pace with its growth fue",
-   "feed": "DOE Portsmouth/Paducah Project Office"
+   "feed": "DOE Portsmouth/Paducah Project Office",
+   "img": "https://www.energy.gov/sites/default/files/2026-12/Portsmouth_OSWDF_Wastewater_Treatment_System_2_Million_Gallon_Tanks_2026_12_8.JPG",
+   "imgcredit": "energy.gov"
   },
   {
    "id": "142b1d103f",
@@ -480,7 +482,9 @@
    "src": "energy.gov",
    "date": "2026-11-24",
    "snippet": "Crews modernizing the Paducah Depleted Uranium Hexafluoride Conversion Facility replaced aging vacuum pumps with a new system that removes residual material from cylinders during the final stages of processing more reliably and efficiently,",
-   "feed": "DOE Portsmouth/Paducah Project Office"
+   "feed": "DOE Portsmouth/Paducah Project Office",
+   "img": "https://www.energy.gov/sites/default/files/2026-11/Paducah%20Site_Depleted_Uranium_Hexafluoride_Conversion_Facility_2026_11_24.jpg",
+   "imgcredit": "energy.gov"
   },
   {
    "id": "4daf9df5fb",
@@ -489,7 +493,9 @@
    "src": "energy.gov",
    "date": "2026-11-24",
    "snippet": "Assistant Secretary Tim Walsh visited DOE’s Paducah site to see how cleanup is making room for new investment, restoring domestic nuclear fuel production, creating jobs, and strengthening America’s energy future.",
-   "feed": "DOE Portsmouth/Paducah Project Office"
+   "feed": "DOE Portsmouth/Paducah Project Office",
+   "img": "https://www.energy.gov/sites/default/files/2026-11/Paducah%20News%20Flash%20Thumbnail.png",
+   "imgcredit": "energy.gov"
   },
   {
    "id": "a70a631624",
@@ -498,7 +504,9 @@
    "src": "energy.gov",
    "date": "2026-11-17",
    "snippet": "The U.S. Department of Energy’s Portsmouth Paducah Project Office kicked off an undertaking that calls on students to summarize complex scientific findings from the cleanup in plain language for the public, marking a milestone year for regi",
-   "feed": "DOE Portsmouth/Paducah Project Office"
+   "feed": "DOE Portsmouth/Paducah Project Office",
+   "img": "https://www.energy.gov/sites/default/files/2026-11/Paducah_Site_Tour_ASER_2026_11_17.jpg",
+   "imgcredit": "energy.gov"
   },
   {
    "id": "75b8b456a7",
@@ -507,7 +515,9 @@
    "src": "energy.gov",
    "date": "2026-11-10",
    "snippet": "Assistant Secretary for Environmental Management Tim Walsh and other EM leaders concluded a multisite tour highlighting recent accomplishments across the U.S. Department of Energy complex with a stop at the Paducah Site.",
-   "feed": "DOE Portsmouth/Paducah Project Office"
+   "feed": "DOE Portsmouth/Paducah Project Office",
+   "img": "https://www.energy.gov/sites/default/files/2026-11/Paducah_EM-1_United_Steelworkers_2026_11_10.jpg",
+   "imgcredit": "energy.gov"
   },
   {
    "id": "1dea6f2cba",
