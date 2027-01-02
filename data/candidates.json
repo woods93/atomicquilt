@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 01:41 UTC",
+ "updated": "2027-01-02 01:43 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
   "Federal Register: 1 candidate(s) of 3 in feed",
@@ -13,7 +13,7 @@
   "DOE Portsmouth/Paducah Project Office: 7 candidate(s) of 10 in feed",
   "ANS Nuclear Newswire: 0 candidate(s) of 50 in feed",
   "NucNet: 0 candidate(s) of 15 in feed",
-  "Pictures: looked up 25 candidate(s)"
+  "Pictures: looked up 28 candidate(s)"
  ],
  "items": [
   {
@@ -301,7 +301,8 @@
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
    "imgtry": 2,
-   "imgerr": "decoder said: {'success': True, 'decoded_url': 'https://www.paducahsun.com/general-matter-announces-new-manufacturing-facility-in-paducah/im"
+   "img": "https://bloximages.chicago2.vip.townnews.com/paducahsun.com/content/tncms/assets/v3/editorial/f/20/f20638f1-e082-5232-9ec5-103427200d77/6b1b4b6d67eb9.image.jpg?crop=1077%2C565%2C0%2C167",
+   "imgcredit": "Google News"
   },
   {
    "id": "2e5be41682",
@@ -312,7 +313,8 @@
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
    "imgtry": 1,
-   "imgerr": "could not unwrap Google News link"
+   "img": "https://npr.brightspotcdn.com/dims4/default/0c754cb/2147483647/strip/true/crop/880x462+0+40/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F33%2F98ed68cf4019a914b46bd6a27d5b%2Fillinois-central-railroad-building-vmw-paducahbilt.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "ebe46f7638",
@@ -323,7 +325,8 @@
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
    "imgtry": 1,
-   "imgerr": "could not unwrap Google News link"
+   "img": "https://lanereport.com/wp-content/uploads/2026/12/General-Matters-Photo-Pad.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "db2c541538",
@@ -334,7 +337,8 @@
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
    "imgtry": 1,
-   "imgerr": "could not unwrap Google News link"
+   "img": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/2709/2026/12/10151613/927737421_1722221436090595_9078906915103621084_n.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "a71c2c5113",
@@ -344,8 +348,8 @@
    "date": "2026-12-10",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 1,
-   "imgerr": "could not unwrap Google News link"
+   "imgtry": 2,
+   "imgerr": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "id": "fb185c4187",
@@ -354,7 +358,9 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://gray-kfvs12-prod.gtv-cdn.com/resizer/v2/GWAUC5IWFNGDZFTPLDYTDOH3NM.png?auth=e1d6e57f944dc5e00f1565a319c344b196aa0ae340060e5296879a73b8dc6b3a&width=1200&height=600&smart=true",
+   "imgcredit": "Google News"
   },
   {
    "id": "b9c6399a5a",
@@ -363,7 +369,9 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://www.thelakenews.com/wp-content/uploads/2026/12/Railroad-shops-1200x628.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "fa661804ec",
@@ -372,7 +380,9 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://www.westkentuckystar.com/getattachment/ecfc8511-1b41-44bf-aa60-4de9d6603ca9/vmv.png?lang=en-US&width=600&height=343&ext=.png",
+   "imgcredit": "Google News"
   },
   {
    "id": "87a2f09eff",
@@ -381,7 +391,9 @@
    "src": "Google News",
    "date": "2026-12-10",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://hermes.media.transform.aol.com/2a6f6e30a90ec7ab6647e6b5dc0e0aaa2c20e82f/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/10/6784b10b-5f1a-3bd3-a41e-ee891d926985/451436df-0fdd-4472-a016-cae0183d49f9.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "263e132dc8",
@@ -401,7 +413,9 @@
    "src": "Google News",
    "date": "2026-12-04",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://energyintel.brightspotcdn.com/dims4/default/1f3c711/2147483647/strip/true/crop/800x420+0+50/resize/1200x630!/quality/90/?url=http%3A%2F%2Fenergy-intelligence-brightspot.s3.us-east-2.amazonaws.com%2Fa4%2Fc6%2F663b16d0438e8af48aaff8815df7%2Flaser-fusion-national-ignition-facility-nature-laser.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "c01d6750ed",
@@ -410,7 +424,9 @@
    "src": "Google News",
    "date": "2026-12-03",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "imgtry": 1,
+   "imgerr": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
    "id": "278d9d42f8",
@@ -419,7 +435,9 @@
    "src": "Google News",
    "date": "2026-12-01",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://www.ans.org/file/23750/l/PAD_AERIAL_24_1025_3436_-_Copy_(1).jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "934d9695e8",
@@ -428,7 +446,9 @@
    "src": "Google News",
    "date": "2026-12-01",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "imgtry": 1,
+   "imgerr": "page has no usable og:image/twitter:image (energynews.pro)"
   },
   {
    "id": "65a2ba0b81",
@@ -437,7 +457,9 @@
    "src": "Google News",
    "date": "2026-12-01",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://img.energytech.com/files/base/ebm/energytech/image/2026/12/6b0f2ce3aa1749f5cb8eb600-paducahaerial_1_2.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
+   "imgcredit": "Google News"
   },
   {
    "id": "b0997b710f",
@@ -446,7 +468,9 @@
    "src": "Google News",
    "date": "2026-11-30",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://npr.brightspotcdn.com/dims4/default/c1f1818/2147483647/strip/true/crop/1120x588+0+126/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe4%2F63%2Fb9caa7354e63886b9eca6e83fce4%2Fdscf0934-1.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "c3222df3e4",
@@ -455,7 +479,9 @@
    "src": "Google News",
    "date": "2026-11-30",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://www.thewellnews.com/wp-content/uploads/2026/11/paducah.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "80867f16be",
@@ -464,7 +490,9 @@
    "src": "Google News",
    "date": "2026-11-25",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/nrc-eis-general-matter-paducah-laser-uranium-enrichment-facility-2026-24127-6dc5.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "560f5fcf0c",
@@ -473,7 +501,9 @@
    "src": "Google News",
    "date": "2026-11-24",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://constructionreviewonline.com/wp-content/uploads/2026/11/images-2026-11-24T125147.489.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "95f5b3f6bb",
@@ -526,7 +556,9 @@
    "src": "Google News",
    "date": "2026-11-03",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://img.biggo.com/-QBFvK9nCW-jGVZ_S9pt4jrigkPSPzlJxTk1XoBbQ8A/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2ViMzZmYjY3ZDAwMTg5ZDZfMTc5MzcxNjc4MV9jb3Zlci5qcGc.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "f5748f88d9",
@@ -535,7 +567,9 @@
    "src": "Google News",
    "date": "2026-10-30",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/b/74/b74c2a7a-6fb8-4c12-adc1-c36cc54202e9/6ae3f5d04f2a5.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+   "imgcredit": "Google News"
   },
   {
    "id": "b70aec4d1d",
@@ -544,7 +578,9 @@
    "src": "Google News",
    "date": "2026-10-29",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/8/fd/8fde46bf-5978-426c-a97d-4e17b1afaef2/6ae3b342ee81f.preview.jpg?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize",
+   "imgcredit": "Google News"
   },
   {
    "id": "fb8ec6b507",
@@ -553,7 +589,9 @@
    "src": "Google News",
    "date": "2026-10-27",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "imgtry": 1,
+   "imgerr": "page has no usable og:image/twitter:image (www.ans.org)"
   },
   {
    "id": "bc0680b6db",
@@ -562,7 +600,9 @@
    "src": "Google News",
    "date": "2026-10-22",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/c/4b/c4b57377-44cd-5bb8-89b0-634c46d07d4e/6ad9856761afe.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
+   "imgcredit": "Google News"
   },
   {
    "id": "a92eb3dbd7",
@@ -571,7 +611,9 @@
    "src": "Google News",
    "date": "2026-09-29",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://world-nuclear-news.org/images/articles/General_Matter_730_licence_43673.jpg",
+   "imgcredit": "Google News"
   },
   {
    "id": "e572a5bf16",
@@ -580,7 +622,9 @@
    "src": "Google News",
    "date": "2026-09-02",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/e/c8/ec8b9d30-0177-4b6e-ae86-531b5dca45b4/6a988bb7b2b90.preview.jpg?crop=1664%2C874%2C0%2C32&resize=1200%2C630&order=crop%2Cresize",
+   "imgcredit": "Google News"
   },
   {
    "id": "2bc6b581dc",
@@ -589,7 +633,9 @@
    "src": "Google News",
    "date": "2026-08-07",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://gray-kfvs12-prod.gtv-cdn.com/resizer/v2/RYDOD3AGCFAF5JGX52HS5G7AUY.jpg?auth=f1d990bf178a9c726419f1d93f40f9499c588b04345bceeeb08ea3973d16a1e3&width=1200&height=600&smart=true",
+   "imgcredit": "Google News"
   },
   {
    "id": "8c107ae1c0",
@@ -598,7 +644,9 @@
    "src": "Google News",
    "date": "2026-08-06",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://npr.brightspotcdn.com/dims4/default/579fd32/2147483647/strip/true/crop/4263x2238+0+113/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F57%2F0d%2F2d72b8e740c4ad5df4b96140eb0c%2Fdscn3999.JPG",
+   "imgcredit": "Google News"
   },
   {
    "id": "e12671ab87",
@@ -607,7 +655,9 @@
    "src": "Google News",
    "date": "2026-07-29",
    "snippet": "",
-   "feed": "Google News: General Matter, GLE, Paducah plant"
+   "feed": "Google News: General Matter, GLE, Paducah plant",
+   "img": "https://npr.brightspotcdn.com/dims4/default/3cee73e/2147483647/strip/true/crop/6192x3251+0+439/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb6%2Fd1%2Fe2ce0dd64fedb4148b03ea64a538%2Fdsc00478.JPG",
+   "imgcredit": "Google News"
   }
  ]
 }
