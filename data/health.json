@@ -1,71 +1,70 @@
 {
- "updated": "2027-01-02 01:46 UTC",
+ "updated": "2027-01-02 05:38 UTC",
  "feeds": {
   "federal-register": {
    "ok": true,
    "fetched": 3,
    "kept": 1,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   },
   "kentucky-lantern": {
    "ok": true,
    "fetched": 100,
    "kept": 0,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   },
   "wkms": {
    "ok": true,
    "fetched": 10,
    "kept": 0,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   },
   "paducah-sun": {
    "ok": true,
    "fetched": 100,
    "kept": 0,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   },
   "npr": {
    "ok": true,
    "fetched": 10,
    "kept": 0,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   },
   "cnbc": {
    "ok": true,
    "fetched": 30,
    "kept": 1,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   },
   "cnbc-energy": {
    "ok": true,
    "fetched": 30,
    "kept": 4,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   },
   "gn-watch": {
-   "ok": true,
-   "fetched": 100,
-   "kept": 97,
-   "at": "2027-01-02 01:46 UTC"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "at": "2027-01-02 05:38 UTC"
   },
   "doe-pppo": {
    "ok": true,
    "fetched": 10,
    "kept": 7,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   },
   "ans-newswire": {
    "ok": true,
    "fetched": 50,
    "kept": 0,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   },
   "nucnet": {
    "ok": true,
    "fetched": 15,
    "kept": 0,
-   "at": "2027-01-02 01:46 UTC"
+   "at": "2027-01-02 05:38 UTC"
   }
  }
 }
