@@ -164,7 +164,7 @@ function hash(str){var h=2166136261;for(var i=0;i<str.length;i++){h^=str.charCod
 function rnd(seed){var x=seed||1;return function(){x^=x<<13;x>>>=0;x^=x>>>17;x^=x<<5;x>>>=0;return x/4294967296}}
 var COL={now:"#d81e8a",cleanup:"#14d3cb",history:"#ffe14a",workers:"#7b52ff",research:"#a6e22e"};
 function thumb(it){
- if(it.img&&/^https:\/\//.test(it.img)){var f=thumbArt(it);return '<img src="'+esc(it.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var d=this.parentNode;d.innerHTML=d.getAttribute(\'data-art\')">'+(it.credit?'<span class="cr">'+esc(it.credit)+'</span>':'');}
+ if(it.img&&/^https:\/\//.test(it.img)){var f=thumbArt(it);return '<img src="'+esc(it.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var d=this.parentNode;d.innerHTML=d.getAttribute(\'data-art\')">'+((it.credit||it.imgcredit)?'<span class="cr">'+esc(it.credit||it.imgcredit)+'</span>':'');}
  return thumbArt(it);}
 function thumbArt(it){
  var r=rnd(hash(it.title)),c=COL[it.cat]||"#d81e8a",W=240,H=160,w=60,h=100,o='<svg viewBox="0 0 '+W+' '+H+'" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice"><rect width="'+W+'" height="'+H+'" fill="#120d22"/>';
