@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 01:45 UTC",
+ "updated": "2027-01-02 01:47 UTC",
  "report": [
   "The Mimeograph (ours): 0 item(s) tagged for the feed",
   "Federal Register: 1 candidate(s) of 3 in feed",
@@ -13,7 +13,7 @@
   "DOE Portsmouth/Paducah Project Office: 7 candidate(s) of 10 in feed",
   "ANS Nuclear Newswire: 0 candidate(s) of 50 in feed",
   "NucNet: 0 candidate(s) of 15 in feed",
-  "Pictures: looked up 23 candidate(s)"
+  "Pictures: looked up 46 candidate(s)"
  ],
  "items": [
   {
@@ -47,7 +47,10 @@
    "date": "2026-12-30",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://www.energy.gov/sites/default/files/2026-12/Paducah_Global_Laser_Enrichment_Clearing_Land_2026_12_15.jpg",
+   "pageurl": "https://www.energy.gov/nrr/articles/paducah-gains-momentum-reindustrialization-efforts",
+   "imgcredit": "energy.gov"
   },
   {
    "id": "e6d471ea82",
@@ -57,7 +60,10 @@
    "date": "2026-12-30",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://assets.buttondown.email/images/56a42403-1195-44d0-8f9c-e30a97a5f236.png",
+   "pageurl": "https://buttondown.com/internsignal/archive/just-opened-general-matter-summer-2027-internship/",
+   "imgcredit": "buttondown.com"
   },
   {
    "id": "58f47530f3",
@@ -89,7 +95,10 @@
    "date": "2026-12-18",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://www.energy.gov/sites/default/files/2025-04/white-fallback_0.png",
+   "pageurl": "https://www.energy.gov/nrr/paducah",
+   "imgcredit": "energy.gov"
   },
   {
    "id": "66d221702f",
@@ -99,7 +108,10 @@
    "date": "2026-12-16",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://npr.brightspotcdn.com/dims4/default/b054206/2147483647/strip/true/crop/6720x3528+0+476/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fbc%2F91%2Fa81d0ce040a19505a72334717146%2Fpad-aerial-24-1025-3436-copy.jpg",
+   "pageurl": "https://www.wkms.org/energy/2026-12-16/paducahs-uranium-enrichment-projects-made-progress-in-2026-where-will-they-go-from-here",
+   "imgcredit": "wkms.org"
   },
   {
    "id": "30fe7e9278",
@@ -109,7 +121,7 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 1,
+   "imgtry": 2,
    "imgerr": "page has no usable og:image/twitter:image (www.ans.org)"
   },
   {
@@ -120,7 +132,7 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 1,
+   "imgtry": 2,
    "imgerr": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -131,7 +143,10 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/9/6d/96d69c51-c817-4543-b33d-b1a4d2c76b34/6b20b04d43544.preview.jpg?crop=1662%2C873%2C0%2C187&resize=1200%2C630&order=crop%2Cresize",
+   "pageurl": "https://www.wpsdlocal6.com/news/leaders-tour-new-paducah-general-matter-site-in-illinois-central-railroad-building/article_96d69c51-c817-4543-b33d-b1a4d2c76b34.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "9b5e5076cf",
@@ -141,7 +156,10 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://www.powermag.com/wp-content/uploads/2013/09/PWR_090113_Nuclear_SILEX_Fig2.jpg",
+   "pageurl": "https://www.powermag.com/nrc-licenses-paducah-laser-uranium-enrichment-facility-ahead-of-investment-decision/",
+   "imgcredit": "powermag.com"
   },
   {
    "id": "7a5443df99",
@@ -151,7 +169,10 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/4/ac/4acc4d85-124b-5539-b83a-c1dc35901df6/6b2185c932318.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
+   "pageurl": "https://www.wpsdlocal6.com/ott/leaders-tour-future-general-matter-manufacturing-site/video_4acc4d85-124b-5539-b83a-c1dc35901df6.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "93ae156532",
@@ -161,7 +182,10 @@
    "date": "2026-12-15",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/0/6f/06fd3196-90c5-426c-a453-46e9660be1ac/6b20b04d43544.preview.jpg?crop=1662%2C873%2C0%2C187&resize=1200%2C630&order=crop%2Cresize",
+   "pageurl": "https://www.wpsdlocal6.com/newsletter_stories/leaders-tour-new-paducah-general-matter-site-in-illinois-central-railroad-building/article_06fd3196-90c5-426c-a453-46e9660be1ac.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "f3c5c291c9",
@@ -182,7 +206,10 @@
    "date": "2026-12-13",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/1/53/1532de69-e4cc-49ee-b944-a6455c280cc4/6b1cb272818e9.preview.jpg?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize",
+   "pageurl": "https://www.wpsdlocal6.com/news/general-matter-local-leaders-discuss-plans-for-paducah-manufacturing-site/article_1532de69-e4cc-49ee-b944-a6455c280cc4.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "cc463ce6e5",
@@ -203,7 +230,10 @@
    "date": "2026-12-12",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.chicago2.vip.townnews.com/paducahsun.com/content/tncms/assets/v3/editorial/4/78/47851904-a0ce-5871-81b8-867695e8ca24/6b1cb40a5623b.image.jpg?crop=1919%2C1009%2C0%2C35&resize=1200%2C631&order=crop%2Cresize",
+   "pageurl": "https://www.paducahsun.com/news/general-matter-outlines-vision-for-historic-paducah-property-company-local-officials-discuss-railroad-shop-revival/article_b6d344e6-8d3a-5797-a300-4ec8f8c42c96.html",
+   "imgcredit": "paducahsun.com"
   },
   {
    "id": "0e79b4736e",
@@ -213,7 +243,10 @@
    "date": "2026-12-12",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/kentuckytoday.com/content/tncms/assets/v3/editorial/8/2b/82bc5e22-133f-481a-b9fa-84b2692841b9/6b1c1322f1fd2.image.jpg?crop=224%2C224%2C87%2C0&resize=200%2C200&order=crop%2Cresize",
+   "pageurl": "https://www.kentuckytoday.com/news/uranium-company-expands-paducah-investment-to-1-7-billion/article_4d3971d5-8211-45e0-a902-2d006e3e3984.html",
+   "imgcredit": "kentuckytoday.com"
   },
   {
    "id": "dda8eb6b25",
@@ -223,7 +256,10 @@
    "date": "2026-12-12",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/e/9a/e9ac460f-c367-4692-894f-2c29b1e2318c/6b1c64027d591.preview.jpg?crop=1078%2C566%2C0%2C167",
+   "pageurl": "https://www.wpsdlocal6.com/news/general-matter-announces-new-manufacturing-facility-in-paducah/article_e9ac460f-c367-4692-894f-2c29b1e2318c.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "8b49fbfbfc",
@@ -233,7 +269,10 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/a/ad/aadc02e9-4c02-4816-85b2-d47b6e0cc1d6/6b1ae44c57dba.preview.jpg?crop=1632%2C857%2C0%2C115&resize=1200%2C630&order=crop%2Cresize",
+   "pageurl": "https://www.wpsdlocal6.com/news/general-matter-announces-new-manufacturing-facility-in-paducah/article_aadc02e9-4c02-4816-85b2-d47b6e0cc1d6.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "57ae0820bf",
@@ -243,7 +282,7 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 1,
+   "imgtry": 2,
    "imgerr": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
@@ -254,7 +293,10 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.chicago2.vip.townnews.com/paducahsun.com/content/tncms/assets/v3/editorial/f/20/f20638f1-e082-5232-9ec5-103427200d77/6b1b4b6d67eb9.image.jpg?crop=1077%2C565%2C0%2C167",
+   "pageurl": "https://www.paducahsun.com/news/general-matter-announces-new-manufacturing-facility-in-paducah/article_3512c28d-fa06-5e42-aa23-3cb9bdcffa88.html",
+   "imgcredit": "paducahsun.com"
   },
   {
    "id": "8ee56bd642",
@@ -264,7 +306,10 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/c/6e/c6e6dfbe-bd3e-54a1-86bb-c5f1e597e5ee/6b1c0ac61580a.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
+   "pageurl": "https://www.wpsdlocal6.com/ott/general-matter-announces-plans-for-new-manufacturing-facility/video_c6e6dfbe-bd3e-54a1-86bb-c5f1e597e5ee.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "4b9ff70914",
@@ -274,7 +319,7 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 1,
+   "imgtry": 2,
    "imgerr": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
@@ -285,7 +330,10 @@
    "date": "2026-12-11",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.chicago2.vip.townnews.com/paducahsun.com/content/tncms/assets/v3/editorial/f/20/f20638f1-e082-5232-9ec5-103427200d77/6b1b4b6d67eb9.image.jpg?crop=1077%2C565%2C0%2C167",
+   "pageurl": "https://www.paducahsun.com/general-matter-announces-new-manufacturing-facility-in-paducah/image_f20638f1-e082-5232-9ec5-103427200d77.html",
+   "imgcredit": "paducahsun.com"
   },
   {
    "id": "2e5be41682",
@@ -295,7 +343,10 @@
    "date": "2026-12-10",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://npr.brightspotcdn.com/dims4/default/0c754cb/2147483647/strip/true/crop/880x462+0+40/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F33%2F98ed68cf4019a914b46bd6a27d5b%2Fillinois-central-railroad-building-vmw-paducahbilt.jpg",
+   "pageurl": "https://www.wkms.org/business-economy/2026-12-10/general-matter-announces-215m-factory-in-paducah-to-complement-uranium-enrichment-project",
+   "imgcredit": "wkms.org"
   },
   {
    "id": "ebe46f7638",
@@ -305,7 +356,10 @@
    "date": "2026-12-10",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://lanereport.com/wp-content/uploads/2026/12/General-Matters-Photo-Pad.jpg",
+   "pageurl": "https://lanereport.com/190974/2026/12/general-matter-paducah-manufacturing-investment-450-jobs/",
+   "imgcredit": "lanereport.com"
   },
   {
    "id": "db2c541538",
@@ -315,7 +369,10 @@
    "date": "2026-12-10",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/2709/2026/12/10151613/927737421_1722221436090595_9078906915103621084_n.jpg",
+   "pageurl": "https://www.marshallcountydaily.com/2026/12/10/general-matter-to-build-215-6-million-manufacturing-facility-in-paducah-creating-450-jobs/",
+   "imgcredit": "marshallcountydaily.com"
   },
   {
    "id": "a71c2c5113",
@@ -336,7 +393,10 @@
    "date": "2026-12-10",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://gray-kfvs12-prod.gtv-cdn.com/resizer/v2/GWAUC5IWFNGDZFTPLDYTDOH3NM.png?auth=e1d6e57f944dc5e00f1565a319c344b196aa0ae340060e5296879a73b8dc6b3a&width=1200&height=600&smart=true",
+   "pageurl": "https://www.kfvs12.com/2026/12/10/former-paducah-railroad-shops-become-uranium-companys-manufacturing-facility/",
+   "imgcredit": "kfvs12.com"
   },
   {
    "id": "b9c6399a5a",
@@ -346,7 +406,10 @@
    "date": "2026-12-10",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://www.thelakenews.com/wp-content/uploads/2026/12/Railroad-shops-1200x628.jpg",
+   "pageurl": "https://www.thelakenews.com/articles/re-opening-former-ic-railroad-shops-to-create-450-new-jobs/",
+   "imgcredit": "thelakenews.com"
   },
   {
    "id": "fa661804ec",
@@ -356,7 +419,10 @@
    "date": "2026-12-10",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://www.westkentuckystar.com/getattachment/ecfc8511-1b41-44bf-aa60-4de9d6603ca9/vmv.png?lang=en-US&width=600&height=343&ext=.png",
+   "pageurl": "https://www.westkentuckystar.com/News/Local-Regional/General-Matters-plans-to-build-support-facility-at",
+   "imgcredit": "westkentuckystar.com"
   },
   {
    "id": "87a2f09eff",
@@ -366,7 +432,10 @@
    "date": "2026-12-10",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://hermes.media.transform.aol.com/2a6f6e30a90ec7ab6647e6b5dc0e0aaa2c20e82f/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/10/6784b10b-5f1a-3bd3-a41e-ee891d926985/451436df-0fdd-4472-a016-cae0183d49f9.jpg",
+   "pageurl": "https://www.aol.ca/articles/massive-kentucky-nuclear-project-expands-220858000.html",
+   "imgcredit": "aol.ca"
   },
   {
    "id": "263e132dc8",
@@ -387,7 +456,10 @@
    "date": "2026-12-04",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://energyintel.brightspotcdn.com/dims4/default/1f3c711/2147483647/strip/true/crop/800x420+0+50/resize/1200x630!/quality/90/?url=http%3A%2F%2Fenergy-intelligence-brightspot.s3.us-east-2.amazonaws.com%2Fa4%2Fc6%2F663b16d0438e8af48aaff8815df7%2Flaser-fusion-national-ignition-facility-nature-laser.jpg",
+   "pageurl": "https://www.energyintel.com/000001a2-41b5-d2df-ade7-d7fd8cec0000",
+   "imgcredit": "energyintel.com"
   },
   {
    "id": "c01d6750ed",
@@ -397,7 +469,7 @@
    "date": "2026-12-03",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
+   "imgtry": 3,
    "imgerr": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
@@ -408,7 +480,10 @@
    "date": "2026-12-01",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://www.ans.org/file/23750/l/PAD_AERIAL_24_1025_3436_-_Copy_(1).jpg",
+   "pageurl": "https://www.ans.org/news/article-8626/nrc-licenses-gles-paducah-laser-enrichment-facility/",
+   "imgcredit": "ans.org"
   },
   {
    "id": "934d9695e8",
@@ -418,7 +493,7 @@
    "date": "2026-12-01",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
+   "imgtry": 3,
    "imgerr": "page has no usable og:image/twitter:image (energynews.pro)"
   },
   {
@@ -429,7 +504,10 @@
    "date": "2026-12-01",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://img.energytech.com/files/base/ebm/energytech/image/2026/12/6b0f2ce3aa1749f5cb8eb600-paducahaerial_1_2.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
+   "pageurl": "https://www.energytech.com/next-gen-nuclear/news/55422320/nrc-greenlights-gles-18b-kentucky-enrichment-facility-plans-marking-first-domestic-uranium-plant-approval-in-nearly-15-years",
+   "imgcredit": "energytech.com"
   },
   {
    "id": "b0997b710f",
@@ -439,7 +517,10 @@
    "date": "2026-11-30",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://npr.brightspotcdn.com/dims4/default/c1f1818/2147483647/strip/true/crop/1120x588+0+126/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe4%2F63%2Fb9caa7354e63886b9eca6e83fce4%2Fdscf0934-1.jpg",
+   "pageurl": "https://www.wkms.org/business-economy/2026-11-30/global-laser-enrichment-granted-license-for-first-of-its-kind-uranium-facility-in-paducah",
+   "imgcredit": "wkms.org"
   },
   {
    "id": "c3222df3e4",
@@ -449,7 +530,10 @@
    "date": "2026-11-30",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://www.thewellnews.com/wp-content/uploads/2026/11/paducah.jpg",
+   "pageurl": "https://www.thewellnews.com/energy/nrc-licenses-laser-uranium-enrichment-plant-in-kentucky/",
+   "imgcredit": "thewellnews.com"
   },
   {
    "id": "80867f16be",
@@ -459,7 +543,10 @@
    "date": "2026-11-25",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/nrc-eis-general-matter-paducah-laser-uranium-enrichment-facility-2026-24127-6dc5.jpg",
+   "pageurl": "https://casrai.org/news/nrc-eis-general-matter-paducah-laser-uranium-enrichment-facility-2026-24127",
+   "imgcredit": "casrai.org"
   },
   {
    "id": "560f5fcf0c",
@@ -469,7 +556,10 @@
    "date": "2026-11-24",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://constructionreviewonline.com/wp-content/uploads/2026/11/images-2026-11-24T125147.489.jpg",
+   "pageurl": "https://constructionreviewonline.com/doe-cleanup-on-paducah-site-makes-headway-for-1-5bn-general-matter-uranium-enrichment-plant/",
+   "imgcredit": "constructionreviewonline.com"
   },
   {
    "id": "95f5b3f6bb",
@@ -523,7 +613,10 @@
    "date": "2026-11-03",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://img.biggo.com/-QBFvK9nCW-jGVZ_S9pt4jrigkPSPzlJxTk1XoBbQ8A/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2ViMzZmYjY3ZDAwMTg5ZDZfMTc5MzcxNjc4MV9jb3Zlci5qcGc.jpg",
+   "pageurl": "https://finance.biggo.com/news/eb36fb67d00189d6",
+   "imgcredit": "finance.biggo.com"
   },
   {
    "id": "f5748f88d9",
@@ -533,7 +626,10 @@
    "date": "2026-10-30",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/b/74/b74c2a7a-6fb8-4c12-adc1-c36cc54202e9/6ae3f5d04f2a5.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+   "pageurl": "https://www.wpsdlocal6.com/news/doe-secretary-touts-paducah-energy-projects/article_b74c2a7a-6fb8-4c12-adc1-c36cc54202e9.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "b70aec4d1d",
@@ -543,7 +639,10 @@
    "date": "2026-10-29",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/8/fd/8fde46bf-5978-426c-a97d-4e17b1afaef2/6ae3b342ee81f.preview.jpg?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize",
+   "pageurl": "https://www.wpsdlocal6.com/news/nuclear-regulatory-commission-accepts-general-matters-first-license-application-review-phase-begins/article_8fde46bf-5978-426c-a97d-4e17b1afaef2.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "fb8ec6b507",
@@ -553,7 +652,7 @@
    "date": "2026-10-27",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 2,
+   "imgtry": 3,
    "imgerr": "page has no usable og:image/twitter:image (www.ans.org)"
   },
   {
@@ -564,7 +663,10 @@
    "date": "2026-10-22",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/c/4b/c4b57377-44cd-5bb8-89b0-634c46d07d4e/6ad9856761afe.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
+   "pageurl": "https://www.wpsdlocal6.com/news/general-matter-provides-project-updates-addresses-safety-concerns-at-open-house/article_02aaa083-09c6-4a67-8025-8d18d9c343ed.html",
+   "imgcredit": "wpsdlocal6.com"
   },
   {
    "id": "a92eb3dbd7",
@@ -574,7 +676,10 @@
    "date": "2026-09-29",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://world-nuclear-news.org/images/articles/General_Matter_730_licence_43673.jpg",
+   "pageurl": "https://www.world-nuclear-news.org/articles/general-matter-submits-enrichment-plant-licence-application",
+   "imgcredit": "world-nuclear-news.org"
   },
   {
    "id": "e572a5bf16",
@@ -584,7 +689,8 @@
    "date": "2026-09-02",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 1,
+   "imgerr": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "2bc6b581dc",
@@ -594,7 +700,10 @@
    "date": "2026-08-07",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://gray-kfvs12-prod.gtv-cdn.com/resizer/v2/RYDOD3AGCFAF5JGX52HS5G7AUY.jpg?auth=f1d990bf178a9c726419f1d93f40f9499c588b04345bceeeb08ea3973d16a1e3&width=1200&height=600&smart=true",
+   "pageurl": "https://www.kfvs12.com/2026/08/07/jake-paul-joins-gov-beshear-paducah-celebrate-15b-nuclear-facility/",
+   "imgcredit": "kfvs12.com"
   },
   {
    "id": "8c107ae1c0",
@@ -604,7 +713,10 @@
    "date": "2026-08-06",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://npr.brightspotcdn.com/dims4/default/579fd32/2147483647/strip/true/crop/4263x2238+0+113/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F57%2F0d%2F2d72b8e740c4ad5df4b96140eb0c%2Fdscn3999.JPG",
+   "pageurl": "https://www.wkms.org/business-economy/2026-08-06/ky-environmental-group-appealing-petition-to-halt-global-laser-enrichment-licensing-process",
+   "imgcredit": "wkms.org"
   },
   {
    "id": "e12671ab87",
@@ -614,7 +726,10 @@
    "date": "2026-07-29",
    "snippet": "",
    "feed": "Google News: General Matter, GLE, Paducah plant",
-   "imgtry": 0
+   "imgtry": 0,
+   "img": "https://npr.brightspotcdn.com/dims4/default/3cee73e/2147483647/strip/true/crop/6192x3251+0+439/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb6%2Fd1%2Fe2ce0dd64fedb4148b03ea64a538%2Fdsc00478.JPG",
+   "pageurl": "https://www.wkms.org/business-economy/2026-07-29/100b-data-center-gas-fired-power-plant-to-be-developed-around-paducah-doe-site",
+   "imgcredit": "wkms.org"
   }
  ]
 }
