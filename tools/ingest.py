@@ -7,7 +7,7 @@ picks a category and approves it in admin.html.
 Run:  python3 tools/ingest.py            (live feeds)
       python3 tools/ingest.py --offline tools/sample  (test with saved XML files)
 """
-import json, re, sys, os, html, datetime, hashlib, urllib.request
+import json, re, sys, os, html, datetime, hashlib, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
@@ -54,6 +54,56 @@ def fetch(url):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
+
+IMG_META = re.compile(r"<meta\b[^>]*>", re.I)
+def _attr(tag, name):
+    m = re.search(name + r"\s*=\s*(?:\"([^\"]*)\"|'([^']*)')", tag, re.I)
+    return html.unescape(m.group(1) or m.group(2)) if m else ""
+
+def page_image(url):
+    """The picture a publisher asks sites to show with a shared link (og:image / twitter:image)."""
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; AtomicQuiltBot/1.0; +https://atomicquilt.com)"})
+    with urllib.request.urlopen(req, timeout=12) as r:
+        final = r.geturl(); page = r.read(400000).decode("utf-8", "ignore")
+    if "google.com" in urllib.parse.urlparse(final).netloc: return ""
+    found = {}
+    for tag in IMG_META.findall(page):
+        key = (_attr(tag, "property") or _attr(tag, "name")).lower()
+        if key in ("og:image", "og:image:secure_url", "twitter:image", "twitter:image:src") and key not in found:
+            found[key] = _attr(tag, "content").strip()
+    for key in ("og:image:secure_url", "og:image", "twitter:image", "twitter:image:src"):
+        v = found.get(key)
+        if v:
+            v = urllib.parse.urljoin(final, v)
+            if re.match(r"^https://[^\s\"'<>]{4,500}$", v): return v
+    return ""
+
+def real_url(url):
+    """Google News links wrap the publisher's address; unwrap them (needs the googlenewsdecoder package)."""
+    if "news.google.com" not in url: return url
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        d = gnewsdecoder(url, interval=1)
+        if d.get("status") and d.get("decoded_url"): return d["decoded_url"]
+    except Exception:
+        pass
+    return ""
+
+def add_pictures(items, limit=25):
+    """Fill in img/imgcredit on candidates that lack them. Never fatal: a failure just leaves the quilt art."""
+    tried = 0
+    for i in items:
+        if i.get("img") or i.get("imgtry", 0) >= 2: continue
+        if tried >= limit: break
+        tried += 1
+        try:
+            target = real_url(i["url"])
+            img = page_image(target) if target else ""
+        except Exception:
+            img = ""
+        if img: i["img"] = img; i["imgcredit"] = i.get("src", "")
+        else: i["imgtry"] = i.get("imgtry", 0) + 1
+    return tried
 
 def known_urls():
     seen = set()
@@ -134,6 +184,12 @@ def main():
     out = [i for i in out if (i.get("date") or "9999") >= _fresh
            or _dr.get(hashlib.sha1(i["url"].encode()).hexdigest()[:10], {}).get("action") == "publish"]
     _u = set(); out = [i for i in out if not (i["url"] in _u or _u.add(i["url"]))]
+    _prev = {i["url"]: i for i in old}
+    for i in out:
+        p = _prev.get(i["url"])
+        if p:
+            for k in ("img", "imgcredit", "imgtry"):
+                if k in p and k not in i: i[k] = p[k]
     have = {i["url"] for i in out}
     cutoff = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
     for i in old:
@@ -141,6 +197,9 @@ def main():
             out.append(i)
     for i in out: i.setdefault("id", hashlib.sha1(i["url"].encode()).hexdigest()[:10])
     out.sort(key=lambda i: i.get("date") or "", reverse=True)
+    if not offline:
+        try: report.append(f"Pictures: looked up {add_pictures(out[:80])} candidate(s)")
+        except Exception as e: report.append(f"Pictures: FAILED ({type(e).__name__}: {e})")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump({"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
                "report": report, "items": out[:80]}, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
