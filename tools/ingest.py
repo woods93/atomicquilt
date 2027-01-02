@@ -111,7 +111,11 @@ def add_pictures(items, limit=60):
                 if not img: why = "page has no usable og:image/twitter:image (" + urllib.parse.urlparse(target).netloc + ")"
         except Exception as e:
             why = f"{type(e).__name__}: {e}"[:140]
-        if img: i["img"] = img; i["imgcredit"] = i.get("src", ""); i.pop("imgerr", None)
+        if img:
+            host = urllib.parse.urlparse(target).netloc.lower().removeprefix("www.")
+            i["img"] = img; i["pageurl"] = target; i.pop("imgerr", None)
+            # credit the outlet itself, not the aggregator that handed us the link
+            i["imgcredit"] = host if "google" in i.get("src", "").lower() else i.get("src", host)
         else: i["imgtry"] = i.get("imgtry", 0) + 1; i["imgerr"] = why
     return tried
 
@@ -198,7 +202,7 @@ def main():
     for i in out:
         p = _prev.get(i["url"])
         if p:
-            for k in ("img", "imgcredit", "imgtry", "imgerr"):
+            for k in ("img", "imgcredit", "imgtry", "imgerr", "pageurl"):
                 if k in p and k not in i: i[k] = p[k]
     have = {i["url"] for i in out}
     cutoff = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
