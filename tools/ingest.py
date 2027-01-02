@@ -79,27 +79,33 @@ def page_image(url):
     return ""
 
 def real_url(url):
-    """Google News links wrap the publisher's address; unwrap them (needs the googlenewsdecoder package)."""
-    if "news.google.com" not in url: return url
+    """Google News links wrap the publisher's address; unwrap them (needs the googlenewsdecoder package).
+    Returns (address, reason_if_empty)."""
+    if "news.google.com" not in url: return url, ""
     try:
         from googlenewsdecoder import gnewsdecoder
+    except Exception as e:
+        return "", f"googlenewsdecoder not importable ({type(e).__name__}: {e})"[:140]
+    try:
         d = gnewsdecoder(url, interval=1)
-        if d.get("status") and d.get("decoded_url"): return d["decoded_url"]
-    except Exception:
-        pass
-    return ""
+        if d.get("status") and d.get("decoded_url"): return d["decoded_url"], ""
+        return "", ("decoder said: " + str(d.get("message", d)))[:140]
+    except Exception as e:
+        return "", f"decoder error {type(e).__name__}: {e}"[:140]
 
 def add_pictures(items, limit=25):
     """Fill in img/imgcredit on candidates that lack them. Never fatal: a failure just leaves the quilt art."""
     tried = 0
+    # direct publisher links first: they are cheap and reliable, Google News ones are slower
+    items = sorted(items, key=lambda i: "news.google.com" in i["url"])
     for i in items:
         if i.get("img") or i.get("imgtry", 0) >= 3: continue
         if tried >= limit: break
         tried += 1
         img = ""; why = ""
         try:
-            target = real_url(i["url"])
-            if not target: why = "could not unwrap Google News link"
+            target, why = real_url(i["url"])
+            if not target: why = why or "could not unwrap Google News link"
             else:
                 img = page_image(target)
                 if not img: why = "page has no usable og:image/twitter:image (" + urllib.parse.urlparse(target).netloc + ")"
