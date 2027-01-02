@@ -93,16 +93,20 @@ def add_pictures(items, limit=25):
     """Fill in img/imgcredit on candidates that lack them. Never fatal: a failure just leaves the quilt art."""
     tried = 0
     for i in items:
-        if i.get("img") or i.get("imgtry", 0) >= 2: continue
+        if i.get("img") or i.get("imgtry", 0) >= 3: continue
         if tried >= limit: break
         tried += 1
+        img = ""; why = ""
         try:
             target = real_url(i["url"])
-            img = page_image(target) if target else ""
-        except Exception:
-            img = ""
-        if img: i["img"] = img; i["imgcredit"] = i.get("src", "")
-        else: i["imgtry"] = i.get("imgtry", 0) + 1
+            if not target: why = "could not unwrap Google News link"
+            else:
+                img = page_image(target)
+                if not img: why = "page has no usable og:image/twitter:image (" + urllib.parse.urlparse(target).netloc + ")"
+        except Exception as e:
+            why = f"{type(e).__name__}: {e}"[:140]
+        if img: i["img"] = img; i["imgcredit"] = i.get("src", ""); i.pop("imgerr", None)
+        else: i["imgtry"] = i.get("imgtry", 0) + 1; i["imgerr"] = why
     return tried
 
 def known_urls():
@@ -188,7 +192,7 @@ def main():
     for i in out:
         p = _prev.get(i["url"])
         if p:
-            for k in ("img", "imgcredit", "imgtry"):
+            for k in ("img", "imgcredit", "imgtry", "imgerr"):
                 if k in p and k not in i: i[k] = p[k]
     have = {i["url"] for i in out}
     cutoff = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
