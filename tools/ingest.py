@@ -55,6 +55,7 @@ def fetch(url):
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
 
+GENERIC_IMG = re.compile(r"fallback|placeholder|logo|banner|site[-_]?image|default[-_]?(image|og|share)|open_graph_site|sprite|favicon|social[-_]?share", re.I)
 IMG_META = re.compile(r"<meta\b[^>]*>", re.I)
 def _attr(tag, name):
     m = re.search(name + r"\s*=\s*(?:\"([^\"]*)\"|'([^']*)')", tag, re.I)
@@ -75,6 +76,7 @@ def page_image(url):
         v = found.get(key)
         if v:
             v = urllib.parse.urljoin(final, v)
+            if GENERIC_IMG.search(v): continue   # site logos, banners and blank fallback tiles are not story pictures
             if re.match(r"^https://[^\s\"'<>]{4,500}$", v): return v
     return ""
 
